@@ -46,7 +46,7 @@ files and size/other omissions. Read errors for historical inaccessible or
 missing temporary artifacts are recorded in `UPLOAD_READ_ERRORS.json`.
 
 The `Insurance` folder, GGS662 course documents, Space Weather example paper,
-and manuscript example document are excluded, as requested. Generated `node_modules` dependencies, runtime caches,
+manuscript example document, and PowerPoint files are excluded, as requested. Generated `node_modules` dependencies, runtime caches,
 lock files, and credential files are excluded as well.
 
 ## Reuse and reproducibility

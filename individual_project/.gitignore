@@ -17,3 +17,9 @@ Space Weather*
 manuscript_example.*
 
 node_modules/
+
+# PowerPoint files are kept local at the user's request.
+*.pptx
+*.ppt
+*.ppsx
+*.potx
