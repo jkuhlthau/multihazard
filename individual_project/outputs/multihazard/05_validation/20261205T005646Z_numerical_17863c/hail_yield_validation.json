@@ -1,0 +1,104 @@
+{
+  "agent": "validation",
+  "assessment": "county_year_hail_yield_loss",
+  "status": "INCOMPLETE",
+  "vulnerability_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261205T005646Z_numerical_17863c\\hail_county_year_vulnerability.handoff.json",
+  "vulnerability_sha256": "8875561668cc0d1e6d9d88f74980abd96d3d5344636cf988c5b899961a6f2573",
+  "checks": [
+    {
+      "check": "artifact_handoff.json",
+      "status": "PASS",
+      "detail": "Exact input/output SHA256"
+    },
+    {
+      "check": "artifact_handoff.json",
+      "status": "PASS",
+      "detail": "Exact input/output SHA256"
+    },
+    {
+      "check": "artifact_hail_massetti_2015_model.json",
+      "status": "PASS",
+      "detail": "Exact input/output SHA256"
+    },
+    {
+      "check": "artifact_hail_county_event_audit.json",
+      "status": "PASS",
+      "detail": "Exact input/output SHA256"
+    },
+    {
+      "check": "artifact_hail_county_year_vulnerability.csv",
+      "status": "PASS",
+      "detail": "Exact input/output SHA256"
+    },
+    {
+      "check": "artifact_handoff.json",
+      "status": "PASS",
+      "detail": "Exact input/output SHA256"
+    },
+    {
+      "check": "artifact_crop_areas.gpkg",
+      "status": "PASS",
+      "detail": "Exact input/output SHA256"
+    },
+    {
+      "check": "artifact_US_County_Boundaries.geojson",
+      "status": "PASS",
+      "detail": "Exact input/output SHA256"
+    },
+    {
+      "check": "artifact_aoi.gpkg",
+      "status": "PASS",
+      "detail": "Exact input/output SHA256"
+    },
+    {
+      "check": "full_county_area",
+      "status": "PASS",
+      "detail": "Full county area in square miles, distinct from agricultural acres and MESH footprints"
+    },
+    {
+      "check": "local_event_inventory",
+      "status": "PASS",
+      "detail": "Re-read local report IDs, seasons, official county FIPS, diameters, duplicates and coverage"
+    },
+    {
+      "check": "vulnerability_csv",
+      "status": "PASS",
+      "detail": "Every CSV field matches handoff"
+    },
+    {
+      "check": "county_crop_year_uniqueness",
+      "status": "PASS",
+      "detail": "All 22 classes; one annual row each"
+    },
+    {
+      "check": "regression_scaling_and_signs",
+      "status": "PASS",
+      "detail": "Independent exponential calculation; reported coefficient /100; frequency per 100 sq mi; separate gain/loss"
+    },
+    {
+      "check": "size_table_integrity",
+      "status": "PASS",
+      "detail": "Exact size-breakdown artifact"
+    },
+    {
+      "check": "five_size_categories_and_joint_reconciliation",
+      "status": "PASS",
+      "detail": "Five published bins per crop, independent size-only exponential calculation; log contributions reconcile to joint model"
+    },
+    {
+      "check": "baseline_countywide_dollar_loss",
+      "status": "PASS",
+      "detail": "County baseline crop value applied once; no MESH exposed acreage weight"
+    },
+    {
+      "check": "size_only_dollars_and_labels",
+      "status": "PASS",
+      "detail": "Size-only dollar calculations and nonadditive labels retained"
+    },
+    {
+      "check": "physical_event_coverage_and_scientific_transfer",
+      "status": "NOT CHECKED",
+      "detail": "Model conditional on reported events; unreported hail, actual crop damage and site-specific validity are not independently verified"
+    }
+  ]
+}

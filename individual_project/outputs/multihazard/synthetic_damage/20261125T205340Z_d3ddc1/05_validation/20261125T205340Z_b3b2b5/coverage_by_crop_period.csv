@@ -1,0 +1,11 @@
+crop_code,crop_year,hazard,period,threshold,exposed_acres,evaluated_acres,unknown_acres,unknown_hazard_coverage_acres,unvalued_acres,synthetic_data,assessment_status
+5,2025,flood,SYNTHETIC event,SYNTHETIC intensity stratum,0.9884215258686613,0.9884215258686613,0.0,0.9884215258686613,0.0,True,simulated
+5,2025,heat,SYNTHETIC event,SYNTHETIC intensity stratum,0.9884215258686613,0.9884215258686613,0.0,0.9884215258686613,0.0,True,simulated
+5,2025,drought,SYNTHETIC event,SYNTHETIC intensity stratum,0.9884215258686613,0.9884215258686613,0.0,0.9884215258686613,0.0,True,simulated
+5,2025,hail,SYNTHETIC event,SYNTHETIC intensity stratum,0.9884215258686613,0.9884215258686613,0.0,0.9884215258686613,0.0,True,simulated
+5,2025,hurricane,SYNTHETIC event,SYNTHETIC intensity stratum,0.9884215258686613,0.9884215258686613,0.0,0.9884215258686613,0.0,True,simulated
+5,2025,hail,missing,SYNTHETIC intensity stratum,0.9884215258686613,0.0,0.9884215258686613,0.9884215258686613,0.0,True,simulated
+5,2025,hail,wrong_units,SYNTHETIC intensity stratum,0.9884215258686613,0.0,0.9884215258686613,0.9884215258686613,0.0,True,simulated
+5,2025,hail,partial,SYNTHETIC intensity stratum,0.9884215258686613,0.49421076293433064,0.49421076293433064,0.9884215258686613,0.0,True,simulated
+5,2025,hail,zero,SYNTHETIC intensity stratum,0.0,0.0,0.0,0.9884215258686613,0.0,True,simulated
+5,2025,hail,unavailable,SYNTHETIC intensity stratum,,0.0,,0.9884215258686613,0.0,True,simulated

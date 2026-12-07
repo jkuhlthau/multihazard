@@ -1,0 +1,9 @@
+FULL AGENT 1 RUN
+
+434 records: 417 prepared, 17 needs_review, 0 failed.
+52 drought weeks present, with no missing weekly labels.
+16 crop classes and 36 matching soil map units.
+
+Remaining review: nine depth rasters lack verified encoding/background evidence; FEMA and soils have vintage caveats; county vintage is unverified; temperatures cover June-August only; SPEI date/index definition needs documentation. Hail screening used StormEvents_details and found no eligible beginning points inside this AOI.
+
+This is the complete configured real-data run, not a synthetic example. Old/unused files and ineligible MESH products were not reintroduced. See processing_summary.csv and handoff.json for exact source paths and issues.

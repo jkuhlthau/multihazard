@@ -1,0 +1,20 @@
+check,status,detail
+artifact_handoff.json,PASS,Exact input/output SHA256
+artifact_handoff.json,PASS,Exact input/output SHA256
+artifact_hail_massetti_2015_model.json,PASS,Exact input/output SHA256
+artifact_hail_county_event_audit.json,PASS,Exact input/output SHA256
+artifact_hail_county_year_vulnerability.csv,PASS,Exact input/output SHA256
+artifact_handoff.json,PASS,Exact input/output SHA256
+artifact_crop_areas.gpkg,PASS,Exact input/output SHA256
+artifact_US_County_Boundaries.geojson,PASS,Exact input/output SHA256
+artifact_aoi.gpkg,PASS,Exact input/output SHA256
+full_county_area,PASS,"Full county area in square miles, distinct from agricultural acres and MESH footprints"
+local_event_inventory,PASS,"Re-read local report IDs, seasons, official county FIPS, diameters, duplicates and coverage"
+vulnerability_csv,PASS,Every CSV field matches handoff
+county_crop_year_uniqueness,PASS,All 22 classes; one annual row each
+regression_scaling_and_signs,PASS,Independent exponential calculation; reported coefficient /100; frequency per 100 sq mi; separate gain/loss
+size_table_integrity,PASS,Exact size-breakdown artifact
+five_size_categories_and_joint_reconciliation,PASS,"Five published bins per crop, independent size-only exponential calculation; log contributions reconcile to joint model"
+baseline_countywide_dollar_loss,PASS,County baseline crop value applied once; no MESH exposed acreage weight
+size_only_dollars_and_labels,PASS,Size-only dollar calculations and nonadditive labels retained
+physical_event_coverage_and_scientific_transfer,NOT CHECKED,"Model conditional on reported events; unreported hail, actual crop damage and site-specific validity are not independently verified"

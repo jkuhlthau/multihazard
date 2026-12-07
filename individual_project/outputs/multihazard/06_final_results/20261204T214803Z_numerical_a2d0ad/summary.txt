@@ -1,0 +1,6 @@
+Numerical vulnerability preparation: INCOMPLETE
+709 original valuation rows preserved.
+{"missing_parameters": 709}
+{"damage_fraction_unavailable": 709}
+Blank loss means unavailable, never zero. No combined loss total.
+Original results and production latest pointers preserved.

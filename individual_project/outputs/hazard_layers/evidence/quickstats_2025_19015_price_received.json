@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "year": "2025",
+    "agg_level_desc": "COUNTY",
+    "state_ansi": "19",
+    "county_ansi": "015",
+    "statisticcat_desc": "PRICE RECEIVED",
+    "sector_desc": "CROPS"
+  },
+  "endpoint": "https://quickstats.nass.usda.gov/row_counts",
+  "retrieved_at_utc": "2026-11-16T22:51:11.416146+00:00",
+  "authentication": "public availability check",
+  "status": "unavailable",
+  "records": [],
+  "row_count": null,
+  "error_type": "TimeoutError",
+  "detail": "Live lookup failed; absence of matching records has not been established."
+}

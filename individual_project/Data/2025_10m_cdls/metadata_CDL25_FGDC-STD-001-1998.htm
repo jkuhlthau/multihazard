@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>2025 Cropland Data Layer</title>
+  <link rel="schema.dc" href="http://purl.org/metadata/dublin_core"/>
+  <meta name="dc.title" content="2025 Cropland Data Layer "/>
+  <meta name="dc.creator" content="United States Department of Agriculture (USDA) National Agricultural Statistics Service (NASS) "/>
+  <meta name="dc.subject" content="National Geospatial Data Asset Land Use Land Cover Theme NGDA NGDA109 "/>
+  <meta name="dc.description" content="The USDA National Agricultural Statistics Service (NASS) Cropland Data Layer (CDL) is an annual raster, geo-referenced, crop-specific land cover data layer produced using satellite imagery and extensive agricultural ground reference data. The program began in 1997 with limited coverage and in 2008 forward expanded coverage to the entire Continental United States. Please note that no farmer reported data are derivable from the Cropland Data Layer.  The 10-meter 2025 CDL crop classification utilized remote sensing data from harmonized Sentinel-2 MSI Level-2A, Landsat 8, and Landsat 9 Level-2 Collection 2 Tier-1 products, providing surface reflectance (SR) data across multiple spectral bands, including GREEN, RED, NIR, SWIR1, SWIR2, and RedEdge bands 1-4. To mitigate cloud cover, 10-day median composites of surface reflectance and NDVI were created from the cloud-masked Landsat-Sentinel multi-sensor data for the 2025 growing season. Ancillary inputs included the USGS NLCD 2024 Imperviousness Layer, the USGS NLCD 2023 Tree Canopy Layer, and the USGS 3DEP digital elevation model. In addition, mixed sampling strategies and localized training were applied to the 10m CDL production. Additional information: Z. Li, R. Mueller, Z. Yang, D. Johnson and P. Willis, &quot;Cloud-Powered Agricultural Mapping: A Revolution Toward 10m Resolution Cropland Data Layers,&quot; IGARSS 2024 - 2024 IEEE International Geoscience and Remote Sensing Symposium, Athens, Greece, 2024, pp. 4081-4084, doi: 10.1109/IGARSS53475.2024.10641079. PDF available at &lt;https://www.nass.usda.gov/Research_and_Science/Cropland/docs/IGARSS2024_Proceedings_10mCDL_Li_etal.pdf&gt;.  The 2025 CDL has a spatial resolution of 10 meters and was produced using satellite imagery from Landsat 8 and 9 OLI/TIRS and ESA SENTINEL-2A and -2B collected throughout the growing season. Additional ancillary inputs were used to supplement and improve the land cover classification including the United States Geological Survey (USGS) 3D Elevation Program (3DEP) Elevation Dataset (NED), and the USGS National Land Cover Database imperviousness and Tree Canopy data layers. Agricultural training and validation data are derived from the Farm Service Agency (FSA) Common Land Unit (CLU) Program. Some CDL states incorporate additional crop-specific ground reference obtained from the following non-FSA sources which are detailed in the 'Lineage' Section of this metadata: US Bureau of Reclamation, NASS Citrus Data Layer (internal use only), California Department of Water Resources, Florida Department of Agriculture and Consumer Services Office of Agricultural Water Policy, Cornell University grape/vineyard data, Utah Department of Water Resources, and Washington State Department of Agriculture. The 2024 NLCD was used as non-agricultural training and validation data for the 2025 CDL. Please visit the CDL FAQs and metadata webpages at &lt;https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php&gt; to view a complete list of imagery, ancillary inputs, and ground reference used for a specific state and year. "/>
+  <meta name="dc.publisher" content="USDA NASS, Spatial Analysis Research Section"/>
+  <meta name="dc.contributor" content="USDA National Agricultural Statistics Service "/>
+  <meta name="dc.date" content="20260227"/>
+  <meta name="dc.type" content="data.raster digital data"/>
+  <meta name="dc.format" content="GEOTIFF"/>
+  <meta name="dc.identifier" content="&lt;https://croplandcros.scinet.usda.gov/&gt;"/>
+  <meta name="dc.source" content="2025 Cropland Data Layer"/>
+  <meta name="dc.lang" content="en"/>
+  <meta name="dc.coverage.x.min" scheme="DD" content="-130.2328"/>
+  <meta name="dc.coverage.x.max" scheme="DD" content="-63.6722"/>
+  <meta name="dc.coverage.y.min" scheme="DD" content="21.7423"/>
+  <meta name="dc.coverage.y.max" scheme="DD" content="52.8510"/>
+  <meta name="dc.coverage.placeName" content="Continent &gt; North America &gt; United States of America"/>
+  <meta name="dc.coverage.t.min" content="20241001"/>
+  <meta name="dc.coverage.t.max" content="20251231"/>
+  <meta name="dc.coverage.periodName" content="2025"/>
+  <meta name="dc.rights" content="Access constraints: none; Use constraints: The USDA NASS Cropland Data Layer and the data offered on the CroplandCROS website is provided to the public as is and is considered public domain and free to redistribute. The USDA NASS does not warrant any conclusions drawn from these data."/>
+  <meta name="generated-from" content="metadata_Cropland-Data-Layer-2025.met"/>
+  <style type="text/css">
+    /* These CSS rules can be modified to apply different styles to your outline-format metadata. */
+    .major-section { border-top: 1px solid black; padding-top: 0.5em; }
+    .child { margin-left: 2em; margin-bottom: 0.5em; }
+    .element-name { font-style: italic; }
+    .element-value { }
+    .blank { margin-top: 1em; }
+    #page-bottom { visibility: hidden; display: none; }
+    #generated-by { font-size: small; }
+  </style>
+</head>
+<body>
+<h1>2025 Cropland Data Layer</h1>
+Metadata also available as<p>
+<h3>Metadata:</h3>
+<ul>
+<li><a href="#1">Identification_Information</a></li>
+<li><a href="#2">Data_Quality_Information</a></li>
+<li><a href="#3">Spatial_Data_Organization_Information</a></li>
+<li><a href="#4">Spatial_Reference_Information</a></li>
+<li><a href="#5">Entity_and_Attribute_Information</a></li>
+<li><a href="#6">Distribution_Information</a></li>
+<li><a href="#7">Metadata_Reference_Information</a></li>
+</ul>
+<div class="major-section" id="1">
+<span class="element-name idinfo">Identification_Information:</span><div class="child">
+<span class="element-name citation">Citation:</span><div class="child">
+<span class="element-name citeinfo">Citation_Information:</span><div class="child">
+<span class="element-name origin">Originator:</span>
+<div class="child element-value origin">
+United States Department of Agriculture (USDA) National Agricultural Statistics Service (NASS)
+</div>
+<span class="element-name pubdate">Publication_Date:</span> <span class="element-value pubdate">20260227</span><br/>
+<span class="element-name title">Title:</span> <span class="element-value title">2025 Cropland Data Layer</span><br/>
+<span class="element-name edition">Edition:</span> <span class="element-value edition">2025 Edition</span><br/>
+<span class="element-name geoform">Geospatial_Data_Presentation_Form:</span> <span class="element-value geoform">raster digital data</span><br/>
+<span class="element-name pubinfo">Publication_Information:</span><div class="child">
+<span class="element-name pubplace">Publication_Place:</span>
+<div class="child element-value pubplace">
+USDA NASS Marketing and Information Services Office, Washington, D.C.
+</div>
+<span class="element-name publish">Publisher:</span> <span class="element-value publish">USDA NASS</span><br/>
+</div>
+<span class="element-name othercit">Other_Citation_Details:</span>
+<div class="child element-value othercit">
+Z. Li, R. Mueller, Z. Yang, D. Johnson and P. Willis, &quot;Cloud-Powered Agricultural Mapping: A Revolution Toward 10m Resolution Cropland Data Layers,&quot; IGARSS 2024 - 2024 IEEE International Geoscience and Remote Sensing Symposium, Athens, Greece, 2024, pp. 4081-4084, doi: 10.1109/IGARSS53475.2024.10641079. PDF available at &lt;<a href="https://www.nass.usda.gov/Research_and_Science/Cropland/docs/IGARSS2024_Proceedings_10mCDL_Li_etal.pdf">https://www.nass.usda.gov/Research_and_Science/Cropland/docs/IGARSS2024_Proceedings_10mCDL_Li_etal.pdf</a>&gt;. Data available free for download at &lt;<a href="https://croplandcros.scinet.usda.gov/">https://croplandcros.scinet.usda.gov/</a>&gt;. Frequently Asked Questions at &lt;<a href="https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php">https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php</a>&gt;.
+</div>
+<span class="element-name onlink">Online_Linkage:</span> <span class="element-value onlink">&lt;<a href="https://croplandcros.scinet.usda.gov/">https://croplandcros.scinet.usda.gov/</a>&gt;</span><br/>
+</div>
+</div>
+<span class="element-name descript">Description:</span><div class="child">
+<span class="element-name abstract">Abstract:</span>
+<div class="child element-value abstract">
+The USDA National Agricultural Statistics Service (NASS) Cropland Data Layer (CDL) is an annual raster, geo-referenced, crop-specific land cover data layer produced using satellite imagery and extensive agricultural ground reference data. The program began in 1997 with limited coverage and in 2008 forward expanded coverage to the entire Continental United States. Please note that no farmer reported data are derivable from the Cropland Data Layer.
+<div class="blank"></div>
+The 10-meter 2025 CDL crop classification utilized remote sensing data from harmonized Sentinel-2 MSI Level-2A, Landsat 8, and Landsat 9 Level-2 Collection 2 Tier-1 products, providing surface reflectance (SR) data across multiple spectral bands, including GREEN, RED, NIR, SWIR1, SWIR2, and RedEdge bands 1-4. To mitigate cloud cover, 10-day median composites of surface reflectance and NDVI were created from the cloud-masked Landsat-Sentinel multi-sensor data for the 2025 growing season. Ancillary inputs included the USGS NLCD 2024 Imperviousness Layer, the USGS NLCD 2023 Tree Canopy Layer, and the USGS 3DEP digital elevation model. In addition, mixed sampling strategies and localized training were applied to the 10m CDL production. Additional information: Z. Li, R. Mueller, Z. Yang, D. Johnson and P. Willis, &quot;Cloud-Powered Agricultural Mapping: A Revolution Toward 10m Resolution Cropland Data Layers,&quot; IGARSS 2024 - 2024 IEEE International Geoscience and Remote Sensing Symposium, Athens, Greece, 2024, pp. 4081-4084, doi: 10.1109/IGARSS53475.2024.10641079. PDF available at &lt;<a href="https://www.nass.usda.gov/Research_and_Science/Cropland/docs/IGARSS2024_Proceedings_10mCDL_Li_etal.pdf">https://www.nass.usda.gov/Research_and_Science/Cropland/docs/IGARSS2024_Proceedings_10mCDL_Li_etal.pdf</a>&gt;.
+<div class="blank"></div>
+The 2025 CDL has a spatial resolution of 10 meters and was produced using satellite imagery from Landsat 8 and 9 OLI/TIRS and ESA SENTINEL-2A and -2B collected throughout the growing season. Additional ancillary inputs were used to supplement and improve the land cover classification including the United States Geological Survey (USGS) 3D Elevation Program (3DEP) Elevation Dataset (NED), and the USGS National Land Cover Database imperviousness and Tree Canopy data layers. Agricultural training and validation data are derived from the Farm Service Agency (FSA) Common Land Unit (CLU) Program. Some CDL states incorporate additional crop-specific ground reference obtained from the following non-FSA sources which are detailed in the 'Lineage' Section of this metadata: US Bureau of Reclamation, NASS Citrus Data Layer (internal use only), California Department of Water Resources, Florida Department of Agriculture and Consumer Services Office of Agricultural Water Policy, Cornell University grape/vineyard data, Utah Department of Water Resources, and Washington State Department of Agriculture. The 2024 NLCD was used as non-agricultural training and validation data for the 2025 CDL. Please visit the CDL FAQs and metadata webpages at &lt;<a href="https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php">https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php</a>&gt; to view a complete list of imagery, ancillary inputs, and ground reference used for a specific state and year.
+</div>
+<span class="element-name purpose">Purpose:</span>
+<div class="child element-value purpose">
+The purpose of the Cropland Data Layer Program is to use satellite imagery to (1) provide supplemental acreage estimates to the Agricultural Statistics Board for the state's major commodities and (2) produce digital, crop-specific, categorized geo-referenced output products.
+</div>
+<span class="element-name supplinf">Supplemental_Information:</span>
+<div class="child element-value supplinf">
+The data is available free for download through CroplandCROS at &lt;<a href="https://croplandcros.scinet.usda.gov/">https://croplandcros.scinet.usda.gov/</a>&gt;. Metadata, Frequently Asked Questions (FAQs), and the most current year of data is available free for download at the official website &lt;<a href="https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php">https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php</a>&gt;.
+</div>
+</div>
+<span class="element-name timeperd">Time_Period_of_Content:</span><div class="child">
+<span class="element-name timeinfo">Time_Period_Information:</span><div class="child">
+<span class="element-name rngdates">Range_of_Dates/Times:</span><div class="child">
+<span class="element-name begdate">Beginning_Date:</span> <span class="element-value begdate">20241001</span><br/>
+<span class="element-name enddate">Ending_Date:</span> <span class="element-value enddate">20251231</span><br/>
+</div>
+</div>
+<span class="element-name current">Currentness_Reference:</span> <span class="element-value current">2025 growing season</span><br/>
+</div>
+<span class="element-name status">Status:</span><div class="child">
+<span class="element-name progress">Progress:</span> <span class="element-value progress">Complete</span><br/>
+<span class="element-name update">Maintenance_and_Update_Frequency:</span> <span class="element-value update">annual updates</span><br/>
+</div>
+<span class="element-name spdom">Spatial_Domain:</span><div class="child">
+<span class="element-name bounding">Bounding_Coordinates:</span><div class="child">
+<span class="element-name westbc">West_Bounding_Coordinate:</span> <span class="element-value westbc">-130.2328</span><br/>
+<span class="element-name eastbc">East_Bounding_Coordinate:</span> <span class="element-value eastbc">-63.6722</span><br/>
+<span class="element-name northbc">North_Bounding_Coordinate:</span> <span class="element-value northbc">52.8510</span><br/>
+<span class="element-name southbc">South_Bounding_Coordinate:</span> <span class="element-value southbc">21.7423</span><br/>
+</div>
+</div>
+<span class="element-name keywords">Keywords:</span><div class="child">
+<span class="element-name theme">Theme:</span><div class="child">
+<span class="element-name themekt">Theme_Keyword_Thesaurus:</span> <span class="element-value themekt">NGDA Portfolio Themes</span><br/>
+<span class="element-name themekey">Theme_Keyword:</span> <span class="element-value themekey">National Geospatial Data Asset</span><br/>
+<span class="element-name themekey">Theme_Keyword:</span> <span class="element-value themekey">Land Use Land Cover Theme</span><br/>
+<span class="element-name themekey">Theme_Keyword:</span> <span class="element-value themekey">NGDA</span><br/>
+<span class="element-name themekey">Theme_Keyword:</span> <span class="element-value themekey">NGDA109</span><br/>
+</div>
+<span class="element-name theme">Theme:</span><div class="child">
+<span class="element-name themekt">Theme_Keyword_Thesaurus:</span> <span class="element-value themekt">ISO 19115 Topic Category</span><br/>
+<span class="element-name themekey">Theme_Keyword:</span> <span class="element-value themekey">farming, 001</span><br/>
+<span class="element-name themekey">Theme_Keyword:</span> <span class="element-value themekey">environment, 007</span><br/>
+<span class="element-name themekey">Theme_Keyword:</span> <span class="element-value themekey">imageryBaseMapsEarthCover, 010</span><br/>
+</div>
+<span class="element-name theme">Theme:</span><div class="child">
+<span class="element-name themekt">Theme_Keyword_Thesaurus:</span> <span class="element-value themekt">Global Change Master Directory (GCMD) Science Keywords</span><br/>
+<span class="element-name themekey">Theme_Keyword:</span>
+<div class="child element-value themekey">
+Earth Science &gt; Biosphere &gt; Terrestrial Ecosystems &gt; Agricultural Lands
+</div>
+<span class="element-name themekey">Theme_Keyword:</span> <span class="element-value themekey">Earth Science &gt; Land Surface &gt; Land Use/Land Cover &gt; Land Cover</span><br/>
+</div>
+<span class="element-name theme">Theme:</span><div class="child">
+<span class="element-name themekt">Theme_Keyword_Thesaurus:</span> <span class="element-value themekt">None</span><br/>
+<span class="element-name themekey">Theme_Keyword:</span> <span class="element-value themekey">crop cover</span><br/>
+<span class="element-name themekey">Theme_Keyword:</span> <span class="element-value themekey">cropland</span><br/>
+<span class="element-name themekey">Theme_Keyword:</span> <span class="element-value themekey">agriculture</span><br/>
+<span class="element-name themekey">Theme_Keyword:</span> <span class="element-value themekey">farming</span><br/>
+<span class="element-name themekey">Theme_Keyword:</span> <span class="element-value themekey">land cover</span><br/>
+<span class="element-name themekey">Theme_Keyword:</span> <span class="element-value themekey">crop estimates</span><br/>
+<span class="element-name themekey">Theme_Keyword:</span> <span class="element-value themekey">ESA SENTINEL-2</span><br/>
+<span class="element-name themekey">Theme_Keyword:</span> <span class="element-value themekey">Landsat</span><br/>
+<span class="element-name themekey">Theme_Keyword:</span> <span class="element-value themekey">CroplandCROS</span><br/>
+</div>
+<span class="element-name place">Place:</span><div class="child">
+<span class="element-name placekt">Place_Keyword_Thesaurus:</span> <span class="element-value placekt">Global Change Master Directory (GCMD) Location Keywords</span><br/>
+<span class="element-name placekey">Place_Keyword:</span> <span class="element-value placekey">Continent &gt; North America &gt; United States of America</span><br/>
+</div>
+<span class="element-name place">Place:</span><div class="child">
+<span class="element-name placekt">Place_Keyword_Thesaurus:</span> <span class="element-value placekt">None</span><br/>
+<span class="element-name placekey">Place_Keyword:</span> <span class="element-value placekey">United States</span><br/>
+<span class="element-name placekey">Place_Keyword:</span> <span class="element-value placekey">USA</span><br/>
+<span class="element-name placekey">Place_Keyword:</span> <span class="element-value placekey">CONUS</span><br/>
+</div>
+<span class="element-name temporal">Temporal:</span><div class="child">
+<span class="element-name tempkt">Temporal_Keyword_Thesaurus:</span> <span class="element-value tempkt">None</span><br/>
+<span class="element-name tempkey">Temporal_Keyword:</span> <span class="element-value tempkey">2025</span><br/>
+</div>
+</div>
+<span class="element-name accconst">Access_Constraints:</span> <span class="element-value accconst">none</span><br/>
+<span class="element-name useconst">Use_Constraints:</span>
+<div class="child element-value useconst">
+The USDA NASS Cropland Data Layer and the data offered on the CroplandCROS website is provided to the public as is and is considered public domain and free to redistribute. The USDA NASS does not warrant any conclusions drawn from these data.
+</div>
+<span class="element-name ptcontac">Point_of_Contact:</span><div class="child">
+<span class="element-name cntinfo">Contact_Information:</span><div class="child">
+<span class="element-name cntorgp">Contact_Organization_Primary:</span><div class="child">
+<span class="element-name cntorg">Contact_Organization:</span> <span class="element-value cntorg">USDA NASS, Spatial Analysis Research Section</span><br/>
+<span class="element-name cntper">Contact_Person:</span> <span class="element-value cntper">USDA NASS, Spatial Analysis Research Section staff</span><br/>
+</div>
+<span class="element-name cntaddr">Contact_Address:</span><div class="child">
+<span class="element-name addrtype">Address_Type:</span> <span class="element-value addrtype">mailing and physical address</span><br/>
+<span class="element-name address">Address:</span> <span class="element-value address">1400 Independence Avenue, SW, Room 5029 South Building</span><br/>
+<span class="element-name city">City:</span> <span class="element-value city">Washington</span><br/>
+<span class="element-name state">State_or_Province:</span> <span class="element-value state">District of Columbia</span><br/>
+<span class="element-name postal">Postal_Code:</span> <span class="element-value postal">20250-2001</span><br/>
+<span class="element-name country">Country:</span> <span class="element-value country">USA</span><br/>
+</div>
+<span class="element-name cntvoice">Contact_Voice_Telephone:</span> <span class="element-value cntvoice">800-727-9540</span><br/>
+<span class="element-name cntfax">Contact_Facsimile_Telephone:</span> <span class="element-value cntfax">855-493-0447</span><br/>
+<span class="element-name cntemail">Contact_Electronic_Mail_Address:</span> <span class="element-value cntemail">SM.NASS.RDD.GIB@usda.gov</span><br/>
+</div>
+</div>
+<span class="element-name datacred">Data_Set_Credit:</span> <span class="element-value datacred">USDA National Agricultural Statistics Service</span><br/>
+<span class="element-name secinfo">Security_Information:</span><div class="child">
+<span class="element-name secsys">Security_Classification_System:</span> <span class="element-value secsys">None</span><br/>
+<span class="element-name secclass">Security_Classification:</span> <span class="element-value secclass">Unclassified</span><br/>
+<span class="element-name sechandl">Security_Handling_Description:</span> <span class="element-value sechandl">None</span><br/>
+</div>
+<span class="element-name native">Native_Data_Set_Environment:</span>
+<div class="child element-value native">
+Microsoft Windows 10 and 11 Enterprise; Google Earth Engine &lt;<a href="https://earthengine.google.com/">https://earthengine.google.com/</a>&gt;; ERDAS Imagine Version 2018 &lt;<a href="https://www.hexagongeospatial.com/">https://www.hexagongeospatial.com/</a>&gt;; ESRI ArcGIS Pro 3.4.4 &lt;<a href="https://www.esri.com/">https://www.esri.com/</a>&gt;.
+<div class="blank"></div>
+Beginning in 2024, the CDL uses Google Earth Engine to produce the land cover classification. ERDAS Imagine is used in the pre- and post-processing of all raster-based data. ESRI ArcGIS is used to prepare the vector-based Farm Service Agency (FSA) Common Land Unit (CLU) training and validation data. The CDL methodology from 2007 to 2023 used Rulequest See5.0 software to create a decision-tree based classifier. The NLCD Mapping Tool was used to apply the See5.0 decision-tree via ERDAS Imagine. Pre-2007 CDLs were created using in-house software (Peditor) based upon a maximum likelihood classifier approach. Please visit the CDL FAQs at &lt;<a href="https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php">https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php</a>&gt; to verify the methodology used for a specific state and year.
+</div>
+</div>
+</div>
+<div class="major-section" id="2">
+<span class="element-name dataqual">Data_Quality_Information:</span><div class="child">
+<span class="element-name attracc">Attribute_Accuracy:</span><div class="child">
+<span class="element-name attraccr">Attribute_Accuracy_Report:</span>
+<div class="child element-value attraccr">
+If the following table does not display properly, then please visit the CDL Metadata webpage at &lt;<a href="https://www.nass.usda.gov/Research_and_Science/Cropland/metadata/meta.php">https://www.nass.usda.gov/Research_and_Science/Cropland/metadata/meta.php</a>&gt; to view the original file. Accuracy at the individual state-level can be viewed at the CDL Metadata webpage.
+<div class="blank"></div>
+<pre>
+USDA National Agricultural Statistics Service, 2025 Cropland Data Layer
+STATEWIDE AGRICULTURAL ACCURACY REPORT
+
+Crop-specific covers only               *Correct   Accuracy      Error      Kappa
+-------------------------                -------   --------     ------      -----
+OVERALL ACCURACY**                     2,631,177     75.43%     24.57%      0.712
+
+Cover                       Attribute   *Correct Producer's   Omission                User's Commission     Cond'l
+Type                             Code     Pixels   Accuracy      Error      Kappa   Accuracy      Error      Kappa
+----                             ----     ------   --------      -----      -----   --------      -----      -----
+Corn                                1    921,280      92.2%       7.8%      0.918      91.2%       8.8%      0.908
+Cotton                              2     94,024      85.0%      15.0%      0.850      86.5%      13.5%      0.864
+Rice                                3     34,986      95.7%       4.4%      0.956      91.4%       8.6%      0.914
+Sorghum                             4     69,213      76.4%      23.6%      0.763      78.7%      21.3%      0.786
+Soybeans                            5    696,385      91.0%       9.0%      0.907      89.6%      10.4%      0.892
+Sunflower                           6     11,614      79.2%      20.8%      0.792      87.8%      12.2%      0.878
+Peanuts                            10     22,174      89.5%      10.6%      0.894      78.6%      21.4%      0.785
+Tobacco                            11        402      31.6%      68.5%      0.316      79.8%      20.2%      0.798
+Sweet Corn                         12      1,211      49.7%      50.3%      0.497      74.9%      25.1%      0.749
+Pop or Orn Corn                    13      2,041      70.2%      29.8%      0.702      79.9%      20.1%      0.799
+Mint                               14        465      74.8%      25.2%      0.748      85.0%      15.0%      0.850
+Barley                             21     16,542      67.7%      32.3%      0.677      70.9%      29.1%      0.709
+Durum Wheat                        22     19,821      74.2%      25.8%      0.742      75.8%      24.2%      0.758
+Spring Wheat                       23     86,527      84.9%      15.1%      0.848      83.1%      16.9%      0.830
+Winter Wheat                       24    206,712      85.5%      14.5%      0.853      82.6%      17.4%      0.824
+Other Small Grains                 25         83      33.6%      66.4%      0.336      77.6%      22.4%      0.776
+Dbl Crop WinWht/Soybeans           26     32,668      75.0%      25.0%      0.749      83.0%      17.0%      0.830
+Rye                                27      3,714      41.3%      58.7%      0.413      53.7%      46.3%      0.536
+Oats                               28     10,890      46.6%      53.4%      0.465      59.3%      40.7%      0.592
+Millet                             29      5,949      54.4%      45.6%      0.544      71.2%      28.8%      0.712
+Speltz                             30         51      22.9%      77.1%      0.229      62.2%      37.8%      0.622
+Canola                             31     23,207      92.4%       7.6%      0.924      90.8%       9.2%      0.908
+Flaxseed                           32      2,137      54.3%      45.7%      0.543      79.2%      20.8%      0.792
+Safflower                          33      1,412      69.6%      30.4%      0.696      82.1%      17.9%      0.821
+Rape Seed                          34          9      18.0%      82.0%      0.180      50.0%      50.0%      0.500
+Mustard                            35      1,335      80.4%      19.6%      0.804      81.2%      18.8%      0.812
+Alfalfa                            36     89,730      67.3%      32.8%      0.670      67.7%      32.3%      0.675
+Other Hay/Non Alfalfa              37     40,327      32.1%      67.9%      0.316      25.8%      74.2%      0.254
+Camelina                           38        360      47.9%      52.1%      0.479      58.3%      41.7%      0.583
+Buckwheat                          39        136      47.6%      52.5%      0.476      81.0%      19.0%      0.810
+Sugarbeets                         41      7,232      91.9%       8.1%      0.919      90.9%       9.1%      0.909
+Dry Beans                          42     11,047      78.4%      21.6%      0.784      84.0%      16.0%      0.840
+Potatoes                           43      7,893      86.8%      13.2%      0.868      88.8%      11.2%      0.888
+Other Crops                        44        646      35.7%      64.3%      0.357      60.5%      39.5%      0.605
+Sugarcane                          45     13,706      92.6%       7.4%      0.926      91.1%       8.9%      0.911
+Sweet Potatoes                     46      1,013      76.3%      23.7%      0.763      82.9%      17.1%      0.829
+Misc Vegs &amp; Fruits                 47        108      13.0%      87.0%      0.130      51.7%      48.3%      0.517
+Watermelons                        48        341      41.6%      58.4%      0.416      66.2%      33.8%      0.662
+Onions                             49        942      70.8%      29.2%      0.708      80.9%      19.1%      0.809
+Cucumbers                          50        273      58.6%      41.4%      0.586      69.6%      30.4%      0.696
+Chick Peas                         51      6,065      81.4%      18.7%      0.813      85.7%      14.3%      0.857
+Lentils                            52     10,572      82.1%      17.9%      0.821      79.7%      20.3%      0.797
+Peas                               53     13,067      78.9%      21.1%      0.789      79.2%      20.8%      0.792
+Tomatoes                           54      2,231      83.0%      17.0%      0.830      87.9%      12.1%      0.879
+Caneberries                        55         61      50.4%      49.6%      0.504      77.2%      22.8%      0.772
+Hops                               56        479      82.4%      17.6%      0.824      77.5%      22.5%      0.775
+Herbs                              57        914      49.4%      50.6%      0.494      67.0%      33.0%      0.670
+Clover/Wildflowers                 58        746      30.5%      69.5%      0.305      53.0%      47.0%      0.530
+Sod/Grass Seed                     59      4,664      48.0%      52.0%      0.480      62.8%      37.2%      0.628
+Switchgrass                        60         44       6.6%      93.4%      0.066      36.7%      63.3%      0.367
+Fallow/Idle Cropland               61     73,869      76.1%      23.9%      0.760      73.4%      26.6%      0.733
+Shrubland                          64     27,145      59.2%      40.8%      0.591      65.0%      35.0%      0.650
+Cherries                           66      1,082      45.9%      54.1%      0.459      64.6%      35.4%      0.646
+Peaches                            67        991      44.3%      55.7%      0.443      66.4%      33.6%      0.664
+Apples                             68      2,324      55.1%      44.9%      0.551      72.6%      27.4%      0.726
+Grapes                             69     11,460      70.6%      29.4%      0.706      78.3%      21.7%      0.783
+Christmas Trees                    70        207      11.7%      88.3%      0.117      48.8%      51.2%      0.488
+Other Tree Crops                   71        462      33.9%      66.2%      0.338      68.9%      31.1%      0.689
+Citrus                             72      4,661      75.1%      24.9%      0.750      74.9%      25.1%      0.749
+Pecans                             74      3,883      49.4%      50.6%      0.494      67.1%      32.9%      0.670
+Almonds                            75     19,748      93.1%       6.9%      0.931      81.9%      18.1%      0.819
+Walnuts                            76      4,895      85.8%      14.2%      0.858      76.6%      23.4%      0.766
+Pears                              77        294      37.8%      62.2%      0.378      67.4%      32.6%      0.674
+Aquaculture                        92      4,179      79.0%      21.0%      0.790      82.7%      17.3%      0.827
+Pistachios                        204      7,750      87.6%      12.4%      0.876      86.4%      13.6%      0.864
+Triticale                         205      4,909      42.6%      57.4%      0.425      51.2%      48.8%      0.512
+Carrots                           206        237      50.8%      49.3%      0.507      65.3%      34.7%      0.653
+Asparagus                         207          3      16.7%      83.3%      0.167      50.0%      50.0%      0.500
+Garlic                            208        250      74.2%      25.8%      0.742      85.6%      14.4%      0.856
+Cantaloupes                       209         83      45.1%      54.9%      0.451      56.8%      43.2%      0.568
+Prunes                            210        495      55.1%      44.9%      0.551      71.3%      28.7%      0.713
+Olives                            211        624      38.8%      61.2%      0.388      70.7%      29.3%      0.707
+Oranges                           212      2,232      74.4%      25.6%      0.744      53.4%      46.6%      0.534
+Honeydew Melons                   213         16      28.6%      71.4%      0.286      76.2%      23.8%      0.762
+Broccoli                          214         63      41.7%      58.3%      0.417      45.0%      55.0%      0.450
+Avocados                          215        681      55.0%      45.0%      0.550      67.0%      33.0%      0.670
+Peppers                           216         91      32.2%      67.8%      0.322      55.8%      44.2%      0.558
+Pomegranates                      217        223      44.3%      55.7%      0.443      79.4%      20.6%      0.794
+Nectarines                        218          0       0.0%     100.0%      0.000       0.0%     100.0%      0.000
+Greens                            219        107      41.5%      58.5%      0.415      47.3%      52.7%      0.473
+Plums                             220        134      30.1%      69.9%      0.301      39.5%      60.5%      0.395
+Strawberries                      221         93      45.4%      54.6%      0.454      69.9%      30.1%      0.699
+Squash                            222         59      22.6%      77.4%      0.226      52.2%      47.8%      0.522
+Apricots                          223         43      18.1%      81.9%      0.181      47.8%      52.2%      0.478
+Vetch                             224         91      55.2%      44.9%      0.552      81.3%      18.8%      0.812
+Dbl Crop WinWht/Corn              225      2,578      47.9%      52.1%      0.479      62.3%      37.7%      0.623
+Dbl Crop Oats/Corn                226        560      53.7%      46.3%      0.537      73.8%      26.2%      0.738
+Lettuce                           227        203      59.0%      41.0%      0.590      49.9%      50.1%      0.499
+Dbl Crop Triticale/Corn           228      2,325      49.9%      50.1%      0.499      71.4%      28.6%      0.714
+Pumpkins                          229        257      26.7%      73.3%      0.267      66.2%      33.8%      0.662
+Dbl Crop Lettuce/Cantaloupe       231         37      75.5%      24.5%      0.755      92.5%       7.5%      0.925
+Dbl Crop Lettuce/Cotton           232        102      89.5%      10.5%      0.895      92.7%       7.3%      0.927
+Dbl Crop WinWht/Sorghum           236      2,444      46.2%      53.8%      0.462      51.8%      48.2%      0.518
+Dbl Crop Barley/Corn              237        274      44.2%      55.8%      0.442      70.6%      29.4%      0.706
+Dbl Crop WinWht/Cotton            238      1,023      42.5%      57.6%      0.424      45.6%      54.4%      0.456
+Dbl Crop Soybeans/Oats            240        297      30.5%      69.5%      0.305      56.6%      43.4%      0.566
+Dbl Crop Corn/Soybeans            241         62      36.3%      63.7%      0.363      55.9%      44.1%      0.559
+Blueberries                       242        761      35.3%      64.7%      0.353      67.0%      33.0%      0.670
+Cabbage                           243        124      43.8%      56.2%      0.438      55.6%      44.4%      0.556
+Cauliflower                       244         25      32.1%      68.0%      0.321      43.9%      56.1%      0.439
+Celery                            245         13      31.0%      69.1%      0.310      52.0%      48.0%      0.520
+Radishes                          246         48      42.5%      57.5%      0.425      73.8%      26.2%      0.738
+Turnips                           247          0       0.0%     100.0%      0.000       0.0%     100.0%      0.000
+Eggplants                         248          1       8.3%      91.7%      0.083      50.0%      50.0%      0.500
+Gourds                            249          7      50.0%      50.0%      0.500      50.0%      50.0%      0.500
+Cranberries                       250         29      16.2%      83.8%      0.162      90.6%       9.4%      0.906
+Dbl Crop Barley/Soybeans          254        498      46.1%      53.9%      0.461      74.2%      25.8%      0.742
+
+*Correct Pixels represents the total number of independent validation pixels correctly identified in the error matrix.
+**The Overall Accuracy represents only the FSA row crops and annual fruit and vegetables (codes 1-61, 66-80, 92 and 200-255).
+FSA-sampled grass and pasture. Non-agricultural and NLCD-sampled categories (codes 62-65, 81-91 and 93-199) are not included in the Overall Accuracy.
+</pre>
+The accuracy of the non-agricultural land cover classes within the Cropland Data Layer is entirely dependent upon the USGS, National Land Cover Database. Thus, the USDA NASS recommends that users consider the NLCD for studies involving non-agricultural land cover. For more information on the accuracy of the NLCD please reference &lt;<a href="https://www.mrlc.gov/">https://www.mrlc.gov/</a>&gt;.
+</div>
+<span class="element-name qattracc">Quantitative_Attribute_Accuracy_Assessment:</span><div class="child">
+<span class="element-name attraccv">Attribute_Accuracy_Value:</span>
+<div class="child element-value attraccv">
+Classification accuracy is generally 85% to 95% correct for the major crop-specific land cover categories.
+</div>
+<span class="element-name attracce">Attribute_Accuracy_Explanation:</span>
+<div class="child element-value attracce">
+The strength and emphasis of the CDL is crop-specific land cover categories. The accuracy of the CDL non-agricultural land cover classes is entirely dependent upon the USGS, National Land Cover Database. Thus, the USDA NASS recommends that users consider the NLCD for studies involving non-agricultural land cover.
+<div class="blank"></div>
+<div class="blank"></div>
+These definitions of accuracy statistics were derived from the following book: Congalton, Russell G. and Kass Green. Assessing the Accuracy of Remotely Sensed Data: Principles and Practices. Boca Raton, Florida: CRC Press, Inc. 1999. The 'Producer's Accuracy' is calculated for each cover type in the ground truth and indicates the probability that a ground truth pixel will be correctly mapped (across all cover types) and measures 'errors of omission'. An 'Omission Error' occurs when a pixel is excluded from the category to which it belongs in the validation dataset. The 'User's Accuracy' indicates the probability that a pixel from the CDL classification actually matches the ground truth data and measures 'errors of commission'. The 'Commission Error' represent when a pixel is included in an incorrect category according to the validation data. It is important to take into consideration errors of omission and commission. For example, if you classify every pixel in a scene to 'wheat', then you have 100% Producer's Accuracy for the wheat category and 0% Omission Error. However, you would also have a very high error of commission as all other crop types would be included in the incorrect category. The 'Kappa' is a measure of agreement based on the difference between the actual agreement in the error matrix (i.e., the agreement between the remotely sensed classification and the reference data as indicated by the major diagonal) and the chance agreement which is indicated by the row and column totals. The 'Conditional Kappa Coefficient' is the agreement for an individual category within the entire error matrix.
+</div>
+</div>
+</div>
+<span class="element-name logic">Logical_Consistency_Report:</span>
+<div class="child element-value logic">
+The Cropland Data Layer (CDL) has been produced using training and independent validation data from the Farm Service Agency (FSA) Common Land Unit (CLU) Program and United States Geological Survey (USGS) National Land Cover Database (NLCD). More information about the FSA CLU Program can be found at &lt;<a href="https://www.fsa.usda.gov/">https://www.fsa.usda.gov/</a>&gt;. More information about the NLCD can be found at &lt;<a href="https://www.mrlc.gov/">https://www.mrlc.gov/</a>&gt;. The CDL encompasses the entire Continental United States unless noted otherwise in the 'Completeness Report' section of this metadata file.
+</div>
+<span class="element-name complete">Completeness_Report:</span> <span class="element-value complete">The 2025 CDL covers the Continental United States.</span><br/>
+<span class="element-name posacc">Positional_Accuracy:</span><div class="child">
+<span class="element-name horizpa">Horizontal_Positional_Accuracy:</span><div class="child">
+<span class="element-name horizpar">Horizontal_Positional_Accuracy_Report:</span>
+<div class="child element-value horizpar">
+The Cropland Data Layer retains the spatial attributes of the input imagery. The Landsat 8 and 9 OLI/TIRS imagery uses the Collection 2 Level-1 specifications. Please reference the metadata on the USGS Glovis website for the positional accuracy of each Landsat scene. The Sentinel 2A and 2B imagery uses using the S2MSI1C product type which is orthorectified Top-of-Atmosphere reflectance. Please reference the metadata on the Copernicus website for positional accuracy details.
+</div>
+</div>
+</div>
+<span class="element-name lineage">Lineage:</span><div class="child">
+<span class="element-name srcinfo">Source_Information:</span><div class="child">
+<span class="element-name srccite">Source_Citation:</span><div class="child">
+<span class="element-name citeinfo">Citation_Information:</span><div class="child">
+<span class="element-name origin">Originator:</span> <span class="element-value origin">European Space Agency (ESA)</span><br/>
+<span class="element-name pubdate">Publication_Date:</span> <span class="element-value pubdate">2025</span><br/>
+<span class="element-name title">Title:</span> <span class="element-value title">SENTINEL-2</span><br/>
+<span class="element-name geoform">Geospatial_Data_Presentation_Form:</span> <span class="element-value geoform">remote-sensing image</span><br/>
+<span class="element-name pubinfo">Publication_Information:</span><div class="child">
+<span class="element-name pubplace">Publication_Place:</span> <span class="element-value pubplace">European Commission, Brussels (Belgium)</span><br/>
+<span class="element-name publish">Publisher:</span> <span class="element-value publish">Copernicus - European Commission</span><br/>
+</div>
+<span class="element-name othercit">Other_Citation_Details:</span>
+<div class="child element-value othercit">
+The ESA SENTINEL-2 satellite sensor operates in twelve spectral bands at spatial resolutions varying from 10 to 60 meters. Additional information about the data can be obtained at &lt;<a href="http://www.esa.int/">http://www.esa.int/</a>&gt;. Refer to the 'Supplemental Information' Section of this metadata file for specific scene date, path, row and quadrants used as classification inputs.
+</div>
+</div>
+</div>
+<span class="element-name srcscale">Source_Scale_Denominator:</span> <span class="element-value srcscale">10 meter</span><br/>
+<span class="element-name typesrc">Type_of_Source_Media:</span> <span class="element-value typesrc">online download</span><br/>
+<span class="element-name srctime">Source_Time_Period_of_Content:</span><div class="child">
+<span class="element-name timeinfo">Time_Period_Information:</span><div class="child">
+<span class="element-name rngdates">Range_of_Dates/Times:</span><div class="child">
+<span class="element-name begdate">Beginning_Date:</span> <span class="element-value begdate">20241001</span><br/>
+<span class="element-name enddate">Ending_Date:</span> <span class="element-value enddate">20251231</span><br/>
+</div>
+</div>
+<span class="element-name srccurr">Source_Currentness_Reference:</span> <span class="element-value srccurr">ground condition</span><br/>
+</div>
+<span class="element-name srccitea">Source_Citation_Abbreviation:</span> <span class="element-value srccitea">SENTINEL-2</span><br/>
+<span class="element-name srccontr">Source_Contribution:</span> <span class="element-value srccontr">Raw data used in land cover spectral signature analysis</span><br/>
+</div>
+<span class="element-name srcinfo">Source_Information:</span><div class="child">
+<span class="element-name srccite">Source_Citation:</span><div class="child">
+<span class="element-name citeinfo">Citation_Information:</span><div class="child">
+<span class="element-name origin">Originator:</span>
+<div class="child element-value origin">
+United States Geological Survey (USGS) Earth Resources Observation and Science (EROS)
+</div>
+<span class="element-name pubdate">Publication_Date:</span> <span class="element-value pubdate">2025</span><br/>
+<span class="element-name title">Title:</span>
+<div class="child element-value title">
+Landsat 8 and 9 Operational Land Imager and Thermal Infrared Sensor (OLI/TIRS)
+</div>
+<span class="element-name geoform">Geospatial_Data_Presentation_Form:</span> <span class="element-value geoform">remote-sensing image</span><br/>
+<span class="element-name pubinfo">Publication_Information:</span><div class="child">
+<span class="element-name pubplace">Publication_Place:</span> <span class="element-value pubplace">Sioux Falls, South Dakota 57198-001</span><br/>
+<span class="element-name publish">Publisher:</span> <span class="element-value publish">USGS, EROS</span><br/>
+</div>
+<span class="element-name othercit">Other_Citation_Details:</span>
+<div class="child element-value othercit">
+The Landsat 8 and 9 OLI/TIRS data are free for download through the following website &lt;<a href="https://glovis.usgs.gov/">https://glovis.usgs.gov/</a>&gt;. Additional information about Landsat data can be obtained at &lt;<a href="https://www.usgs.gov/centers/eros">https://www.usgs.gov/centers/eros</a>&gt;. Refer to the 'Supplemental Information' Section of this metadata file for specific scene date, path and rows used as classification inputs.
+</div>
+</div>
+</div>
+<span class="element-name srcscale">Source_Scale_Denominator:</span> <span class="element-value srcscale">30 meter</span><br/>
+<span class="element-name typesrc">Type_of_Source_Media:</span> <span class="element-value typesrc">online download</span><br/>
+<span class="element-name srctime">Source_Time_Period_of_Content:</span><div class="child">
+<span class="element-name timeinfo">Time_Period_Information:</span><div class="child">
+<span class="element-name rngdates">Range_of_Dates/Times:</span><div class="child">
+<span class="element-name begdate">Beginning_Date:</span> <span class="element-value begdate">20241001</span><br/>
+<span class="element-name enddate">Ending_Date:</span> <span class="element-value enddate">20251231</span><br/>
+</div>
+</div>
+<span class="element-name srccurr">Source_Currentness_Reference:</span> <span class="element-value srccurr">ground condition</span><br/>
+</div>
+<span class="element-name srccitea">Source_Citation_Abbreviation:</span> <span class="element-value srccitea">Landsat 8 and Landsat 9</span><br/>
+<span class="element-name srccontr">Source_Contribution:</span> <span class="element-value srccontr">Raw data used in land cover spectral signature analysis</span><br/>
+</div>
+<span class="element-name srcinfo">Source_Information:</span><div class="child">
+<span class="element-name srccite">Source_Citation:</span><div class="child">
+<span class="element-name citeinfo">Citation_Information:</span><div class="child">
+<span class="element-name origin">Originator:</span>
+<div class="child element-value origin">
+United States Geological Survey (USGS) National Geospatial Program
+</div>
+<span class="element-name pubdate">Publication_Date:</span> <span class="element-value pubdate">2025</span><br/>
+<span class="element-name title">Title:</span> <span class="element-value title">3D Elevation Program (3DEP)</span><br/>
+<span class="element-name geoform">Geospatial_Data_Presentation_Form:</span> <span class="element-value geoform">remote-sensing image</span><br/>
+<span class="element-name pubinfo">Publication_Information:</span><div class="child">
+<span class="element-name pubplace">Publication_Place:</span> <span class="element-value pubplace">Sioux Falls, South Dakota 57198 USA</span><br/>
+<span class="element-name publish">Publisher:</span> <span class="element-value publish">USGS</span><br/>
+</div>
+<span class="element-name othercit">Other_Citation_Details:</span>
+<div class="child element-value othercit">
+The 3D Elevation Program (3DEP) is used as an ancillary data source in the production of the Cropland Data Layer. More information can be found at &lt;<a href="https://www.usgs.gov/3d-elevation-program">https://www.usgs.gov/3d-elevation-program</a>&gt;. Refer to the 'Supplemental Information' Section of this metadata file for the complete list of ancillary data sources used as classification inputs.
+</div>
+</div>
+</div>
+<span class="element-name srcscale">Source_Scale_Denominator:</span> <span class="element-value srcscale">24000</span><br/>
+<span class="element-name typesrc">Type_of_Source_Media:</span> <span class="element-value typesrc">online</span><br/>
+<span class="element-name srctime">Source_Time_Period_of_Content:</span><div class="child">
+<span class="element-name timeinfo">Time_Period_Information:</span><div class="child">
+<span class="element-name sngdate">Single_Date/Time:</span><div class="child">
+<span class="element-name caldate">Calendar_Date:</span> <span class="element-value caldate">unknown</span><br/>
+</div>
+</div>
+<span class="element-name srccurr">Source_Currentness_Reference:</span> <span class="element-value srccurr">ground condition</span><br/>
+</div>
+<span class="element-name srccitea">Source_Citation_Abbreviation:</span> <span class="element-value srccitea">3DEP</span><br/>
+<span class="element-name srccontr">Source_Contribution:</span>
+<div class="child element-value srccontr">
+spatial and attribute information used in land cover spectral signature analysis
+</div>
+</div>
+<span class="element-name srcinfo">Source_Information:</span><div class="child">
+<span class="element-name srccite">Source_Citation:</span><div class="child">
+<span class="element-name citeinfo">Citation_Information:</span><div class="child">
+<span class="element-name origin">Originator:</span>
+<div class="child element-value origin">
+United States Geological Survey (USGS) Earth Resources Observation and Science (EROS) Data Center
+</div>
+<span class="element-name pubdate">Publication_Date:</span> <span class="element-value pubdate">2024</span><br/>
+<span class="element-name title">Title:</span> <span class="element-value title">National Land Cover Database 2024 (NLCD 2024)</span><br/>
+<span class="element-name geoform">Geospatial_Data_Presentation_Form:</span> <span class="element-value geoform">remote-sensing image</span><br/>
+<span class="element-name pubinfo">Publication_Information:</span><div class="child">
+<span class="element-name pubplace">Publication_Place:</span> <span class="element-value pubplace">Sioux Falls, South Dakota 57198 USA</span><br/>
+<span class="element-name publish">Publisher:</span> <span class="element-value publish">USGS, EROS Data Center</span><br/>
+</div>
+<span class="element-name othercit">Other_Citation_Details:</span>
+<div class="child element-value othercit">
+The NLCD 2024 land cover was used as ground training and validation for non-agricultural categories. Additionally, the USGS NLCD 2024 Imperviousness and 2023 Tree Canopy data layers were used as an ancillary data sources in the Cropland Data Layer classification process. More information on the NLCD can be found at &lt;<a href="https://www.mrlc.gov/">https://www.mrlc.gov/</a>&gt;. Refer to the 'Supplemental Information' Section of this metadata file for the complete list of ancillary data sources used as classification inputs.
+</div>
+</div>
+</div>
+<span class="element-name srcscale">Source_Scale_Denominator:</span> <span class="element-value srcscale">30 meter</span><br/>
+<span class="element-name typesrc">Type_of_Source_Media:</span> <span class="element-value typesrc">online</span><br/>
+<span class="element-name srctime">Source_Time_Period_of_Content:</span><div class="child">
+<span class="element-name timeinfo">Time_Period_Information:</span><div class="child">
+<span class="element-name sngdate">Single_Date/Time:</span><div class="child">
+<span class="element-name caldate">Calendar_Date:</span> <span class="element-value caldate">unknown</span><br/>
+</div>
+</div>
+<span class="element-name srccurr">Source_Currentness_Reference:</span> <span class="element-value srccurr">ground condition</span><br/>
+</div>
+<span class="element-name srccitea">Source_Citation_Abbreviation:</span> <span class="element-value srccitea">NLCD</span><br/>
+<span class="element-name srccontr">Source_Contribution:</span> <span class="element-value srccontr">Raw data used in land cover spectral signature analysis</span><br/>
+</div>
+<span class="element-name srcinfo">Source_Information:</span><div class="child">
+<span class="element-name srccite">Source_Citation:</span><div class="child">
+<span class="element-name citeinfo">Citation_Information:</span><div class="child">
+<span class="element-name origin">Originator:</span>
+<div class="child element-value origin">
+United States Department of Agriculture (USDA) Farm Service Agency (FSA)
+</div>
+<span class="element-name pubdate">Publication_Date:</span> <span class="element-value pubdate">2025</span><br/>
+<span class="element-name title">Title:</span> <span class="element-value title">USDA, FSA Common Land Unit (CLU)</span><br/>
+<span class="element-name geoform">Geospatial_Data_Presentation_Form:</span> <span class="element-value geoform">vector digital data</span><br/>
+<span class="element-name pubinfo">Publication_Information:</span><div class="child">
+<span class="element-name pubplace">Publication_Place:</span> <span class="element-value pubplace">Salt Lake City, Utah 84119-2020 USA</span><br/>
+<span class="element-name publish">Publisher:</span> <span class="element-value publish">USDA, FSA Aerial Photography Field Office</span><br/>
+</div>
+<span class="element-name othercit">Other_Citation_Details:</span>
+<div class="child element-value othercit">
+Access to the USDA, Farm Service Agency (FSA) Common Land Unit (CLU) digital data set is currently limited to FSA and Agency partnerships. During the current growing season, producers enrolled in FSA programs report their growing intentions, crops and acreage to USDA Field Service Centers. Their field boundaries are digitized in a standardized GIS data layer and the associated attribute information is maintained in a database known as 578 Administrative Data. This CLU/578 dataset provides a comprehensive and robust agricultural training and validation data set for the Cropland Data Layer. Additional information about the CLU Program can be found at &lt;<a href="https://www.fsa.usda.gov/">https://www.fsa.usda.gov/</a>&gt;.
+</div>
+</div>
+</div>
+<span class="element-name srcscale">Source_Scale_Denominator:</span> <span class="element-value srcscale">4800</span><br/>
+<span class="element-name typesrc">Type_of_Source_Media:</span> <span class="element-value typesrc">online</span><br/>
+<span class="element-name srctime">Source_Time_Period_of_Content:</span><div class="child">
+<span class="element-name timeinfo">Time_Period_Information:</span><div class="child">
+<span class="element-name sngdate">Single_Date/Time:</span><div class="child">
+<span class="element-name caldate">Calendar_Date:</span> <span class="element-value caldate">2025</span><br/>
+</div>
+</div>
+<span class="element-name srccurr">Source_Currentness_Reference:</span> <span class="element-value srccurr">ground condition, updated annually</span><br/>
+</div>
+<span class="element-name srccitea">Source_Citation_Abbreviation:</span> <span class="element-value srccitea">FSA CLU</span><br/>
+<span class="element-name srccontr">Source_Contribution:</span>
+<div class="child element-value srccontr">
+spatial and attribute information used in the spectral signature training and validation of agricultural land cover
+</div>
+</div>
+<span class="element-name srcinfo">Source_Information:</span><div class="child">
+<span class="element-name srccite">Source_Citation:</span><div class="child">
+<span class="element-name citeinfo">Citation_Information:</span><div class="child">
+<span class="element-name origin">Originator:</span> <span class="element-value origin">California Department of Water Resources (DWR)</span><br/>
+<span class="element-name pubdate">Publication_Date:</span> <span class="element-value pubdate">2025</span><br/>
+<span class="element-name title">Title:</span> <span class="element-value title">Statewide Land Use 2023 (Provisional)</span><br/>
+<span class="element-name geoform">Geospatial_Data_Presentation_Form:</span> <span class="element-value geoform">vector digital data</span><br/>
+<span class="element-name pubinfo">Publication_Information:</span><div class="child">
+<span class="element-name pubplace">Publication_Place:</span> <span class="element-value pubplace">Sacramento, California 94236-0001 USA</span><br/>
+<span class="element-name publish">Publisher:</span> <span class="element-value publish">California Department of Water Resources (DWR)</span><br/>
+</div>
+<span class="element-name othercit">Other_Citation_Details:</span>
+<div class="child element-value othercit">
+(California only dataset) The California Department of Water Resources Land Use Program data is used as additional crop-specific ground reference training and validation for tree crops and vineyards in California. More information about California Department of Water Resources Land Use Program can be found online at &lt;<a href="https://data.cnra.ca.gov/dataset/statewide-crop-mapping">https://data.cnra.ca.gov/dataset/statewide-crop-mapping</a>&gt; and &lt;<a href="https://www.landiq.com/">https://www.landiq.com/</a>&gt;.
+</div>
+</div>
+</div>
+<span class="element-name srcscale">Source_Scale_Denominator:</span> <span class="element-value srcscale">4800</span><br/>
+<span class="element-name typesrc">Type_of_Source_Media:</span> <span class="element-value typesrc">online</span><br/>
+<span class="element-name srctime">Source_Time_Period_of_Content:</span><div class="child">
+<span class="element-name timeinfo">Time_Period_Information:</span><div class="child">
+<span class="element-name sngdate">Single_Date/Time:</span><div class="child">
+<span class="element-name caldate">Calendar_Date:</span> <span class="element-value caldate">2023</span><br/>
+</div>
+</div>
+<span class="element-name srccurr">Source_Currentness_Reference:</span> <span class="element-value srccurr">ground condition</span><br/>
+</div>
+<span class="element-name srccitea">Source_Citation_Abbreviation:</span> <span class="element-value srccitea">LandIQ</span><br/>
+<span class="element-name srccontr">Source_Contribution:</span>
+<div class="child element-value srccontr">
+spatial and attribute information used in the spectral signature training and validation of agricultural land cover
+</div>
+</div>
+<span class="element-name srcinfo">Source_Information:</span><div class="child">
+<span class="element-name srccite">Source_Citation:</span><div class="child">
+<span class="element-name citeinfo">Citation_Information:</span><div class="child">
+<span class="element-name origin">Originator:</span>
+<div class="child element-value origin">
+United States Department of Interior, Bureau of Reclamation, Lower Colorado Region
+</div>
+<span class="element-name pubdate">Publication_Date:</span> <span class="element-value pubdate">2025</span><br/>
+<span class="element-name title">Title:</span>
+<div class="child element-value title">
+Lower Colorado River Water Accounting System (LCRAS) GIS data layer
+</div>
+<span class="element-name geoform">Geospatial_Data_Presentation_Form:</span> <span class="element-value geoform">vector digital data</span><br/>
+<span class="element-name pubinfo">Publication_Information:</span><div class="child">
+<span class="element-name pubplace">Publication_Place:</span> <span class="element-value pubplace">Boulder City, NV 89006-1470, USA</span><br/>
+<span class="element-name publish">Publisher:</span>
+<div class="child element-value publish">
+United States Department of Interior, Bureau of Reclamation, Lower Colorado Region
+</div>
+</div>
+<span class="element-name othercit">Other_Citation_Details:</span>
+<div class="child element-value othercit">
+(Arizona and California only dataset) The Lower Colorado River Water Accounting System (LCRAS) GIS data layer contains an annually updated record of crop types that was used to supplement the training and validation of the Cropland Data Layer. The area covered is Southern California and Southwest Arizona. For more details, please reference the Bureau of Reclamation website &lt;<a href="https://www.usbr.gov/lc/">https://www.usbr.gov/lc/</a>&gt;.
+</div>
+</div>
+</div>
+<span class="element-name srcscale">Source_Scale_Denominator:</span> <span class="element-value srcscale">4800</span><br/>
+<span class="element-name typesrc">Type_of_Source_Media:</span> <span class="element-value typesrc">online</span><br/>
+<span class="element-name srctime">Source_Time_Period_of_Content:</span><div class="child">
+<span class="element-name timeinfo">Time_Period_Information:</span><div class="child">
+<span class="element-name sngdate">Single_Date/Time:</span><div class="child">
+<span class="element-name caldate">Calendar_Date:</span> <span class="element-value caldate">2025</span><br/>
+</div>
+</div>
+<span class="element-name srccurr">Source_Currentness_Reference:</span> <span class="element-value srccurr">ground condition, updated annually</span><br/>
+</div>
+<span class="element-name srccitea">Source_Citation_Abbreviation:</span> <span class="element-value srccitea">LCRAS GIS Data</span><br/>
+<span class="element-name srccontr">Source_Contribution:</span>
+<div class="child element-value srccontr">
+spatial and attribute information used in the spectral signature training and validation of agricultural land cover
+</div>
+</div>
+<span class="element-name srcinfo">Source_Information:</span><div class="child">
+<span class="element-name srccite">Source_Citation:</span><div class="child">
+<span class="element-name citeinfo">Citation_Information:</span><div class="child">
+<span class="element-name origin">Originator:</span>
+<div class="child element-value origin">
+United States Department of Agriculture (USDA) National Agricultural Statistics Service (NASS)
+</div>
+<span class="element-name pubdate">Publication_Date:</span> <span class="element-value pubdate">2025</span><br/>
+<span class="element-name title">Title:</span> <span class="element-value title">USDA NASS Citrus Grove Data Layer</span><br/>
+<span class="element-name geoform">Geospatial_Data_Presentation_Form:</span> <span class="element-value geoform">vector digital data</span><br/>
+<span class="element-name pubinfo">Publication_Information:</span><div class="child">
+<span class="element-name pubplace">Publication_Place:</span> <span class="element-value pubplace">Maitland, Florida 32751-7057 USA</span><br/>
+<span class="element-name publish">Publisher:</span> <span class="element-value publish">USDA NASS Florida Field Office</span><br/>
+</div>
+<span class="element-name othercit">Other_Citation_Details:</span>
+<div class="child element-value othercit">
+(Florida only dataset) The Citrus Grove Data Layer is used as additional citrus training and validation ground reference data. Access to the USDA National Agricultural Statistics Service (NASS) Citrus Grove Data Layer is unpublished, for internal NASS use only.
+</div>
+</div>
+</div>
+<span class="element-name srcscale">Source_Scale_Denominator:</span> <span class="element-value srcscale">4800</span><br/>
+<span class="element-name typesrc">Type_of_Source_Media:</span> <span class="element-value typesrc">online</span><br/>
+<span class="element-name srctime">Source_Time_Period_of_Content:</span><div class="child">
+<span class="element-name timeinfo">Time_Period_Information:</span><div class="child">
+<span class="element-name sngdate">Single_Date/Time:</span><div class="child">
+<span class="element-name caldate">Calendar_Date:</span> <span class="element-value caldate">2025</span><br/>
+</div>
+</div>
+<span class="element-name srccurr">Source_Currentness_Reference:</span> <span class="element-value srccurr">ground condition, updated annually</span><br/>
+</div>
+<span class="element-name srccitea">Source_Citation_Abbreviation:</span> <span class="element-value srccitea">NASS Citrus Grove Data Layer</span><br/>
+<span class="element-name srccontr">Source_Contribution:</span>
+<div class="child element-value srccontr">
+spatial and attribute information used in the spectral signature training and validation of agricultural land cover
+</div>
+</div>
+<span class="element-name srcinfo">Source_Information:</span><div class="child">
+<span class="element-name srccite">Source_Citation:</span><div class="child">
+<span class="element-name citeinfo">Citation_Information:</span><div class="child">
+<span class="element-name origin">Originator:</span> <span class="element-value origin">Florida Department of Agriculture and Consumer Services</span><br/>
+<span class="element-name pubdate">Publication_Date:</span> <span class="element-value pubdate">2020</span><br/>
+<span class="element-name title">Title:</span>
+<div class="child element-value title">
+Florida Statewide Agricultural Irrigation Demand (FSAID) Geodatabase
+</div>
+<span class="element-name geoform">Geospatial_Data_Presentation_Form:</span> <span class="element-value geoform">vector digital data</span><br/>
+<span class="element-name pubinfo">Publication_Information:</span><div class="child">
+<span class="element-name pubplace">Publication_Place:</span> <span class="element-value pubplace">Tallahassee, Florida 32399-0800 USA</span><br/>
+<span class="element-name publish">Publisher:</span> <span class="element-value publish">Florida Department of Agriculture and Consumer Services</span><br/>
+</div>
+<span class="element-name othercit">Other_Citation_Details:</span>
+<div class="child element-value othercit">
+(Florida only dataset) The Florida Statewide Agricultural Irrigation Demand (FSAID) Geodatabase provides additional training and validation ground reference for Florida specialty tree crops. More information about this data set can be found online at &lt;<a href="https://www.fdacs.gov/Agriculture-Industry/Water/Agricultural-Water-Supply-Planning">https://www.fdacs.gov/Agriculture-Industry/Water/Agricultural-Water-Supply-Planning</a>&gt;.
+</div>
+</div>
+</div>
+<span class="element-name srcscale">Source_Scale_Denominator:</span> <span class="element-value srcscale">4800</span><br/>
+<span class="element-name typesrc">Type_of_Source_Media:</span> <span class="element-value typesrc">online</span><br/>
+<span class="element-name srctime">Source_Time_Period_of_Content:</span><div class="child">
+<span class="element-name timeinfo">Time_Period_Information:</span><div class="child">
+<span class="element-name sngdate">Single_Date/Time:</span><div class="child">
+<span class="element-name caldate">Calendar_Date:</span> <span class="element-value caldate">2020</span><br/>
+</div>
+</div>
+<span class="element-name srccurr">Source_Currentness_Reference:</span> <span class="element-value srccurr">ground condition</span><br/>
+</div>
+<span class="element-name srccitea">Source_Citation_Abbreviation:</span> <span class="element-value srccitea">FSAID</span><br/>
+<span class="element-name srccontr">Source_Contribution:</span>
+<div class="child element-value srccontr">
+spatial and attribute information used in the spectral signature training and validation of agricultural land cover
+</div>
+</div>
+<span class="element-name srcinfo">Source_Information:</span><div class="child">
+<span class="element-name srccite">Source_Citation:</span><div class="child">
+<span class="element-name citeinfo">Citation_Information:</span><div class="child">
+<span class="element-name origin">Originator:</span> <span class="element-value origin">Cornell Cooperative Extension, Lake Erie Regional Grape Program</span><br/>
+<span class="element-name pubdate">Publication_Date:</span> <span class="element-value pubdate">2025</span><br/>
+<span class="element-name title">Title:</span> <span class="element-value title">GIS Mapping of Lake Erie Vineyards</span><br/>
+<span class="element-name geoform">Geospatial_Data_Presentation_Form:</span> <span class="element-value geoform">vector digital data</span><br/>
+<span class="element-name pubinfo">Publication_Information:</span><div class="child">
+<span class="element-name pubplace">Publication_Place:</span> <span class="element-value pubplace">Portland, NY, 14769 USA</span><br/>
+<span class="element-name publish">Publisher:</span> <span class="element-value publish">Lake Erie Regional Grape Program at CLEREL - Cornell University</span><br/>
+</div>
+<span class="element-name othercit">Other_Citation_Details:</span>
+<div class="child element-value othercit">
+(New York, Ohio and Pennsylvania only dataset) The Lake Erie Vineyards GIS data provides additional training and validation data for vineyards. More information can be found at &lt;<a href="https://lergp.cce.cornell.edu/">https://lergp.cce.cornell.edu/</a>&gt;.
+</div>
+</div>
+</div>
+<span class="element-name srcscale">Source_Scale_Denominator:</span> <span class="element-value srcscale">4800</span><br/>
+<span class="element-name typesrc">Type_of_Source_Media:</span> <span class="element-value typesrc">online</span><br/>
+<span class="element-name srctime">Source_Time_Period_of_Content:</span><div class="child">
+<span class="element-name timeinfo">Time_Period_Information:</span><div class="child">
+<span class="element-name sngdate">Single_Date/Time:</span><div class="child">
+<span class="element-name caldate">Calendar_Date:</span> <span class="element-value caldate">2025</span><br/>
+</div>
+</div>
+<span class="element-name srccurr">Source_Currentness_Reference:</span> <span class="element-value srccurr">ground condition</span><br/>
+</div>
+<span class="element-name srccitea">Source_Citation_Abbreviation:</span> <span class="element-value srccitea">Lake Erie Vineyards GIS data</span><br/>
+<span class="element-name srccontr">Source_Contribution:</span>
+<div class="child element-value srccontr">
+spatial and attribute information used in the spectral signature training and validation of agricultural land cover
+</div>
+</div>
+<span class="element-name srcinfo">Source_Information:</span><div class="child">
+<span class="element-name srccite">Source_Citation:</span><div class="child">
+<span class="element-name citeinfo">Citation_Information:</span><div class="child">
+<span class="element-name origin">Originator:</span> <span class="element-value origin">Utah Division of Water Resources</span><br/>
+<span class="element-name pubdate">Publication_Date:</span> <span class="element-value pubdate">2025</span><br/>
+<span class="element-name title">Title:</span> <span class="element-value title">Agriculture Check Polygons</span><br/>
+<span class="element-name geoform">Geospatial_Data_Presentation_Form:</span> <span class="element-value geoform">vector digital data</span><br/>
+<span class="element-name pubinfo">Publication_Information:</span><div class="child">
+<span class="element-name pubplace">Publication_Place:</span> <span class="element-value pubplace">Salt Lake City, Utah 84116 USA</span><br/>
+<span class="element-name publish">Publisher:</span> <span class="element-value publish">Utah Division of Water Resources</span><br/>
+</div>
+<span class="element-name othercit">Other_Citation_Details:</span>
+<div class="child element-value othercit">
+(Utah only dataset) The Utah Division of Water Resources Agriculture Check Polygon data provides additional training and validation data for Utah's cropland.
+</div>
+</div>
+</div>
+<span class="element-name srcscale">Source_Scale_Denominator:</span> <span class="element-value srcscale">4800</span><br/>
+<span class="element-name typesrc">Type_of_Source_Media:</span> <span class="element-value typesrc">online</span><br/>
+<span class="element-name srctime">Source_Time_Period_of_Content:</span><div class="child">
+<span class="element-name timeinfo">Time_Period_Information:</span><div class="child">
+<span class="element-name sngdate">Single_Date/Time:</span><div class="child">
+<span class="element-name caldate">Calendar_Date:</span> <span class="element-value caldate">2025</span><br/>
+</div>
+</div>
+<span class="element-name srccurr">Source_Currentness_Reference:</span> <span class="element-value srccurr">ground condition, updated annually</span><br/>
+</div>
+<span class="element-name srccitea">Source_Citation_Abbreviation:</span> <span class="element-value srccitea">Utah DWR Agriculture Check Polygons</span><br/>
+<span class="element-name srccontr">Source_Contribution:</span>
+<div class="child element-value srccontr">
+spatial and attribute information used in the spectral signature training and validation of agricultural land cover
+</div>
+</div>
+<span class="element-name srcinfo">Source_Information:</span><div class="child">
+<span class="element-name srccite">Source_Citation:</span><div class="child">
+<span class="element-name citeinfo">Citation_Information:</span><div class="child">
+<span class="element-name origin">Originator:</span> <span class="element-value origin">Washington State Department of Agriculture (WSDA)</span><br/>
+<span class="element-name pubdate">Publication_Date:</span> <span class="element-value pubdate">2025</span><br/>
+<span class="element-name title">Title:</span> <span class="element-value title">WSDA Crop Geodatabase</span><br/>
+<span class="element-name geoform">Geospatial_Data_Presentation_Form:</span> <span class="element-value geoform">vector digital data</span><br/>
+<span class="element-name pubinfo">Publication_Information:</span><div class="child">
+<span class="element-name pubplace">Publication_Place:</span> <span class="element-value pubplace">Olympia, WA 98504-2560 USA</span><br/>
+<span class="element-name publish">Publisher:</span> <span class="element-value publish">Washington State Department of Agriculture</span><br/>
+</div>
+<span class="element-name othercit">Other_Citation_Details:</span>
+<div class="child element-value othercit">
+(Washington only dataset) The WSDA Crop Geodatabase provides additional training and validation data for Washington's orchards, vineyards and small acreage crops. More information about the WSDA Crop Geodatabase can be found at &lt;<a href="https://agr.wa.gov/">https://agr.wa.gov/</a>&gt;.
+</div>
+</div>
+</div>
+<span class="element-name srcscale">Source_Scale_Denominator:</span> <span class="element-value srcscale">4800</span><br/>
+<span class="element-name typesrc">Type_of_Source_Media:</span> <span class="element-value typesrc">online</span><br/>
+<span class="element-name srctime">Source_Time_Period_of_Content:</span><div class="child">
+<span class="element-name timeinfo">Time_Period_Information:</span><div class="child">
+<span class="element-name sngdate">Single_Date/Time:</span><div class="child">
+<span class="element-name caldate">Calendar_Date:</span> <span class="element-value caldate">2025</span><br/>
+</div>
+</div>
+<span class="element-name srccurr">Source_Currentness_Reference:</span> <span class="element-value srccurr">ground condition, updated annually</span><br/>
+</div>
+<span class="element-name srccitea">Source_Citation_Abbreviation:</span> <span class="element-value srccitea">WSDA Crop Geodatabase</span><br/>
+<span class="element-name srccontr">Source_Contribution:</span>
+<div class="child element-value srccontr">
+spatial and attribute information used in the spectral signature training and validation of agricultural land cover
+</div>
+</div>
+<span class="element-name procstep">Process_Step:</span><div class="child">
+<span class="element-name procdesc">Process_Description:</span>
+<div class="child element-value procdesc">
+OVERVIEW: NEW 10-METER CDL: The crop classification utilized remote sensing data from harmonized Sentinel-2 MSI Level-2A, Landsat 8, and Landsat 9 Level-2 Collection 2 Tier-1 products, providing surface reflectance (SR) data across multiple spectral bands, including GREEN, RED, NIR, SWIR1, SWIR2, and RedEdge bands 1-4. To mitigate cloud cover, 10-day median composites of surface reflectance and NDVI were created from the cloud-masked Landsat-Sentinel multi-sensor data for the 2025 growing season. Ancillary inputs included the USGS NLCD 2024 Imperviousness Layer, the USGS NLCD 2023 Tree Canopy Layer, and the USGS 3DEP digital elevation model. In addition, mixed sampling strategies and localized training were applied to the 10m CDL production. Additional information: Z. Li, R. Mueller, Z. Yang, D. Johnson and P. Willis, &quot;Cloud-Powered Agricultural Mapping: A Revolution Toward 10m Resolution Cropland Data Layers,&quot; IGARSS 2024 - 2024 IEEE International Geoscience and Remote Sensing Symposium, Athens, Greece, 2024, pp. 4081-4084, doi: 10.1109/IGARSS53475.2024.10641079. PDF available at &lt;<a href="https://www.nass.usda.gov/Research_and_Science/Cropland/docs/IGARSS2024_Proceedings_10mCDL_Li_etal.pdf">https://www.nass.usda.gov/Research_and_Science/Cropland/docs/IGARSS2024_Proceedings_10mCDL_Li_etal.pdf</a>&gt;.
+<div class="blank"></div>
+<div class="blank"></div>
+FOR MORE TECHNICAL DETAILS AND PROGRAM HISTORY: &lt;<a href="https://www.nass.usda.gov/Research_and_Science/Cropland/sarsfaqs2.php">https://www.nass.usda.gov/Research_and_Science/Cropland/sarsfaqs2.php</a>&gt; The United States Department of Agriculture (USDA) National Agricultural Statistics Service (NASS) Cropland Data Layer (CDL) Program is a unique agricultural-specific land cover geospatial product that is produced annually in participating states. The CDL Program builds upon NASS' traditional crop acreage estimation program and integrates Farm Service Agency (FSA) grower-reported field data with satellite imagery to create an unbiased statistical estimator of crop area at the state and county level for internal use. It is important to note that the internal CDL acreage estimates, which most closely aligned with planted acres, are not simple pixel counting but regression estimates using NASS survey data. It is more of an 'Adjusted Census by Satellite.'
+<div class="blank"></div>
+<div class="blank"></div>
+SOFTWARE: New for the 2025 CDL a random forest classifier in Google Earth Engine was used to create the classification. ERDAS Imagine is used in the pre- and post- processing of all raster-based data. ESRI ArcGIS is used to prepare the vector-based training and validation data.
+<div class="blank"></div>
+<div class="blank"></div>
+RANDOM FOREST CLASSIFIER: The 2025 Cropland Data Layer uses a random forest classifier approach. This is a departure from previous CDLs (2008-2023) that used a decision tree classifier using See5 software. Older CDLs (pre-2007) had limited ground reference training and less satellite imagery inputs and used a maximum likelihood classifier approach.
+<div class="blank"></div>
+<div class="blank"></div>
+GROUND TRUTH: As with the maximum likelihood method and decision tree classifiers, random forest is a supervised classification technique. Thus, it relies on having a sample of known ground reference areas in which to train the classifier. Older versions of the CDL (prior to 2006) utilized ground reference from the annual June Agricultural Survey (JAS). Beginning in 2006, the CDL utilizes the very comprehensive ground reference provided from the FSA Common Land Unit (CLU) Program as a replacement for the JAS data. The FSA CLU data have the advantage of natively being in a GIS and containing magnitudes more of field level information. Disadvantages include that it is not truly a probability sample of land cover and has bias toward subsidized program crops. Additional information about the FSA data can be found at &lt;<a href="https://www.fsa.usda.gov/">https://www.fsa.usda.gov/</a>&gt;. The most current version of the NLCD is used as non-agricultural training and validation data.
+<div class="blank"></div>
+<div class="blank"></div>
+INPUTS: The 2025 CDL has a spatial resolution of 10 meters and was produced using satellite imagery from Landsat 8 and 9 OLI/TIRS and ESA SENTINEL-2A and -2B collected throughout the growing season. Additional ancillary inputs were used to supplement and improve the land cover classification including the United States Geological Survey (USGS) 3D Elevation Program (3DEP) data and the USGS National Land Cover Database imperviousness data. Agricultural training and validation data are derived from the Farm Service Agency (FSA) Common Land Unit (CLU) Program. The USGS NLCD is used as non-agricultural training and validation data. Please visit the CDL FAQs and metadata webpages at &lt;<a href="https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php">https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php</a>&gt; to view complete lists of imagery, ancillary inputs and training and validation used for a specific state and year.
+<div class="blank"></div>
+<div class="blank"></div>
+ACCURACY: The accuracy of the land cover classifications are evaluated using independent validations data sets generated from the FSA CLU data (agricultural categories) and the NLCD (non-agricultural categories). The Producer's Accuracy is generally 85% to 95% correct for the major crop-specific land cover categories. Please visit the CDL FAQs and metadata webpages at &lt;<a href="https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php">https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php</a>&gt; to view or download full accuracy reports by state and year.
+<div class="blank"></div>
+<div class="blank"></div>
+PUBLIC RELEASE: The USDA NASS Cropland Data Layer is considered public domain and free to redistribute. The official website is &lt;<a href="https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php">https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php</a>&gt;. The data is available free for download through CroplandCROS &lt;<a href="https://croplandcros.scinet.usda.gov/">https://croplandcros.scinet.usda.gov/</a>&gt; and the Geospatial Data Gateway &lt;<a href="https://datagateway.nrcs.usda.gov/">https://datagateway.nrcs.usda.gov/</a>&gt;. Please note that in no case are farmer reported data revealed or derivable from the public use Cropland Data Layer.
+</div>
+<span class="element-name procdate">Process_Date:</span> <span class="element-value procdate">2025</span><br/>
+<span class="element-name proccont">Process_Contact:</span><div class="child">
+<span class="element-name cntinfo">Contact_Information:</span><div class="child">
+<span class="element-name cntorgp">Contact_Organization_Primary:</span><div class="child">
+<span class="element-name cntorg">Contact_Organization:</span> <span class="element-value cntorg">USDA NASS, Spatial Analysis Research Section</span><br/>
+<span class="element-name cntper">Contact_Person:</span> <span class="element-value cntper">USDA NASS, Spatial Analysis Research Section staff</span><br/>
+</div>
+<span class="element-name cntaddr">Contact_Address:</span><div class="child">
+<span class="element-name addrtype">Address_Type:</span> <span class="element-value addrtype">mailing and physical address</span><br/>
+<span class="element-name address">Address:</span> <span class="element-value address">1400 Independence Avenue, SW, Room 5029 South Building</span><br/>
+<span class="element-name city">City:</span> <span class="element-value city">Washington</span><br/>
+<span class="element-name state">State_or_Province:</span> <span class="element-value state">District of Columbia</span><br/>
+<span class="element-name postal">Postal_Code:</span> <span class="element-value postal">20250-2001</span><br/>
+<span class="element-name country">Country:</span> <span class="element-value country">USA</span><br/>
+</div>
+<span class="element-name cntvoice">Contact_Voice_Telephone:</span> <span class="element-value cntvoice">800-727-9540</span><br/>
+<span class="element-name cntfax">Contact_Facsimile_Telephone:</span> <span class="element-value cntfax">855-493-0447</span><br/>
+<span class="element-name cntemail">Contact_Electronic_Mail_Address:</span> <span class="element-value cntemail">SM.NASS.RDD.GIB@usda.gov</span><br/>
+</div>
+</div>
+</div>
+</div>
+<span class="element-name cloud">Cloud_Cover:</span> <span class="element-value cloud">0</span><br/>
+</div>
+</div>
+<div class="major-section" id="3">
+<span class="element-name spdoinfo">Spatial_Data_Organization_Information:</span><div class="child">
+<span class="element-name indspref">Indirect_Spatial_Reference:</span> <span class="element-value indspref">Continental United States</span><br/>
+<span class="element-name direct">Direct_Spatial_Reference_Method:</span> <span class="element-value direct">Raster</span><br/>
+<span class="element-name rastinfo">Raster_Object_Information:</span><div class="child">
+<span class="element-name rasttype">Raster_Object_Type:</span> <span class="element-value rasttype">Pixel</span><br/>
+<span class="element-name rowcount">Row_Count:</span> <span class="element-value rowcount">316295</span><br/>
+<span class="element-name colcount">Column_Count:</span> <span class="element-value colcount">480509</span><br/>
+</div>
+</div>
+</div>
+<div class="major-section" id="4">
+<span class="element-name spref">Spatial_Reference_Information:</span><div class="child">
+<span class="element-name horizsys">Horizontal_Coordinate_System_Definition:</span><div class="child">
+<span class="element-name planar">Planar:</span><div class="child">
+<span class="element-name mapproj">Map_Projection:</span><div class="child">
+<span class="element-name mapprojn">Map_Projection_Name:</span> <span class="element-value mapprojn">Albers Conical Equal Area as used by mrlc.gov (NLCD)</span><br/>
+<span class="element-name albers">Albers_Conical_Equal_Area:</span><div class="child">
+<span class="element-name stdparll">Standard_Parallel:</span> <span class="element-value stdparll">29.500000</span><br/>
+<span class="element-name stdparll">Standard_Parallel:</span> <span class="element-value stdparll">45.500000</span><br/>
+<span class="element-name longcm">Longitude_of_Central_Meridian:</span> <span class="element-value longcm">-96.000000</span><br/>
+<span class="element-name latprjo">Latitude_of_Projection_Origin:</span> <span class="element-value latprjo">23.000000</span><br/>
+<span class="element-name feast">False_Easting:</span> <span class="element-value feast">0.000000</span><br/>
+<span class="element-name fnorth">False_Northing:</span> <span class="element-value fnorth">0.000000</span><br/>
+</div>
+</div>
+<span class="element-name planci">Planar_Coordinate_Information:</span><div class="child">
+<span class="element-name plance">Planar_Coordinate_Encoding_Method:</span> <span class="element-value plance">row and column</span><br/>
+<span class="element-name coordrep">Coordinate_Representation:</span><div class="child">
+<span class="element-name absres">Abscissa_Resolution:</span> <span class="element-value absres">10</span><br/>
+<span class="element-name ordres">Ordinate_Resolution:</span> <span class="element-value ordres">10</span><br/>
+</div>
+<span class="element-name plandu">Planar_Distance_Units:</span> <span class="element-value plandu">meters</span><br/>
+</div>
+</div>
+<span class="element-name geodetic">Geodetic_Model:</span><div class="child">
+<span class="element-name horizdn">Horizontal_Datum_Name:</span> <span class="element-value horizdn">North American Datum of 1983</span><br/>
+<span class="element-name ellips">Ellipsoid_Name:</span> <span class="element-value ellips">Geodetic Reference System 80</span><br/>
+<span class="element-name semiaxis">Semi-major_Axis:</span> <span class="element-value semiaxis">6378137.000000</span><br/>
+<div class="blank"></div>
+<span class="element-name denflat">Denominator_of_Flattening_Ratio:</span> <span class="element-value denflat">298.257223563</span><br/>
+</div>
+</div>
+</div>
+</div>
+<div class="major-section" id="5">
+<span class="element-name eainfo">Entity_and_Attribute_Information:</span><div class="child">
+<span class="element-name overview">Overview_Description:</span><div class="child">
+<span class="element-name eaover">Entity_and_Attribute_Overview:</span>
+<div class="child element-value eaover">
+The Cropland Data Layer (CDL) is produced using agricultural training data from the Farm Service Agency (FSA) Common Land Unit (CLU) Program and non-agricultural training data from the most current version of the United States Geological Survey (USGS) National Land Cover Database (NLCD). The strength and emphasis of the CDL is crop-specific land cover categories. The accuracy of the CDL non-agricultural land cover classes are entirely dependent upon the NLCD. Thus, the USDA NASS recommends that users consider the NLCD for studies involving non-agricultural land cover.
+</div>
+<span class="element-name eadetcit">Entity_and_Attribute_Detail_Citation:</span>
+<div class="child element-value eadetcit">
+If the following table does not display properly, then please visit the following website to view the original metadata at &lt;<a href="https://www.nass.usda.gov/Research_and_Science/Cropland/metadata/meta.php">https://www.nass.usda.gov/Research_and_Science/Cropland/metadata/meta.php</a>&gt;.
+<div class="blank"></div>
+<pre>
+ Data Dictionary: USDA National Agricultural Statistics Service, Cropland Data Layer
+
+ Source: USDA National Agricultural Statistics Service
+
+ The following is a cross reference list of the categorization codes and land covers.
+ Note that not all land cover categories listed below will appear in an individual state.
+
+ Raster
+ Attribute Domain Values and Definitions: NO DATA, BACKGROUND 0
+
+ Categorization Code   Land Cover
+           &quot;0&quot;       Background
+
+ Raster
+ Attribute Domain Values and Definitions: CROPS 1-60
+
+ Categorization Code   Land Cover
+           &quot;1&quot;       Corn
+           &quot;2&quot;       Cotton
+           &quot;3&quot;       Rice
+           &quot;4&quot;       Sorghum
+           &quot;5&quot;       Soybeans
+           &quot;6&quot;       Sunflower
+          &quot;10&quot;       Peanuts
+          &quot;11&quot;       Tobacco
+          &quot;12&quot;       Sweet Corn
+          &quot;13&quot;       Pop or Orn Corn
+          &quot;14&quot;       Mint
+          &quot;21&quot;       Barley
+          &quot;22&quot;       Durum Wheat
+          &quot;23&quot;       Spring Wheat
+          &quot;24&quot;       Winter Wheat
+          &quot;25&quot;       Other Small Grains
+          &quot;26&quot;       Dbl Crop WinWht/Soybeans
+          &quot;27&quot;       Rye
+          &quot;28&quot;       Oats
+          &quot;29&quot;       Millet
+          &quot;30&quot;       Speltz
+          &quot;31&quot;       Canola
+          &quot;32&quot;       Flaxseed
+          &quot;33&quot;       Safflower
+          &quot;34&quot;       Rape Seed
+          &quot;35&quot;       Mustard
+          &quot;36&quot;       Alfalfa
+          &quot;37&quot;       Other Hay/Non Alfalfa
+          &quot;38&quot;       Camelina
+          &quot;39&quot;       Buckwheat
+          &quot;41&quot;       Sugarbeets
+          &quot;42&quot;       Dry Beans
+          &quot;43&quot;       Potatoes
+          &quot;44&quot;       Other Crops
+          &quot;45&quot;       Sugarcane
+          &quot;46&quot;       Sweet Potatoes
+          &quot;47&quot;       Misc Vegs &amp; Fruits
+          &quot;48&quot;       Watermelons
+          &quot;49&quot;       Onions
+          &quot;50&quot;       Cucumbers
+          &quot;51&quot;       Chick Peas
+          &quot;52&quot;       Lentils
+          &quot;53&quot;       Peas
+          &quot;54&quot;       Tomatoes
+          &quot;55&quot;       Caneberries
+          &quot;56&quot;       Hops
+          &quot;57&quot;       Herbs
+          &quot;58&quot;       Clover/Wildflowers
+          &quot;59&quot;       Sod/Grass Seed
+          &quot;60&quot;       Switchgrass
+
+ Raster
+ Attribute Domain Values and Definitions: NON-CROP 61-65
+
+ Categorization Code   Land Cover
+          &quot;61&quot;       Fallow/Idle Cropland
+          &quot;62&quot;       Pasture/Grass
+          &quot;63&quot;       Forest
+          &quot;64&quot;       Shrubland
+          &quot;65&quot;       Barren
+
+ Raster
+ Attribute Domain Values and Definitions: CROPS 66-80
+
+ Categorization Code   Land Cover
+          &quot;66&quot;       Cherries
+          &quot;67&quot;       Peaches
+          &quot;68&quot;       Apples
+          &quot;69&quot;       Grapes
+          &quot;70&quot;       Christmas Trees
+          &quot;71&quot;       Other Tree Crops
+          &quot;72&quot;       Citrus
+          &quot;74&quot;       Pecans
+          &quot;75&quot;       Almonds
+          &quot;76&quot;       Walnuts
+          &quot;77&quot;       Pears
+
+ Raster
+ Attribute Domain Values and Definitions: OTHER 81-109
+
+ Categorization Code   Land Cover
+          &quot;81&quot;       Clouds/No Data
+          &quot;82&quot;       Developed
+          &quot;83&quot;       Water
+          &quot;87&quot;       Wetlands
+          &quot;88&quot;       Nonag/Undefined
+          &quot;92&quot;       Aquaculture
+
+ Raster
+ Attribute Domain Values and Definitions: NLCD-DERIVED CLASSES 110-195
+
+ Categorization Code   Land Cover
+         &quot;111&quot;       Open Water
+         &quot;112&quot;       Perennial Ice/Snow
+         &quot;121&quot;       Developed/Open Space
+         &quot;122&quot;       Developed/Low Intensity
+         &quot;123&quot;       Developed/Med Intensity
+         &quot;124&quot;       Developed/High Intensity
+         &quot;131&quot;       Barren
+         &quot;141&quot;       Deciduous Forest
+         &quot;142&quot;       Evergreen Forest
+         &quot;143&quot;       Mixed Forest
+         &quot;152&quot;       Shrubland
+         &quot;176&quot;       Grassland/Pasture
+         &quot;190&quot;       Woody Wetlands
+         &quot;195&quot;       Herbaceous Wetlands
+
+ Raster
+ Attribute Domain Values and Definitions: CROPS 195-255
+
+ Categorization Code   Land Cover
+         &quot;204&quot;       Pistachios
+         &quot;205&quot;       Triticale
+         &quot;206&quot;       Carrots
+         &quot;207&quot;       Asparagus
+         &quot;208&quot;       Garlic
+         &quot;209&quot;       Cantaloupes
+         &quot;210&quot;       Prunes
+         &quot;211&quot;       Olives
+         &quot;212&quot;       Oranges
+         &quot;213&quot;       Honeydew Melons
+         &quot;214&quot;       Broccoli
+         &quot;215&quot;       Avocados
+         &quot;216&quot;       Peppers
+         &quot;217&quot;       Pomegranates
+         &quot;218&quot;       Nectarines
+         &quot;219&quot;       Greens
+         &quot;220&quot;       Plums
+         &quot;221&quot;       Strawberries
+         &quot;222&quot;       Squash
+         &quot;223&quot;       Apricots
+         &quot;224&quot;       Vetch
+         &quot;225&quot;       Dbl Crop WinWht/Corn
+         &quot;226&quot;       Dbl Crop Oats/Corn
+         &quot;227&quot;       Lettuce
+         &quot;228&quot;       Dbl Crop Triticale/Corn
+         &quot;229&quot;       Pumpkins
+         &quot;230&quot;       Dbl Crop Lettuce/Durum Wht
+         &quot;231&quot;       Dbl Crop Lettuce/Cantaloupe
+         &quot;232&quot;       Dbl Crop Lettuce/Cotton
+         &quot;233&quot;       Dbl Crop Lettuce/Barley
+         &quot;234&quot;       Dbl Crop Durum Wht/Sorghum
+         &quot;235&quot;       Dbl Crop Barley/Sorghum
+         &quot;236&quot;       Dbl Crop WinWht/Sorghum
+         &quot;237&quot;       Dbl Crop Barley/Corn
+         &quot;238&quot;       Dbl Crop WinWht/Cotton
+         &quot;239&quot;       Dbl Crop Soybeans/Cotton
+         &quot;240&quot;       Dbl Crop Soybeans/Oats
+         &quot;241&quot;       Dbl Crop Corn/Soybeans
+         &quot;242&quot;       Blueberries
+         &quot;243&quot;       Cabbage
+         &quot;244&quot;       Cauliflower
+         &quot;245&quot;       Celery
+         &quot;246&quot;       Radishes
+         &quot;247&quot;       Turnips
+         &quot;248&quot;       Eggplants
+         &quot;249&quot;       Gourds
+         &quot;250&quot;       Cranberries
+         &quot;254&quot;       Dbl Crop Barley/Soybeans
+</pre>
+</div>
+</div>
+</div>
+</div>
+<div class="major-section" id="6">
+<span class="element-name distinfo">Distribution_Information:</span><div class="child">
+<span class="element-name distrib">Distributor:</span><div class="child">
+<span class="element-name cntinfo">Contact_Information:</span><div class="child">
+<span class="element-name cntorgp">Contact_Organization_Primary:</span><div class="child">
+<span class="element-name cntorg">Contact_Organization:</span> <span class="element-value cntorg">USDA NASS Customer Service</span><br/>
+<span class="element-name cntper">Contact_Person:</span> <span class="element-value cntper">USDA NASS Customer Service Staff</span><br/>
+</div>
+<span class="element-name cntaddr">Contact_Address:</span><div class="child">
+<span class="element-name addrtype">Address_Type:</span> <span class="element-value addrtype">mailing and physical address</span><br/>
+<span class="element-name address">Address:</span> <span class="element-value address">1400 Independence Avenue, SW, Room 5038-S</span><br/>
+<span class="element-name city">City:</span> <span class="element-value city">Washington</span><br/>
+<span class="element-name state">State_or_Province:</span> <span class="element-value state">District of Columbia</span><br/>
+<span class="element-name postal">Postal_Code:</span> <span class="element-value postal">20250-9410</span><br/>
+<span class="element-name country">Country:</span> <span class="element-value country">USA</span><br/>
+</div>
+<span class="element-name cntvoice">Contact_Voice_Telephone:</span> <span class="element-value cntvoice">800-727-9540</span><br/>
+<span class="element-name cntfax">Contact_Facsimile_Telephone:</span> <span class="element-value cntfax">855-493-0447</span><br/>
+<span class="element-name cntemail">Contact_Electronic_Mail_Address:</span> <span class="element-value cntemail">SM.NASS.RDD.GIB@usda.gov</span><br/>
+<span class="element-name cntinst">Contact_Instructions:</span>
+<div class="child element-value cntinst">
+Please visit the official website &lt;<a href="https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php">https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php</a>&gt; for distribution details. The Cropland Data Layer is available free for download at CroplandCROS &lt;<a href="https://croplandcros.scinet.usda.gov/">https://croplandcros.scinet.usda.gov/</a>&gt; and the Geospatial Data Gateway &lt;<a href="https://datagateway.nrcs.usda.gov/">https://datagateway.nrcs.usda.gov/</a>&gt;. Distribution issues can also be directed to the NASS Customer Service Hotline at 1-800-727-9540.
+</div>
+</div>
+</div>
+<span class="element-name resdesc">Resource_Description:</span> <span class="element-value resdesc">2025 Cropland Data Layer</span><br/>
+<span class="element-name distliab">Distribution_Liability:</span>
+<div class="child element-value distliab">
+Disclaimer: Users of the Cropland Data Layer (CDL) are solely responsible for interpretations made from these products. The CDL is provided 'as is' and the USDA NASS does not warrant results you may obtain using the Cropland Data Layer. Contact our staff at (SM.NASS.RDD.GIB@usda.gov) if technical questions arise in the use of the CDL. NASS maintains a Frequently Asked Questions (FAQ's) section at &lt;<a href="https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php">https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php</a>&gt;.
+</div>
+<div class="blank"></div>
+<span class="element-name stdorder">Standard_Order_Process:</span><div class="child">
+<span class="element-name digform">Digital_Form:</span><div class="child">
+<span class="element-name digtinfo">Digital_Transfer_Information:</span><div class="child">
+<span class="element-name formname">Format_Name:</span> <span class="element-value formname">GEOTIFF</span><br/>
+<span class="element-name formverd">Format_Version_Date:</span> <span class="element-value formverd">2025</span><br/>
+<span class="element-name formcont">Format_Information_Content:</span> <span class="element-value formcont">GEOTIFF</span><br/>
+</div>
+<span class="element-name digtopt">Digital_Transfer_Option:</span><div class="child">
+<span class="element-name onlinopt">Online_Option:</span><div class="child">
+<span class="element-name computer">Computer_Contact_Information:</span><div class="child">
+<span class="element-name networka">Network_Address:</span><div class="child">
+<span class="element-name networkr">Network_Resource_Name:</span> <span class="element-value networkr">&lt;<a href="https://croplandcros.scinet.usda.gov/">https://croplandcros.scinet.usda.gov/</a>&gt;</span><br/>
+</div>
+</div>
+<span class="element-name accinstr">Access_Instructions:</span>
+<div class="child element-value accinstr">
+The CDL is available online and free for download at CroplandCROS &lt;<a href="https://croplandcros.scinet.usda.gov/">https://croplandcros.scinet.usda.gov/</a>&gt; and the Geospatial Data Gateway &lt;<a href="https://datagateway.nrcs.usda.gov/">https://datagateway.nrcs.usda.gov/</a>&gt;.
+</div>
+</div>
+</div>
+</div>
+<span class="element-name fees">Fees:</span>
+<div class="child element-value fees">
+The CDL is available online and free for download at CroplandCROS &lt;<a href="https://croplandcros.scinet.usda.gov/">https://croplandcros.scinet.usda.gov/</a>&gt;, the Geospatial Data Gateway &lt;<a href="https://datagateway.nrcs.usda.gov/">https://datagateway.nrcs.usda.gov/</a>&gt;, and the NASS CDL website &lt;<a href="https://www.nass.usda.gov/Research_and_Science/Cropland/Release/">https://www.nass.usda.gov/Research_and_Science/Cropland/Release/</a>&gt;. Distribution questions can be directed to the NASS Customer Service Hotline at 1-800-727-9540.
+</div>
+<span class="element-name ordering">Ordering_Instructions:</span>
+<div class="child element-value ordering">
+The CDL is available online and free for download at CroplandCROS &lt;<a href="https://croplandcros.scinet.usda.gov/">https://croplandcros.scinet.usda.gov/</a>&gt;, the Geospatial Data Gateway &lt;<a href="https://datagateway.nrcs.usda.gov/">https://datagateway.nrcs.usda.gov/</a>&gt;, and the NASS CDL website &lt;<a href="https://www.nass.usda.gov/Research_and_Science/Cropland/Release/">https://www.nass.usda.gov/Research_and_Science/Cropland/Release/</a>&gt;. Distribution questions can be directed to the NASS Customer Service Hotline at 1-800-727-9540.
+</div>
+</div>
+<span class="element-name techpreq">Technical_Prerequisites:</span>
+<div class="child element-value techpreq">
+If the user does not have software capable of viewing GEOTIF (.tif) or ERDAS Imagine (.img) file formats then we suggest using CroplandCROS &lt;<a href="https://croplandcros.scinet.usda.gov/">https://croplandcros.scinet.usda.gov/</a>&gt;.
+</div>
+</div>
+</div>
+<div class="major-section" id="7">
+<span class="element-name metainfo">Metadata_Reference_Information:</span><div class="child">
+<span class="element-name metd">Metadata_Date:</span> <span class="element-value metd">20260227</span><br/>
+<span class="element-name metc">Metadata_Contact:</span><div class="child">
+<span class="element-name cntinfo">Contact_Information:</span><div class="child">
+<span class="element-name cntorgp">Contact_Organization_Primary:</span><div class="child">
+<span class="element-name cntorg">Contact_Organization:</span> <span class="element-value cntorg">USDA NASS, Spatial Analysis Research Section</span><br/>
+<span class="element-name cntper">Contact_Person:</span> <span class="element-value cntper">USDA NASS, Spatial Analysis Research Section Staff</span><br/>
+</div>
+<span class="element-name cntaddr">Contact_Address:</span><div class="child">
+<span class="element-name addrtype">Address_Type:</span> <span class="element-value addrtype">mailing and physical address</span><br/>
+<span class="element-name address">Address:</span> <span class="element-value address">1400 Independence Avenue, SW, Room 5029 South Building</span><br/>
+<span class="element-name city">City:</span> <span class="element-value city">Washington</span><br/>
+<span class="element-name state">State_or_Province:</span> <span class="element-value state">District of Columbia</span><br/>
+<span class="element-name postal">Postal_Code:</span> <span class="element-value postal">20250-2001</span><br/>
+<span class="element-name country">Country:</span> <span class="element-value country">USA</span><br/>
+</div>
+<span class="element-name cntvoice">Contact_Voice_Telephone:</span> <span class="element-value cntvoice">800-727-9540</span><br/>
+<span class="element-name cntfax">Contact_Facsimile_Telephone:</span> <span class="element-value cntfax">855-493-0447</span><br/>
+<span class="element-name cntemail">Contact_Electronic_Mail_Address:</span> <span class="element-value cntemail">SM.NASS.RDD.GIB@usda.gov</span><br/>
+</div>
+</div>
+<span class="element-name metstdn">Metadata_Standard_Name:</span> <span class="element-value metstdn">FGDC Content Standards for Digital Geospatial Metadata</span><br/>
+<span class="element-name metstdv">Metadata_Standard_Version:</span> <span class="element-value metstdv">FGDC-STD-001-1998</span><br/>
+<span class="element-name metac">Metadata_Access_Constraints:</span> <span class="element-value metac">No restrictions on the distribution or use of the metadata file</span><br/>
+<span class="element-name metuc">Metadata_Use_Constraints:</span> <span class="element-value metuc">No restrictions on the distribution or use of the metadata file</span><br/>
+</div>
+</div>
+<hr id="page-bottom"/>
+<div id="generated-by">Generated by <a href="https://geology.usgs.gov/tools/metadata/tools/doc/mp.html" style="font-family: monospace;">mp</a> version 2.9.50 on Wed Feb 25 17:41:44 2026</div>
+
+</body>
+</html>

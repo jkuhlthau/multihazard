@@ -1,0 +1,16 @@
+row_type,hazard,event_or_scenario,intensity_band_or_threshold,vulnerability_type,exposed_acres,valued_acres,unvalued_acres,exposed_crop_value_usd,valuation_status,data_label
+total_separate_file,drought,USDM_20250701,D0+,low_or_very_low_water_storage,29.65264577605984,29.65264577605984,0,14826.32288802992,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,drought,USDM_20250701,D1+,low_or_very_low_water_storage,29.65264577605984,29.65264577605984,0,14826.32288802992,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,drought,USDM_20250701,D2+,low_or_very_low_water_storage,0,0.0,0,,unavailable,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,drought,USDM_20250701,D3+,low_or_very_low_water_storage,0,0.0,0,,unavailable,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,drought,USDM_20250701,D4+,low_or_very_low_water_storage,0,0.0,0,,unavailable,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,flood,DRAFT DFIRM 01pct (filename label),"(0, 1] ft",poorly_or_very_poorly_drained_soil,9.884215258686613,9.884215258686613,0,4942.107629343306,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,flood,DRAFT DFIRM 01pct (filename label),"(1, 2] ft",poorly_or_very_poorly_drained_soil,9.884215258686613,9.884215258686613,0,4942.107629343306,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,flood,DRAFT DFIRM 01pct (filename label),"(2, 3] ft",poorly_or_very_poorly_drained_soil,9.884215258686613,9.884215258686613,0,4942.107629343306,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,flood,DRAFT DFIRM 01pct (filename label),"(3, 6] ft",poorly_or_very_poorly_drained_soil,0,0.0,0,,unavailable,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,flood,DRAFT DFIRM 01pct (filename label),>6 ft,poorly_or_very_poorly_drained_soil,0,0.0,0,,unavailable,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,hail,2025-07-01,1 to <2 in,hail_size_band,9.884215258686613,9.884215258686613,0,4942.107629343306,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,hail,2025-07-01,>0 to <1 in,hail_size_band,9.884215258686613,9.884215258686613,0,4942.107629343306,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,hail,2025-07-01,>=2 in,hail_size_band,9.884215258686613,9.884215258686613,0,4942.107629343306,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,heat,2025-07-01,Tmax >95 F,Tmax_above_95F_and_low_or_very_low_storage,29.65264577605984,29.65264577605984,0,14826.32288802992,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,heat,2025-07-02,Tmax >95 F,Tmax_above_95F_and_low_or_very_low_storage,0,0.0,0,,unavailable,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA

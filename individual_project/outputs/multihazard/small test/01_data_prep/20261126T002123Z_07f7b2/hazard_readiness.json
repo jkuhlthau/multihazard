@@ -1,0 +1,85 @@
+{
+  "flood_depth": [
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+    },
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+    },
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+    },
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+    },
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+    },
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+    },
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+    },
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+    },
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "flood_depth": [
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+    }
+  ],
+  "hail": {
+    "owner": "data_prep",
+    "status": "no_local_hail_reports_in_aoi",
+    "events": [],
+    "local_report_files": [
+      {
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\StormsInIA2025.csv",
+        "sha256": "ffb6564c7530ee3354606aa4f8be84ccf97175e6d194f0e70e68fd7ce0deeccb",
+        "hail_rows": 165,
+        "invalid_hail_coordinates": 0,
+        "invalid_hail_dates": 0,
+        "aoi_hail_rows": 0
+      }
+    ],
+    "interpretation": "No local reports is not proof of no hail. Event dates come exclusively from local report contents."
+  }
+}

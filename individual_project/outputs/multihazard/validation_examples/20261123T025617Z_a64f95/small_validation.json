@@ -1,0 +1,7 @@
+{
+  "risk_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\validation_examples\\20261123T025617Z_a64f95\\small\\outputs\\04_risk\\20261123T025618Z_8e2b28\\handoff.json",
+  "risk_run_id": "20261123T025618Z_8e2b28",
+  "aoi_geometry": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T202248Z_7f7fc5\\small\\outputs\\01_data_prep\\20261122T202252Z_91e0e2\\aoi.gpkg",
+  "independent_gis_result": null,
+  "example_only": true
+}

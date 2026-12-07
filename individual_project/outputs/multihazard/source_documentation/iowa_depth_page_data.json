@@ -1,0 +1,155 @@
+{
+  "values": {
+    "layout": {
+      "sections": [
+        {
+          "containment": "fixed",
+          "isFooter": false,
+          "style": {
+            "background": {
+              "isFile": false,
+              "isUrl": true,
+              "state": "",
+              "display": {},
+              "transparency": 0,
+              "position": {
+                "x": "center",
+                "y": "center"
+              },
+              "color": "transparent"
+            },
+            "rowLayout": "box"
+          },
+          "rows": [
+            {
+              "cards": [
+                {
+                  "component": {
+                    "name": "markdown-card",
+                    "settings": {
+                      "cardId": "cofpubohn",
+                      "schemaVersion": 2.1,
+                      "markdown": "<h2><span style=\"color: rgb(0, 0, 0);\">Draft Flood Depth of the 2-Dimensional Base Level Engineering Modeled Annual Chance Flood Events of a HUC-08 Watershed in Iowa</span></h2>"
+                    }
+                  },
+                  "width": 12
+                }
+              ]
+            }
+          ],
+          "visibility": {
+            "access": "default",
+            "groups": []
+          }
+        },
+        {
+          "containment": "fixed",
+          "isFooter": false,
+          "style": {
+            "background": {
+              "isFile": false,
+              "isUrl": true,
+              "state": "",
+              "display": {},
+              "transparency": 0,
+              "position": {
+                "x": "center",
+                "y": "center"
+              },
+              "color": "transparent"
+            },
+            "color": "#000000",
+            "rowLayout": "box"
+          },
+          "rows": [
+            {
+              "cards": [
+                {
+                  "component": {
+                    "name": "markdown-card",
+                    "settings": {
+                      "cardId": "ci7z3daec",
+                      "schemaVersion": 2.1,
+                      "markdown": "<h5><br></h5><p>Depth grid represents flood depth in feet, calculated by subtracting terrain elevation from water surface elevation.&nbsp; This product is primarily used to identify the depth of flooding for a particular area during a specific Annual Exceedance Probability (AEP) modeled event.&nbsp; This data is a draft and is not to be used for regulatory purposes but may be used as best available data.</p><p>This depth grid was produced during the Iowa DNR's 2D Base-Level Engineering (2D BLE) mapping effort.&nbsp; The data was derived from high-resolution LiDAR topographic data and HEC-RAS hydraulic models.&nbsp; For more information on the 2D BLE project visit: www.iowadnr.gov/floodplainmap/</p><p><br></p>"
+                    }
+                  },
+                  "width": 12
+                }
+              ]
+            },
+            {
+              "cards": [
+                {
+                  "component": {
+                    "name": "markdown-card",
+                    "settings": {
+                      "cardId": "crzq9kzk6",
+                      "schemaVersion": 2.1,
+                      "markdown": "<p class=\"MsoNormal\">Each zip\nfile contains eight raster datasets of a specific HUC-08 Watershed.&nbsp; \nThis is the file names and descriptions for the Blue Earth (07020009) Watershed:</p>\n  \n07020009_DraftBLE_Depth_0_2pct - Flood depth of the modeled 0.2% annual chance flood.<br>\n07020009_DraftBLE_Depth_01pct - Flood depth of the modeled 1% annual chance flood.<br>\n07020009_DraftBLE_Depth_01plus - Flood depth of the modeled 1% annual chance flood plus one standard deviation.<br>\n07020009_DraftBLE_Depth_02pct - Flood depth of the modeled 2% annual chance flood.<br>\n07020009_DraftBLE_Depth_04pct - Flood depth of the modeled 4% annual chance flood.<br>\n07020009_DraftBLE_Depth_10pct - Flood depth of the modeled 10% annual chance flood.<br>\n07020009_RAW_0_2pct_StormWaterDepth - Flood depth of pluvial 0.2% annual chance flood before further processing.<br>\n07020009_RAW_01pct_StormWaterDepth - Flood depth of pluvial 1% annual chance flood before further processing."
+                    }
+                  },
+                  "width": 12
+                }
+              ]
+            },
+            {
+              "cards": [
+                {
+                  "component": {
+                    "name": "markdown-card",
+                    "settings": {
+                      "cardId": "cybsar0d9",
+                      "schemaVersion": 2.1,
+                      "markdown": "<p>Downloads:</p><p><a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07020009.zip\">07020009_Blue_Earth</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07060001.zip\">07060001_Coon-Yellow</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07060002.zip\">07060002_Upper_Iowa</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07060003.zip\">07060003_Grant-Little_Maquoketa</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07060004.zip\">07060004_Turkey</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07060005.zip\">07060005_Apple-Plum</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07060006.zip\">07060006_Maquoketa</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080101.zip\">07080101_Copperas-Duck</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080102.zip\">07080102_Upper_Wapsipinicon</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080103.zip\">07080103_Lower_Wapsipinicon</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080104.zip\">07080104_Flint-Henderson</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080105.zip\">07080105_South_Skunk</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080106.zip\">07080106_North_Skunk</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080107.zip\">07080107_Skunk</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080201.zip\">07080201_Upper_Cedar</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080202.zip\">07080202_Shell_Rock</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080203.zip\">07080203_Winnebago</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080204.zip\">07080204_West_Fork_Cedar</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080205.zip\">07080205_Middle_Cedar</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080206.zip\">07080206_Lower_Cedar</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080207.zip\">07080207_Upper_Iowa</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080208.zip\">07080208_Middle_Iowa</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080209.zip\">07080209_Lower_Iowa</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07100002.zip\">07100002_Upper_Des_Moines</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07100003.zip\">07100003_East_Fork_Des_Moines</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07100004.zip\">07100004_Middle_Des_Moines</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07100005.zip\">07100005_Boone</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07100006.zip\">07100006_North_Raccoon</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07100007.zip\">07100007_South_Raccoon</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07100008.zip\">07100008_Lake_Red_Rock</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07100009.zip\">07100009_Lower_Des_Moines</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07110001.zip\">07110001_Bear-Wyaconda</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07110002.zip\">07110002_North_Fabius</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10170203.zip\">10170203_Lower_Big_Sioux</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10170204.zip\">10170204_Rock</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10230001.zip\">10230001_Blackbird-Soldier</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10230002.zip\">10230002_Floyd</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10230003.zip\">10230003_Little_Sioux</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10230004.zip\">10230004_Monona-Harrison_Ditch</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10230005.zip\">10230005_Maple</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10230006.zip\">10230006_Big_Papillion-Mosquito</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10230007.zip\">10230007_Boyer</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10240001.zip\">10240001_Keg-Weeping_Water</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10240002.zip\">10240002_West_Nishnabotna</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10240003.zip\">10240003_East_Nishnabotna</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10240004.zip\">10240004_Nishnabotna</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10240005.zip\">10240005_Tarkio-Wolf</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10240009.zip\">10240009_West_Nodaway</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10240010.zip\">10240010_Nodaway</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10240012.zip\">10240012_Platte</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10240013.zip\">10240013_One_Hundred_and_two</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10280101.zip\">10280101_Upper_Grand</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10280102.zip\">10280102_Thompson</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10280103.zip\">10280103_Lower_Grand</a><br>\n<a href=\"https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_10280201.zip\">10280201_Upper_Chariton</a><br></p>"
+                    }
+                  },
+                  "width": 12
+                }
+              ]
+            }
+          ],
+          "visibility": {
+            "access": "default",
+            "groups": []
+          }
+        }
+      ],
+      "header": {
+        "component": {
+          "name": "site-header",
+          "settings": {
+            "fullWidth": false,
+            "title": "",
+            "headerType": "default",
+            "menuLinks": [],
+            "schemaVersion": 3,
+            "showTitle": true
+          }
+        }
+      }
+    },
+    "updatedAt": "2026-04-30T14:10:26.968Z",
+    "updatedBy": "geodata_iowa"
+  },
+  "view": {
+    "contacts": [],
+    "featuredContentIds": [],
+    "showMap": true
+  },
+  "layout": {
+    "sections": [],
+    "header": {
+      "component": {
+        "name": "site-header",
+        "settings": {
+          "fullWidth": false,
+          "title": "",
+          "headerType": "default",
+          "menuLinks": [],
+          "schemaVersion": 3,
+          "showTitle": true
+        }
+      }
+    }
+  }
+}

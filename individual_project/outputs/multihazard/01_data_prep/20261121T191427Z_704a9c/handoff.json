@@ -1,0 +1,650 @@
+{
+  "agent": "data_prep",
+  "execution": "Sequential; no downstream agents executed",
+  "tool_sha256": "024057e51413a2f0baeff72a5650af6e8d8b9904b7d2b8c77ab3d727f79f4b9d",
+  "package_versions": {
+    "rasterio": "1.5.1",
+    "geopandas": "1.1.4",
+    "pyogrio": "0.13.0",
+    "xarray": "2026.9.0",
+    "rioxarray": "0.23.0"
+  },
+  "crop_year": 2025,
+  "config": {
+    "crop_year": 2025,
+    "input_root": "../../Data",
+    "aoi": "AreaofInterest/area_of_interest.shp",
+    "analysis_crs": "EPSG:5070",
+    "hail_reports": {
+      "patterns": [
+        "Storms*.csv",
+        "lsr*.csv"
+      ],
+      "timezone": "UTC"
+    },
+    "output_root": "../../outputs/multihazard",
+    "execution_order": [
+      "data_prep",
+      "exposure",
+      "vulnerability",
+      "risk",
+      "validation"
+    ],
+    "datasets": [
+      {
+        "id": "polk_flood_depth",
+        "kind": "raster",
+        "pattern": "FRD_19153C_Polk_County_Iowa_GeoTiffs_20140630/depth*.tif",
+        "date_label": "FEMA Polk County flood-risk package published 2014-06-30; modeled annual-chance scenarios, not observed 2025 flooding",
+        "review": "Verify geographic coverage and depth-value units using TIFF sidecars and package metadata; retain 2014 vintage when applied to 2025 crops."
+      },
+      {
+        "id": "crops",
+        "kind": "raster",
+        "pattern": "2025_10m_cdls/2025_10m_cdls.tif",
+        "date_label": "2025 crop year",
+        "units_label": "categorical crop codes",
+        "metadata": "2025_10m_cdls/metadata_CDL25_ISO_19115-3.xml"
+      },
+      {
+        "id": "flood_depth",
+        "kind": "raster",
+        "pattern": "Flood Depth 2025/*.jp2",
+        "date_label": "modeled scenario, not observed 2025 flooding",
+        "review": "Depth units, background values and scenario definitions require source documentation."
+      },
+      {
+        "id": "fema",
+        "kind": "vector",
+        "pattern": "IAFloodLayer/*.gdb",
+        "layer": "S_FLD_HAZ_AR",
+        "date_label": "NFHL snapshot filename dated 2026-09-27",
+        "review": "2026 mapping applied to 2025 crops; document temporal limitation."
+      },
+      {
+        "id": "counties",
+        "kind": "vector",
+        "pattern": "US_County_Boundaries.geojson",
+        "review": "Boundary vintage not verified; context only."
+      },
+      {
+        "id": "heat",
+        "kind": "netcdf",
+        "pattern": "ncdd-2025*-grd-scaled.nc",
+        "review": "June-August coverage only; confirm the intended heat analysis period."
+      },
+      {
+        "id": "drought",
+        "kind": "vector",
+        "pattern": "2025_USDM/USDM_2025*/*.shp",
+        "date_label": "weekly release date from parent folder; not a daily observation"
+      },
+      {
+        "id": "hail",
+        "kind": "raster",
+        "pattern": "MRMS*/*.grib2",
+        "review": "Resolve negative/background codes before exposure; March crop presence is a later vulnerability question."
+      },
+      {
+        "id": "storms",
+        "kind": "points",
+        "pattern": "StormsInIA2025.csv",
+        "review": "Report coordinates interpreted as longitude/latitude; datum and MAG units require export documentation."
+      },
+      {
+        "id": "spei",
+        "kind": "raster",
+        "pattern": "NCLIMGRID_DAILY-speih-90d.tif",
+        "review": "Observation date and index definition require source documentation."
+      }
+    ]
+  },
+  "aoi": {
+    "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\AreaofInterest\\area_of_interest.shp",
+    "crs": "EPSG:4326",
+    "geometry_sha256": "68d67acc9646098af05cc06ea1a688a58dceafb2d8a4755742ade631dc6b27e1",
+    "selection": {
+      "layer": null,
+      "field": null,
+      "value": null
+    },
+    "repaired_geometries": 0,
+    "geodesic_area_km2": 60.36220807079315,
+    "analysis_crs": "EPSG:5070",
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261121T191427Z_704a9c\\aoi.gpkg"
+  },
+  "methods": {
+    "raster": "Native grids; all_touched=True; edge footprints require later exact AOI trimming",
+    "vector": "Source CRS recorded; EPSG:5070 exact geometry intersection; invalid geometry repaired",
+    "readiness": "Preparation checks only, not independent validation"
+  },
+  "records": [
+    {
+      "dataset": "polk_flood_depth",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\FRD_19153C_Polk_County_Iowa_GeoTiffs_20140630\\depth_01pct.tif",
+      "issues": [
+        "Verify geographic coverage and depth-value units using TIFF sidecars and package metadata; retain 2014 vintage when applied to 2025 crops.",
+        "Package metadata is malformed XML; extracted text requires review",
+        "Review depth units: sidecar band unit and package vertical-reference unit statements require reconciliation; no conversion applied",
+        "Source extent does not intersect AOI"
+      ],
+      "date_label": "FEMA Polk County flood-risk package published 2014-06-30; modeled annual-chance scenarios, not observed 2025 flooding",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "file_bytes": 42209132,
+      "source_date_tokens": [],
+      "raster_sidecar": {
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\FRD_19153C_Polk_County_Iowa_GeoTiffs_20140630\\depth_01pct.tif.xml",
+        "sha256": "bdfaf412c6cab922792774947ce77785f4769bcbb2ad0abfe73f60ecc00590b3",
+        "band_unit_statements": [
+          "Meter"
+        ],
+        "metadata_dates": [
+          "20140617"
+        ],
+        "interpretation": "Sidecar statements retained as evidence; not silently used to convert raw values."
+      },
+      "package_metadata": {
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\FRD_19153C_Polk_County_Iowa_GeoTiffs_20140630\\19153C_FRD_metadata.xml",
+        "sha256": "466af25c17d424c215f5064fcabfbb9b7a6f8804cc3bef14909fc4a789e69fb1",
+        "publication_date_labels": [
+          "20140630",
+          "Unknown",
+          "20140630",
+          "20140506",
+          "20140523",
+          "20140523",
+          "20060519",
+          "20060519",
+          "20140523",
+          "20140523",
+          "20140630"
+        ],
+        "vertical_reference_unit_statements": [
+          "feet"
+        ],
+        "provider_links": [
+          "http://msc.fema.gov",
+          "http://www.fema.gov/msc",
+          "http://hazards.fema.gov",
+          "http://www.epsg.org"
+        ],
+        "depth_scenario_descriptions": [
+          "Raster dataset of the flood depths for a 1% event.",
+          "Raster dataset of the flood depths for a 2% event.",
+          "Raster dataset of the flood depths for a 4% event.",
+          "Raster dataset of the flood depths for a 10% event.",
+          "Raster dataset of the flood depths for a 0.2% event."
+        ],
+        "xml_valid": false,
+        "parse_error": "mismatched tag: line 353, column 4",
+        "extraction_method": "Literal field text only; original malformed XML preserved"
+      },
+      "crs": "EPSG:26915",
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "resolution": [
+        3.0,
+        3.0
+      ],
+      "source_nodata": -3.4028234663852886e+38,
+      "source_bounds": [
+        426757.9429058355,
+        4592011.9025307875,
+        472747.9429058355,
+        4635790.9025307875
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": false,
+      "band_metadata": [
+        {}
+      ],
+      "preparation_result": "no_aoi_overlap",
+      "clipping_status": "not_performed_no_geographic_intersection",
+      "depth_exposure_m2": null,
+      "aoi_bounds_in_source_crs": [
+        434963.52555192984,
+        4647351.200293807,
+        441748.3024650859,
+        4656402.977288138
+      ],
+      "status": "not_applicable_to_aoi"
+    },
+    {
+      "dataset": "polk_flood_depth",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\FRD_19153C_Polk_County_Iowa_GeoTiffs_20140630\\depth_02pct.tif",
+      "issues": [
+        "Verify geographic coverage and depth-value units using TIFF sidecars and package metadata; retain 2014 vintage when applied to 2025 crops.",
+        "Package metadata is malformed XML; extracted text requires review",
+        "Review depth units: sidecar band unit and package vertical-reference unit statements require reconciliation; no conversion applied",
+        "Source extent does not intersect AOI"
+      ],
+      "date_label": "FEMA Polk County flood-risk package published 2014-06-30; modeled annual-chance scenarios, not observed 2025 flooding",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "file_bytes": 1346718,
+      "source_date_tokens": [],
+      "raster_sidecar": {
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\FRD_19153C_Polk_County_Iowa_GeoTiffs_20140630\\depth_02pct.tif.xml",
+        "sha256": "53c7ba47eba275ed95e7b4aa7e9d92374648e6ec88360bfebf59ed1319ba4163",
+        "band_unit_statements": [
+          "Meter"
+        ],
+        "metadata_dates": [
+          "20140616"
+        ],
+        "interpretation": "Sidecar statements retained as evidence; not silently used to convert raw values."
+      },
+      "package_metadata": {
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\FRD_19153C_Polk_County_Iowa_GeoTiffs_20140630\\19153C_FRD_metadata.xml",
+        "sha256": "466af25c17d424c215f5064fcabfbb9b7a6f8804cc3bef14909fc4a789e69fb1",
+        "publication_date_labels": [
+          "20140630",
+          "Unknown",
+          "20140630",
+          "20140506",
+          "20140523",
+          "20140523",
+          "20060519",
+          "20060519",
+          "20140523",
+          "20140523",
+          "20140630"
+        ],
+        "vertical_reference_unit_statements": [
+          "feet"
+        ],
+        "provider_links": [
+          "http://msc.fema.gov",
+          "http://www.fema.gov/msc",
+          "http://hazards.fema.gov",
+          "http://www.epsg.org"
+        ],
+        "depth_scenario_descriptions": [
+          "Raster dataset of the flood depths for a 1% event.",
+          "Raster dataset of the flood depths for a 2% event.",
+          "Raster dataset of the flood depths for a 4% event.",
+          "Raster dataset of the flood depths for a 10% event.",
+          "Raster dataset of the flood depths for a 0.2% event."
+        ],
+        "xml_valid": false,
+        "parse_error": "mismatched tag: line 353, column 4",
+        "extraction_method": "Literal field text only; original malformed XML preserved"
+      },
+      "crs": "EPSG:26915",
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "resolution": [
+        3.0,
+        3.0
+      ],
+      "source_nodata": -3.4028234663852886e+38,
+      "source_bounds": [
+        431705.23517048114,
+        4600552.2760751415,
+        440816.23517048114,
+        4618123.2760751415
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": false,
+      "band_metadata": [
+        {}
+      ],
+      "preparation_result": "no_aoi_overlap",
+      "clipping_status": "not_performed_no_geographic_intersection",
+      "depth_exposure_m2": null,
+      "aoi_bounds_in_source_crs": [
+        434963.52555192984,
+        4647351.200293807,
+        441748.3024650859,
+        4656402.977288138
+      ],
+      "status": "not_applicable_to_aoi"
+    },
+    {
+      "dataset": "polk_flood_depth",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\FRD_19153C_Polk_County_Iowa_GeoTiffs_20140630\\depth_04pct.tif",
+      "issues": [
+        "Verify geographic coverage and depth-value units using TIFF sidecars and package metadata; retain 2014 vintage when applied to 2025 crops.",
+        "Package metadata is malformed XML; extracted text requires review",
+        "Review depth units: sidecar band unit and package vertical-reference unit statements require reconciliation; no conversion applied",
+        "Source extent does not intersect AOI"
+      ],
+      "date_label": "FEMA Polk County flood-risk package published 2014-06-30; modeled annual-chance scenarios, not observed 2025 flooding",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "file_bytes": 1294562,
+      "source_date_tokens": [],
+      "raster_sidecar": {
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\FRD_19153C_Polk_County_Iowa_GeoTiffs_20140630\\depth_04pct.tif.xml",
+        "sha256": "900db212d206ba8da6627f91995f64a2cdf4b5900ddd01b050e5b733f3b20fdd",
+        "band_unit_statements": [
+          "Meter"
+        ],
+        "metadata_dates": [
+          "20140616"
+        ],
+        "interpretation": "Sidecar statements retained as evidence; not silently used to convert raw values."
+      },
+      "package_metadata": {
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\FRD_19153C_Polk_County_Iowa_GeoTiffs_20140630\\19153C_FRD_metadata.xml",
+        "sha256": "466af25c17d424c215f5064fcabfbb9b7a6f8804cc3bef14909fc4a789e69fb1",
+        "publication_date_labels": [
+          "20140630",
+          "Unknown",
+          "20140630",
+          "20140506",
+          "20140523",
+          "20140523",
+          "20060519",
+          "20060519",
+          "20140523",
+          "20140523",
+          "20140630"
+        ],
+        "vertical_reference_unit_statements": [
+          "feet"
+        ],
+        "provider_links": [
+          "http://msc.fema.gov",
+          "http://www.fema.gov/msc",
+          "http://hazards.fema.gov",
+          "http://www.epsg.org"
+        ],
+        "depth_scenario_descriptions": [
+          "Raster dataset of the flood depths for a 1% event.",
+          "Raster dataset of the flood depths for a 2% event.",
+          "Raster dataset of the flood depths for a 4% event.",
+          "Raster dataset of the flood depths for a 10% event.",
+          "Raster dataset of the flood depths for a 0.2% event."
+        ],
+        "xml_valid": false,
+        "parse_error": "mismatched tag: line 353, column 4",
+        "extraction_method": "Literal field text only; original malformed XML preserved"
+      },
+      "crs": "EPSG:26915",
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "resolution": [
+        3.0,
+        3.0
+      ],
+      "source_nodata": -3.4028234663852886e+38,
+      "source_bounds": [
+        431705.23517048114,
+        4600552.2760751415,
+        440816.23517048114,
+        4618123.2760751415
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": false,
+      "band_metadata": [
+        {}
+      ],
+      "preparation_result": "no_aoi_overlap",
+      "clipping_status": "not_performed_no_geographic_intersection",
+      "depth_exposure_m2": null,
+      "aoi_bounds_in_source_crs": [
+        434963.52555192984,
+        4647351.200293807,
+        441748.3024650859,
+        4656402.977288138
+      ],
+      "status": "not_applicable_to_aoi"
+    },
+    {
+      "dataset": "polk_flood_depth",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\FRD_19153C_Polk_County_Iowa_GeoTiffs_20140630\\depth_0_2pct.tif",
+      "issues": [
+        "Verify geographic coverage and depth-value units using TIFF sidecars and package metadata; retain 2014 vintage when applied to 2025 crops.",
+        "Package metadata is malformed XML; extracted text requires review",
+        "Review depth units: sidecar band unit and package vertical-reference unit statements require reconciliation; no conversion applied",
+        "Source extent does not intersect AOI"
+      ],
+      "date_label": "FEMA Polk County flood-risk package published 2014-06-30; modeled annual-chance scenarios, not observed 2025 flooding",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "file_bytes": 1497675,
+      "source_date_tokens": [],
+      "raster_sidecar": {
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\FRD_19153C_Polk_County_Iowa_GeoTiffs_20140630\\depth_0_2pct.tif.xml",
+        "sha256": "e78557026abedb6e0b195adb3505cd9c9142f1198e82684b31f1fa7d6d8961f5",
+        "band_unit_statements": [
+          "Meter"
+        ],
+        "metadata_dates": [
+          "20140616"
+        ],
+        "interpretation": "Sidecar statements retained as evidence; not silently used to convert raw values."
+      },
+      "package_metadata": {
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\FRD_19153C_Polk_County_Iowa_GeoTiffs_20140630\\19153C_FRD_metadata.xml",
+        "sha256": "466af25c17d424c215f5064fcabfbb9b7a6f8804cc3bef14909fc4a789e69fb1",
+        "publication_date_labels": [
+          "20140630",
+          "Unknown",
+          "20140630",
+          "20140506",
+          "20140523",
+          "20140523",
+          "20060519",
+          "20060519",
+          "20140523",
+          "20140523",
+          "20140630"
+        ],
+        "vertical_reference_unit_statements": [
+          "feet"
+        ],
+        "provider_links": [
+          "http://msc.fema.gov",
+          "http://www.fema.gov/msc",
+          "http://hazards.fema.gov",
+          "http://www.epsg.org"
+        ],
+        "depth_scenario_descriptions": [
+          "Raster dataset of the flood depths for a 1% event.",
+          "Raster dataset of the flood depths for a 2% event.",
+          "Raster dataset of the flood depths for a 4% event.",
+          "Raster dataset of the flood depths for a 10% event.",
+          "Raster dataset of the flood depths for a 0.2% event."
+        ],
+        "xml_valid": false,
+        "parse_error": "mismatched tag: line 353, column 4",
+        "extraction_method": "Literal field text only; original malformed XML preserved"
+      },
+      "crs": "EPSG:26915",
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "resolution": [
+        3.0,
+        3.0
+      ],
+      "source_nodata": -3.4028234663852886e+38,
+      "source_bounds": [
+        431705.23517048114,
+        4600552.2760751415,
+        440816.23517048114,
+        4618123.2760751415
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": false,
+      "band_metadata": [
+        {}
+      ],
+      "preparation_result": "no_aoi_overlap",
+      "clipping_status": "not_performed_no_geographic_intersection",
+      "depth_exposure_m2": null,
+      "aoi_bounds_in_source_crs": [
+        434963.52555192984,
+        4647351.200293807,
+        441748.3024650859,
+        4656402.977288138
+      ],
+      "status": "not_applicable_to_aoi"
+    },
+    {
+      "dataset": "polk_flood_depth",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\FRD_19153C_Polk_County_Iowa_GeoTiffs_20140630\\depth_10pct.tif",
+      "issues": [
+        "Verify geographic coverage and depth-value units using TIFF sidecars and package metadata; retain 2014 vintage when applied to 2025 crops.",
+        "Package metadata is malformed XML; extracted text requires review",
+        "Review depth units: sidecar band unit and package vertical-reference unit statements require reconciliation; no conversion applied",
+        "Source extent does not intersect AOI"
+      ],
+      "date_label": "FEMA Polk County flood-risk package published 2014-06-30; modeled annual-chance scenarios, not observed 2025 flooding",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "file_bytes": 1220932,
+      "source_date_tokens": [],
+      "raster_sidecar": {
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\FRD_19153C_Polk_County_Iowa_GeoTiffs_20140630\\depth_10pct.tif.xml",
+        "sha256": "91d736af7b37bbdd8bccde41c4e0dc478612efd93a2d7c622f08b39063ea420e",
+        "band_unit_statements": [
+          "Meter"
+        ],
+        "metadata_dates": [
+          "20140616"
+        ],
+        "interpretation": "Sidecar statements retained as evidence; not silently used to convert raw values."
+      },
+      "package_metadata": {
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\FRD_19153C_Polk_County_Iowa_GeoTiffs_20140630\\19153C_FRD_metadata.xml",
+        "sha256": "466af25c17d424c215f5064fcabfbb9b7a6f8804cc3bef14909fc4a789e69fb1",
+        "publication_date_labels": [
+          "20140630",
+          "Unknown",
+          "20140630",
+          "20140506",
+          "20140523",
+          "20140523",
+          "20060519",
+          "20060519",
+          "20140523",
+          "20140523",
+          "20140630"
+        ],
+        "vertical_reference_unit_statements": [
+          "feet"
+        ],
+        "provider_links": [
+          "http://msc.fema.gov",
+          "http://www.fema.gov/msc",
+          "http://hazards.fema.gov",
+          "http://www.epsg.org"
+        ],
+        "depth_scenario_descriptions": [
+          "Raster dataset of the flood depths for a 1% event.",
+          "Raster dataset of the flood depths for a 2% event.",
+          "Raster dataset of the flood depths for a 4% event.",
+          "Raster dataset of the flood depths for a 10% event.",
+          "Raster dataset of the flood depths for a 0.2% event."
+        ],
+        "xml_valid": false,
+        "parse_error": "mismatched tag: line 353, column 4",
+        "extraction_method": "Literal field text only; original malformed XML preserved"
+      },
+      "crs": "EPSG:26915",
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "resolution": [
+        3.0,
+        3.0
+      ],
+      "source_nodata": -3.4028234663852886e+38,
+      "source_bounds": [
+        431705.23517048114,
+        4600552.2760751415,
+        440816.23517048114,
+        4618123.2760751415
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": false,
+      "band_metadata": [
+        {}
+      ],
+      "preparation_result": "no_aoi_overlap",
+      "clipping_status": "not_performed_no_geographic_intersection",
+      "depth_exposure_m2": null,
+      "aoi_bounds_in_source_crs": [
+        434963.52555192984,
+        4647351.200293807,
+        441748.3024650859,
+        4656402.977288138
+      ],
+      "status": "not_applicable_to_aoi"
+    }
+  ],
+  "status": "partial",
+  "partial_selection": [
+    "polk_flood_depth"
+  ],
+  "dataset_summaries": {},
+  "next_stage_authorized": false,
+  "completed_at_utc": "2026-11-21T19:14:27.421696+00:00"
+}

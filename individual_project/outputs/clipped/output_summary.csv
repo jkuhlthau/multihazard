@@ -1,0 +1,5 @@
+output,shape,crs,valid_values,pixel_size
+drought_speih_90d.tif,"(3, 3)",EPSG:4326,4.0,"(0.0416666648291439, 0.04166666880375197)"
+crops_2025.tif,"(923, 689)",EPSG:5070,603627.0,"(10.0, 10.0)"
+tmax_2025.nc,"{'time': 365, 'lat': 2, 'lon': 1}",EPSG:4326,730.0,0.5 degrees
+flood_zones.gpkg,2594 features,EPSG:4269,,

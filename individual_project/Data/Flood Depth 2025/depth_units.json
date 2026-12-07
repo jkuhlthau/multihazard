@@ -1,0 +1,31 @@
+{
+  "physical_depth_units": "ft",
+  "raw_value_scale_to_physical_feet": null,
+  "status": "physical_units_documented_raw_encoding_unresolved",
+  "source_citation": {
+    "provider": "Iowa DNR / Iowa Geodata",
+    "download_url": "https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080105.zip",
+    "original_retrieval_date": null,
+    "documentation_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true"
+  },
+  "unit_evidence": {
+    "units": "ft",
+    "source_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+    "metadata_api_url": "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+    "documentation_retrieved_at_utc": "2026-11-21T19:35:59.233982+00:00",
+    "basis": "Iowa DNR compressed-depth download page explicitly documents feet; official watershed ZIP directory matches all eight local JP2 filenames and file sizes. Raw pixel encoding/scaling is not established by that statement.",
+    "encoding_status": "Unverified JP2 raw-value scaling; preserve stored values, scale and offset. Do not treat the unit label alone as a verified raw-value-to-depth conversion.",
+    "physical_feet_to_metres_factor": 0.3048
+  },
+  "files": [
+    "07080105_DraftBLE_Depth_01pct.jp2",
+    "07080105_DraftBLE_Depth_01plus.jp2",
+    "07080105_DraftBLE_Depth_02pct.jp2",
+    "07080105_DraftBLE_Depth_04pct.jp2",
+    "07080105_DraftBLE_Depth_0_2pct.jp2",
+    "07080105_DraftBLE_Depth_10pct.jp2",
+    "07080105_RAW_01pct_StormWaterDepth.jp2",
+    "07080105_RAW_0_2pct_StormWaterDepth.jp2"
+  ],
+  "interpretation": "This documents physical units only. It does not declare that raw value 100 means 100 feet or 1 foot. No pixel values or source JP2 metadata were changed."
+}

@@ -1,0 +1,54 @@
+{
+  "agent": "risk",
+  "report": "exposed_crop_value",
+  "valuation_year": 2025,
+  "status": "completed",
+  "example_only": true,
+  "aoi": {
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T205340Z_d3ddc1\\inputs\\counties.gpkg"
+  },
+  "exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T205340Z_d3ddc1\\02_exposure\\fixture\\handoff.json",
+  "exposure_handoff_sha256": "5ae29586d446db9619560d1b753b86c80cb8e507c5e4623173fb3f941f91b784",
+  "valuation_basis": "exposure",
+  "vulnerability_handoffs": {},
+  "valuation_source": "local_csv",
+  "offline": false,
+  "county_boundaries": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T205340Z_d3ddc1\\inputs\\counties.gpkg",
+  "county_boundary_note": "Use full coverage for new AOIs; existing pilot county boundary vintage remains unverified.",
+  "yield_geography_policy": "County yields for each spatial county portion, with explicitly labeled same-year state yield fallback",
+  "multi_county_state_policy_applied": false,
+  "input_row_count": 10,
+  "output_row_count": 10,
+  "audit_row_count": 10,
+  "acreage_check": "Every upstream acreage row retained exactly in exposed_crop_value_audit.csv; main report condenses wholly nonapplicable heat to one N/A row",
+  "units_check": "production units/acre * USD/production unit = USD/acre; multiplied only after exact product/practice/unit matching",
+  "unavailable_upstream_hazards": {},
+  "source_documentation": "https://quickstats.nass.usda.gov/api",
+  "nass_audit": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T205340Z_d3ddc1\\04_risk\\20261125T205340Z_40cf29\\nass_audit.json",
+  "limitations": [
+    "County or state marketing-year prices are benchmarks, not farm receipts.",
+    "No crop substitutions or unreviewed product assumptions.",
+    "No economic loss, damage fractions, annual expected loss or combined multi-hazard total calculated."
+  ],
+  "config": {
+    "exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T205340Z_d3ddc1\\02_exposure\\fixture\\handoff.json",
+    "county_boundaries": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T205340Z_d3ddc1\\inputs\\counties.gpkg",
+    "crop_year": 2025,
+    "valuation_year": 2025,
+    "valuation_basis": "exposure",
+    "crop_products": {
+      "5": {
+        "crop_label": "Soybeans",
+        "match_evidence": "SYNTHETIC fixture explicitly specifies soybeans",
+        "commodity_desc": "SOYBEANS",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+        "production_unit": "BU"
+      }
+    },
+    "yield_geography_policy": "county_portions",
+    "price_geography_policy": "state"
+  },
+  "next_agent_started": false
+}

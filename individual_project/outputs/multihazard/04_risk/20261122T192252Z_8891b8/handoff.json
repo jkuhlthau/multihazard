@@ -1,0 +1,151 @@
+{
+  "agent": "risk",
+  "report": "exposed_crop_value",
+  "valuation_year": 2025,
+  "status": "partial_or_unavailable_benchmarks",
+  "aoi": {
+    "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\AreaofInterest\\area_of_interest.shp",
+    "crs": "EPSG:4326",
+    "repaired_geometries": 0,
+    "area_km2": 60.36220420034018,
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261120T183738Z_62741a\\aoi.gpkg"
+  },
+  "exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\02_exposure\\20261120T191635Z_0f4fb9\\handoff.json",
+  "exposure_handoff_sha256": "b3f62f29da56e80935e139ef895292ee32c276573ecf9f4dd8b5fd56a8f9dc09",
+  "valuation_basis": "vulnerability",
+  "vulnerability_handoffs": {
+    "flood": {
+      "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261122T025557Z_1ec371\\handoff.json",
+      "sha256": "3c309f95912e25117123e1dae6936e484433f0b2b91c1d905159d5b5b8473b55",
+      "status": "provisional_depth_encoding",
+      "limitations": [
+        "This is a susceptibility indicator, not yield loss or a crop damage fraction.",
+        "Physical feet unit is documented at product level; exact-file encoding, background interpretation and vintage remain under review.",
+        "Masked depth cells are excluded, not classified as dry; results apply only to valid positive modeled depths.",
+        "Missing drainage remains in the within-band denominator; reported percentage is a known minimum when ratings are missing.",
+        "Soil attributes are a 2026 snapshot applied to 2025 mapped crop locations."
+      ]
+    },
+    "drought": {
+      "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261122T030744Z_5ed03e\\handoff.json",
+      "sha256": "82cd20be9203b5b8f375699325aab4ad0f89c8c2220321f867e9340991ef3071",
+      "status": "computed_with_limitations",
+      "limitations": [
+        "This is soil-based susceptibility, not observed soil moisture, crop damage, or yield loss.",
+        "Lower storage indicates a smaller potential soil-water buffer; crop roots, growth stage, irrigation and management are not modeled.",
+        "Fixed upper 100 cm comparison is not a crop-specific effective rooting depth.",
+        "2026 soil snapshot applied to 2025 crop locations; mapunit averages do not locate individual components.",
+        "Weekly cumulative D0+ through D4+ overlap: never sum thresholds or repeat-week acres into unique seasonal acreage.",
+        "D0 means abnormally dry. No mapped overlap is not proof of complete hazard mapping or zero vulnerability.",
+        "All supplied 2025 weeks retained, including outside the crop growing season; no crop-stage calendar inferred.",
+        "Missing ratings remain unknown; low-storage percentage is a known minimum where ratings are absent."
+      ]
+    },
+    "heat": {
+      "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261122T032846Z_b4be0b\\handoff.json",
+      "sha256": "9f9272ee93abc46c094c0eb3168ae52f0775504c28ab21ceda65fb6a870d6a0a",
+      "status": "not_applicable",
+      "limitations": [
+        "User-defined susceptibility indicator, not measured soil moisture, direct thermal tolerance, crop damage or yield loss.",
+        "Missing soil ratings remain unknown and in the heat-exposed percentage denominator; reported vulnerable acreage is a known minimum where ratings are missing.",
+        "No qualifying mapped heat gives zero co-occurrence acres and null heat-conditioned percentage, not zero intrinsic susceptibility.",
+        "Results describe supplied temperature dates only, not unsupplied portions of the crop year.",
+        "Missing temperatures are unknown coverage; mapped vulnerable acres are not a complete total where temperature coverage is missing.",
+        "Native temperature grids do not resolve field microclimates, canopy temperatures, humidity or hourly heat duration.",
+        "2026 soil snapshot applied to 2025 crops; fixed upper 100 cm depth is not crop-specific rooting depth.",
+        "NRCS Wisconsin descriptive storage classes applied in Iowa; not locally validated crop damage thresholds.",
+        "Drought and heat indicators share a soil covariate; do not add their acres into independent loss totals.",
+        "Daily acres must not be summed as unique seasonal land area."
+      ]
+    },
+    "hail": {
+      "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261122T033539Z_3570e1\\handoff.json",
+      "sha256": "1e76358f96f7f4b3cc15df44cea8e07e1fbd297672b85104f61413063a041b00",
+      "status": "not_applicable_no_local_reports",
+      "limitations": [
+        "User-defined intensity-stratified crop exposure indicator, not a crop-damage fraction or measured yield loss.",
+        "N/A for no local reports means the local-report-driven workflow has no eligible dates; it does not establish absence of hail.",
+        "MESH is a radar estimate of hail size, not observed crop injury. CDL locations do not establish crops were growing on an event date.",
+        "MESH -1 (missing) and -3 (no coverage), masks and nonfinite cells stay unknown, never zero hail.",
+        "Events and repeated crop acres must not be added as unique seasonal acreage. Separate bands are disjoint only within an event.",
+        "MESH size bands are user-selected descriptive intervals; crops may respond differently at the same size.",
+        "Agent 2 supplies the crop base; hail-size overlap is computed here. Its earlier blocked hail status is not rewritten."
+      ]
+    }
+  },
+  "county_boundaries": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261120T183738Z_62741a\\counties\\000_US_County_Boundaries.gpkg",
+  "county_boundary_note": "Use full coverage for new AOIs; existing pilot county boundary vintage remains unverified.",
+  "yield_geography_policy": "STATE yields for each state portion when AOI spans multiple counties; otherwise county yield with same-year state fallback",
+  "multi_county_state_policy_applied": false,
+  "input_row_count": 4242,
+  "output_row_count": 4242,
+  "acreage_check": "Every detail row preserves the selected upstream acreage field exactly; Agent 3 criterion acres when valuation_basis is vulnerability",
+  "units_check": "production units/acre * USD/production unit = USD/acre; multiplied only after exact product/practice/unit matching",
+  "unavailable_upstream_hazards": {
+    "flood_depth": {
+      "status": "blocked",
+      "reason": "Depth units, background/scenario definitions and exposure measure unresolved; calculation not enabled.",
+      "exposed_acres": null
+    },
+    "hail": {
+      "status": "blocked",
+      "reason": "Requires AOI-specific local-report discovery, verified event MESH and resolved background/threshold definitions; calculation not enabled.",
+      "exposed_acres": null
+    }
+  },
+  "source_documentation": "https://quickstats.nass.usda.gov/api",
+  "nass_audit": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\04_risk\\20261122T192252Z_8891b8\\nass_audit.json",
+  "limitations": [
+    "County or state marketing-year prices are benchmarks, not farm receipts.",
+    "No crop substitutions or unreviewed product assumptions.",
+    "No economic loss, damage fractions, annual expected loss or combined multi-hazard total calculated."
+  ],
+  "config": {
+    "valuation_basis": "vulnerability",
+    "valuation_year": 2025,
+    "county_boundaries": "../../outputs/multihazard/01_data_prep/20261120T183738Z_62741a/counties/000_US_County_Boundaries.gpkg",
+    "crop_products": {
+      "5": {
+        "crop_label": "Soybeans",
+        "commodity_desc": "SOYBEANS",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+        "production_unit": "BU",
+        "match_evidence": "CDL crop code 5 names soybeans; no production practice specified. Require exact NASS soybean series, not soybean seed or another product."
+      },
+      "24": {
+        "crop_label": "Winter Wheat",
+        "commodity_desc": "WHEAT",
+        "class_desc": "WINTER",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+        "production_unit": "BU",
+        "match_evidence": "CDL code 24 specifically winter wheat; do not substitute all wheat."
+      },
+      "28": {
+        "crop_label": "Oats",
+        "commodity_desc": "OATS",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+        "production_unit": "BU",
+        "match_evidence": "CDL code 28 is oats, practice unspecified; exact grain yield and matching bushel price only."
+      }
+    },
+    "crop_year": 2025,
+    "exposure_handoff": "../../outputs/multihazard/02_exposure/20261120T191635Z_0f4fb9/handoff.json",
+    "vulnerability_handoffs": {
+      "flood": "../../outputs/multihazard/03_vulnerability/20261122T025557Z_1ec371/handoff.json",
+      "drought": "../../outputs/multihazard/03_vulnerability/20261122T030744Z_5ed03e/handoff.json",
+      "heat": "../../outputs/multihazard/03_vulnerability/20261122T032846Z_b4be0b/handoff.json",
+      "hail": "../../outputs/multihazard/03_vulnerability/20261122T033539Z_3570e1/handoff.json"
+    },
+    "economic_inputs_reviewed": false,
+    "yield_input": null,
+    "price_input": null,
+    "loss_response_input": null,
+    "target": "exposed_crop_value_usd"
+  },
+  "next_agent_started": false
+}

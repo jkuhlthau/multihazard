@@ -1,0 +1,710 @@
+crop_code,crop,crop_year,hazard,date_or_scenario,intensity_band,intensity_unit,exposed_acres,crop_acres,percent_of_crop_acres,unknown_coverage_acres,coverage_status,parent_exposed_acres,yield_value,yield_unit,price_value,price_unit,yield_benchmark_used,price_benchmark_used,exposed_crop_value_usd,valuation_status
+1,Corn,2025,FEMA_SFHA,2026 mapping / 2025 crops,Inside SFHA,zone designation,9088.16,160889.14,5.65,1.09,partial_coverage,9088.16,204.00,BU / ACRE,4.10,$ / BU,County,State,7601334.18,valued
+4,Sorghum,2025,FEMA_SFHA,2026 mapping / 2025 crops,Inside SFHA,zone designation,6.38,101.97,6.26,0.01,mapped_coverage_complete,6.38,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,1702.79,valued
+5,Soybeans,2025,FEMA_SFHA,2026 mapping / 2025 crops,Inside SFHA,zone designation,6302.86,106188.25,5.94,1.13,partial_coverage,6302.86,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,4202430.47,valued
+12,Sweet Corn,2025,FEMA_SFHA,2026 mapping / 2025 crops,Inside SFHA,zone designation,10.50,517.96,2.03,0.00,mapped_coverage_complete,10.50,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,21409.38,valued
+24,Winter Wheat,2025,FEMA_SFHA,2026 mapping / 2025 crops,Inside SFHA,zone designation,5.38,44.33,12.13,0.00,mapped_coverage_complete,5.38,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,1431.99,valued
+27,Rye,2025,FEMA_SFHA,2026 mapping / 2025 crops,Inside SFHA,zone designation,1.28,44.00,2.91,0.00,mapped_coverage_complete,1.28,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,217.18,valued
+28,Oats,2025,FEMA_SFHA,2026 mapping / 2025 crops,Inside SFHA,zone designation,55.78,903.27,6.18,0.02,mapped_coverage_complete,55.78,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,18219.26,valued
+36,Alfalfa,2025,FEMA_SFHA,2026 mapping / 2025 crops,Inside SFHA,zone designation,178.72,2459.21,7.27,0.00,mapped_coverage_complete,178.72,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,81067.93,valued
+37,Other Hay/Non Alfalfa,2025,FEMA_SFHA,2026 mapping / 2025 crops,Inside SFHA,zone designation,172.06,1589.45,10.83,0.00,mapped_coverage_complete,172.06,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,37596.01,valued
+53,Peas,2025,FEMA_SFHA,2026 mapping / 2025 crops,Inside SFHA,zone designation,0.51,4.81,10.58,0.00,mapped_coverage_complete,0.51,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,98.08,valued
+59,Sod/Grass Seed,2025,FEMA_SFHA,2026 mapping / 2025 crops,Inside SFHA,zone designation,4.93,92.57,5.32,0.00,mapped_coverage_complete,4.93,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,FEMA_SFHA,2026 mapping / 2025 crops,Inside SFHA,zone designation,1.43,14.58,9.80,0.00,mapped_coverage_complete,1.43,,,,,,,,benchmark_unavailable
+68,Apples,2025,FEMA_SFHA,2026 mapping / 2025 crops,Inside SFHA,zone designation,4.07,56.69,7.18,0.00,mapped_coverage_complete,4.07,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,40016.36,valued
+71,Other Tree Crops,2025,FEMA_SFHA,2026 mapping / 2025 crops,Inside SFHA,zone designation,0.01,2.13,0.37,0.00,mapped_coverage_complete,0.01,,,,,,,,benchmark_unavailable
+205,Triticale,2025,FEMA_SFHA,2026 mapping / 2025 crops,Inside SFHA,zone designation,0.52,70.87,0.73,0.00,mapped_coverage_complete,0.52,,,,,,,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250107,D0,USDM category,160889.14,160889.14,100.00,,coverage_unverified,160889.14,204.00,BU / ACRE,4.10,$ / BU,County,State,134567679.64,valued
+4,Sorghum,2025,USDM,USDM_20250107,D0,USDM category,101.97,101.97,100.00,,coverage_unverified,101.97,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,27194.71,valued
+5,Soybeans,2025,USDM,USDM_20250107,D0,USDM category,106188.25,106188.25,100.00,,coverage_unverified,106188.25,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,70801017.89,valued
+12,Sweet Corn,2025,USDM,USDM_20250107,D0,USDM category,517.96,517.96,100.00,,coverage_unverified,517.96,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,1056369.33,valued
+23,Spring Wheat,2025,USDM,USDM_20250107,D0,USDM category,0.05,0.05,100.00,,coverage_unverified,0.05,,,,,,,,benchmark_unavailable
+24,Winter Wheat,2025,USDM,USDM_20250107,D0,USDM category,44.33,44.33,100.00,,coverage_unverified,44.33,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,11803.72,valued
+27,Rye,2025,USDM,USDM_20250107,D0,USDM category,44.00,44.00,100.00,,coverage_unverified,44.00,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,7455.69,valued
+28,Oats,2025,USDM,USDM_20250107,D0,USDM category,903.27,903.27,100.00,,coverage_unverified,903.27,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,295006.84,valued
+29,Millet,2025,USDM,USDM_20250107,D0,USDM category,0.15,0.15,100.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,USDM,USDM_20250107,D0,USDM category,2459.21,2459.21,100.00,,coverage_unverified,2459.21,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,1115497.00,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250107,D0,USDM category,1589.45,1589.45,100.00,,coverage_unverified,1589.45,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,347294.00,valued
+42,Dry Beans,2025,USDM,USDM_20250107,D0,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+53,Peas,2025,USDM,USDM_20250107,D0,USDM category,4.81,4.81,100.00,,coverage_unverified,4.81,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,927.27,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250107,D0,USDM category,0.59,0.59,100.00,,coverage_unverified,0.59,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250107,D0,USDM category,92.57,92.57,100.00,,coverage_unverified,92.57,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250107,D0,USDM category,14.58,14.58,100.00,,coverage_unverified,14.58,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250107,D0,USDM category,56.69,56.69,100.00,,coverage_unverified,56.69,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,557574.58,valued
+69,Grapes,2025,USDM,USDM_20250107,D0,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,USDM,USDM_20250107,D0,USDM category,3.51,3.51,100.00,,coverage_unverified,3.51,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,USDM,USDM_20250107,D0,USDM category,2.13,2.13,100.00,,coverage_unverified,2.13,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250107,D0,USDM category,70.87,70.87,100.00,,coverage_unverified,70.87,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250107,D0,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250114,D0,USDM category,160889.14,160889.14,100.00,,coverage_unverified,160889.14,204.00,BU / ACRE,4.10,$ / BU,County,State,134567679.64,valued
+4,Sorghum,2025,USDM,USDM_20250114,D0,USDM category,101.97,101.97,100.00,,coverage_unverified,101.97,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,27194.71,valued
+5,Soybeans,2025,USDM,USDM_20250114,D0,USDM category,106188.25,106188.25,100.00,,coverage_unverified,106188.25,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,70801017.89,valued
+12,Sweet Corn,2025,USDM,USDM_20250114,D0,USDM category,517.96,517.96,100.00,,coverage_unverified,517.96,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,1056369.33,valued
+23,Spring Wheat,2025,USDM,USDM_20250114,D0,USDM category,0.05,0.05,100.00,,coverage_unverified,0.05,,,,,,,,benchmark_unavailable
+24,Winter Wheat,2025,USDM,USDM_20250114,D0,USDM category,44.33,44.33,100.00,,coverage_unverified,44.33,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,11803.72,valued
+27,Rye,2025,USDM,USDM_20250114,D0,USDM category,44.00,44.00,100.00,,coverage_unverified,44.00,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,7455.69,valued
+28,Oats,2025,USDM,USDM_20250114,D0,USDM category,903.27,903.27,100.00,,coverage_unverified,903.27,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,295006.84,valued
+29,Millet,2025,USDM,USDM_20250114,D0,USDM category,0.15,0.15,100.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,USDM,USDM_20250114,D0,USDM category,2459.21,2459.21,100.00,,coverage_unverified,2459.21,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,1115497.00,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250114,D0,USDM category,1589.45,1589.45,100.00,,coverage_unverified,1589.45,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,347294.00,valued
+42,Dry Beans,2025,USDM,USDM_20250114,D0,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+53,Peas,2025,USDM,USDM_20250114,D0,USDM category,4.81,4.81,100.00,,coverage_unverified,4.81,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,927.27,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250114,D0,USDM category,0.59,0.59,100.00,,coverage_unverified,0.59,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250114,D0,USDM category,92.57,92.57,100.00,,coverage_unverified,92.57,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250114,D0,USDM category,14.58,14.58,100.00,,coverage_unverified,14.58,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250114,D0,USDM category,56.69,56.69,100.00,,coverage_unverified,56.69,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,557574.58,valued
+69,Grapes,2025,USDM,USDM_20250114,D0,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,USDM,USDM_20250114,D0,USDM category,3.51,3.51,100.00,,coverage_unverified,3.51,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,USDM,USDM_20250114,D0,USDM category,2.13,2.13,100.00,,coverage_unverified,2.13,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250114,D0,USDM category,70.87,70.87,100.00,,coverage_unverified,70.87,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250114,D0,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250121,D0,USDM category,160889.14,160889.14,100.00,,coverage_unverified,160889.14,204.00,BU / ACRE,4.10,$ / BU,County,State,134567679.64,valued
+4,Sorghum,2025,USDM,USDM_20250121,D0,USDM category,101.97,101.97,100.00,,coverage_unverified,101.97,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,27194.71,valued
+5,Soybeans,2025,USDM,USDM_20250121,D0,USDM category,106188.25,106188.25,100.00,,coverage_unverified,106188.25,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,70801017.89,valued
+12,Sweet Corn,2025,USDM,USDM_20250121,D0,USDM category,517.96,517.96,100.00,,coverage_unverified,517.96,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,1056369.33,valued
+23,Spring Wheat,2025,USDM,USDM_20250121,D0,USDM category,0.05,0.05,100.00,,coverage_unverified,0.05,,,,,,,,benchmark_unavailable
+24,Winter Wheat,2025,USDM,USDM_20250121,D0,USDM category,44.33,44.33,100.00,,coverage_unverified,44.33,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,11803.72,valued
+27,Rye,2025,USDM,USDM_20250121,D0,USDM category,44.00,44.00,100.00,,coverage_unverified,44.00,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,7455.69,valued
+28,Oats,2025,USDM,USDM_20250121,D0,USDM category,903.27,903.27,100.00,,coverage_unverified,903.27,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,295006.84,valued
+29,Millet,2025,USDM,USDM_20250121,D0,USDM category,0.15,0.15,100.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,USDM,USDM_20250121,D0,USDM category,2459.21,2459.21,100.00,,coverage_unverified,2459.21,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,1115497.00,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250121,D0,USDM category,1589.45,1589.45,100.00,,coverage_unverified,1589.45,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,347294.00,valued
+42,Dry Beans,2025,USDM,USDM_20250121,D0,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+53,Peas,2025,USDM,USDM_20250121,D0,USDM category,4.81,4.81,100.00,,coverage_unverified,4.81,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,927.27,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250121,D0,USDM category,0.59,0.59,100.00,,coverage_unverified,0.59,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250121,D0,USDM category,92.57,92.57,100.00,,coverage_unverified,92.57,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250121,D0,USDM category,14.58,14.58,100.00,,coverage_unverified,14.58,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250121,D0,USDM category,56.69,56.69,100.00,,coverage_unverified,56.69,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,557574.58,valued
+69,Grapes,2025,USDM,USDM_20250121,D0,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,USDM,USDM_20250121,D0,USDM category,3.51,3.51,100.00,,coverage_unverified,3.51,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,USDM,USDM_20250121,D0,USDM category,2.13,2.13,100.00,,coverage_unverified,2.13,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250121,D0,USDM category,70.87,70.87,100.00,,coverage_unverified,70.87,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250121,D0,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250128,D0,USDM category,160889.14,160889.14,100.00,,coverage_unverified,160889.14,204.00,BU / ACRE,4.10,$ / BU,County,State,134567679.64,valued
+4,Sorghum,2025,USDM,USDM_20250128,D0,USDM category,101.97,101.97,100.00,,coverage_unverified,101.97,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,27194.71,valued
+5,Soybeans,2025,USDM,USDM_20250128,D0,USDM category,106188.25,106188.25,100.00,,coverage_unverified,106188.25,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,70801017.89,valued
+12,Sweet Corn,2025,USDM,USDM_20250128,D0,USDM category,517.96,517.96,100.00,,coverage_unverified,517.96,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,1056369.33,valued
+23,Spring Wheat,2025,USDM,USDM_20250128,D0,USDM category,0.05,0.05,100.00,,coverage_unverified,0.05,,,,,,,,benchmark_unavailable
+24,Winter Wheat,2025,USDM,USDM_20250128,D0,USDM category,44.33,44.33,100.00,,coverage_unverified,44.33,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,11803.72,valued
+27,Rye,2025,USDM,USDM_20250128,D0,USDM category,44.00,44.00,100.00,,coverage_unverified,44.00,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,7455.69,valued
+28,Oats,2025,USDM,USDM_20250128,D0,USDM category,903.27,903.27,100.00,,coverage_unverified,903.27,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,295006.84,valued
+29,Millet,2025,USDM,USDM_20250128,D0,USDM category,0.15,0.15,100.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,USDM,USDM_20250128,D0,USDM category,2459.21,2459.21,100.00,,coverage_unverified,2459.21,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,1115497.00,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250128,D0,USDM category,1589.45,1589.45,100.00,,coverage_unverified,1589.45,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,347294.00,valued
+42,Dry Beans,2025,USDM,USDM_20250128,D0,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+53,Peas,2025,USDM,USDM_20250128,D0,USDM category,4.81,4.81,100.00,,coverage_unverified,4.81,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,927.27,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250128,D0,USDM category,0.59,0.59,100.00,,coverage_unverified,0.59,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250128,D0,USDM category,92.57,92.57,100.00,,coverage_unverified,92.57,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250128,D0,USDM category,14.58,14.58,100.00,,coverage_unverified,14.58,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250128,D0,USDM category,56.69,56.69,100.00,,coverage_unverified,56.69,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,557574.58,valued
+69,Grapes,2025,USDM,USDM_20250128,D0,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,USDM,USDM_20250128,D0,USDM category,3.51,3.51,100.00,,coverage_unverified,3.51,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,USDM,USDM_20250128,D0,USDM category,2.13,2.13,100.00,,coverage_unverified,2.13,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250128,D0,USDM category,70.87,70.87,100.00,,coverage_unverified,70.87,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250128,D0,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250204,D0,USDM category,160889.14,160889.14,100.00,,coverage_unverified,160889.14,204.00,BU / ACRE,4.10,$ / BU,County,State,134567679.64,valued
+4,Sorghum,2025,USDM,USDM_20250204,D0,USDM category,101.97,101.97,100.00,,coverage_unverified,101.97,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,27194.71,valued
+5,Soybeans,2025,USDM,USDM_20250204,D0,USDM category,106188.25,106188.25,100.00,,coverage_unverified,106188.25,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,70801017.89,valued
+12,Sweet Corn,2025,USDM,USDM_20250204,D0,USDM category,517.96,517.96,100.00,,coverage_unverified,517.96,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,1056369.33,valued
+23,Spring Wheat,2025,USDM,USDM_20250204,D0,USDM category,0.05,0.05,100.00,,coverage_unverified,0.05,,,,,,,,benchmark_unavailable
+24,Winter Wheat,2025,USDM,USDM_20250204,D0,USDM category,44.33,44.33,100.00,,coverage_unverified,44.33,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,11803.72,valued
+27,Rye,2025,USDM,USDM_20250204,D0,USDM category,44.00,44.00,100.00,,coverage_unverified,44.00,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,7455.69,valued
+28,Oats,2025,USDM,USDM_20250204,D0,USDM category,903.27,903.27,100.00,,coverage_unverified,903.27,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,295006.84,valued
+29,Millet,2025,USDM,USDM_20250204,D0,USDM category,0.15,0.15,100.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,USDM,USDM_20250204,D0,USDM category,2459.21,2459.21,100.00,,coverage_unverified,2459.21,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,1115497.00,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250204,D0,USDM category,1589.45,1589.45,100.00,,coverage_unverified,1589.45,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,347294.00,valued
+42,Dry Beans,2025,USDM,USDM_20250204,D0,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+53,Peas,2025,USDM,USDM_20250204,D0,USDM category,4.81,4.81,100.00,,coverage_unverified,4.81,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,927.27,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250204,D0,USDM category,0.59,0.59,100.00,,coverage_unverified,0.59,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250204,D0,USDM category,92.57,92.57,100.00,,coverage_unverified,92.57,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250204,D0,USDM category,14.58,14.58,100.00,,coverage_unverified,14.58,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250204,D0,USDM category,56.69,56.69,100.00,,coverage_unverified,56.69,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,557574.58,valued
+69,Grapes,2025,USDM,USDM_20250204,D0,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,USDM,USDM_20250204,D0,USDM category,3.51,3.51,100.00,,coverage_unverified,3.51,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,USDM,USDM_20250204,D0,USDM category,2.13,2.13,100.00,,coverage_unverified,2.13,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250204,D0,USDM category,70.87,70.87,100.00,,coverage_unverified,70.87,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250204,D0,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250211,D0,USDM category,160889.14,160889.14,100.00,,coverage_unverified,160889.14,204.00,BU / ACRE,4.10,$ / BU,County,State,134567679.64,valued
+4,Sorghum,2025,USDM,USDM_20250211,D0,USDM category,101.97,101.97,100.00,,coverage_unverified,101.97,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,27194.71,valued
+5,Soybeans,2025,USDM,USDM_20250211,D0,USDM category,106188.25,106188.25,100.00,,coverage_unverified,106188.25,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,70801017.89,valued
+12,Sweet Corn,2025,USDM,USDM_20250211,D0,USDM category,517.96,517.96,100.00,,coverage_unverified,517.96,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,1056369.33,valued
+23,Spring Wheat,2025,USDM,USDM_20250211,D0,USDM category,0.05,0.05,100.00,,coverage_unverified,0.05,,,,,,,,benchmark_unavailable
+24,Winter Wheat,2025,USDM,USDM_20250211,D0,USDM category,44.33,44.33,100.00,,coverage_unverified,44.33,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,11803.72,valued
+27,Rye,2025,USDM,USDM_20250211,D0,USDM category,44.00,44.00,100.00,,coverage_unverified,44.00,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,7455.69,valued
+28,Oats,2025,USDM,USDM_20250211,D0,USDM category,903.27,903.27,100.00,,coverage_unverified,903.27,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,295006.84,valued
+29,Millet,2025,USDM,USDM_20250211,D0,USDM category,0.15,0.15,100.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,USDM,USDM_20250211,D0,USDM category,2459.21,2459.21,100.00,,coverage_unverified,2459.21,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,1115497.00,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250211,D0,USDM category,1589.45,1589.45,100.00,,coverage_unverified,1589.45,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,347294.00,valued
+42,Dry Beans,2025,USDM,USDM_20250211,D0,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+53,Peas,2025,USDM,USDM_20250211,D0,USDM category,4.81,4.81,100.00,,coverage_unverified,4.81,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,927.27,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250211,D0,USDM category,0.59,0.59,100.00,,coverage_unverified,0.59,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250211,D0,USDM category,92.57,92.57,100.00,,coverage_unverified,92.57,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250211,D0,USDM category,14.58,14.58,100.00,,coverage_unverified,14.58,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250211,D0,USDM category,56.69,56.69,100.00,,coverage_unverified,56.69,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,557574.58,valued
+69,Grapes,2025,USDM,USDM_20250211,D0,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,USDM,USDM_20250211,D0,USDM category,3.51,3.51,100.00,,coverage_unverified,3.51,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,USDM,USDM_20250211,D0,USDM category,2.13,2.13,100.00,,coverage_unverified,2.13,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250211,D0,USDM category,70.87,70.87,100.00,,coverage_unverified,70.87,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250211,D0,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250218,D0,USDM category,160889.14,160889.14,100.00,,coverage_unverified,160889.14,204.00,BU / ACRE,4.10,$ / BU,County,State,134567679.64,valued
+4,Sorghum,2025,USDM,USDM_20250218,D0,USDM category,101.97,101.97,100.00,,coverage_unverified,101.97,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,27194.71,valued
+5,Soybeans,2025,USDM,USDM_20250218,D0,USDM category,106188.25,106188.25,100.00,,coverage_unverified,106188.25,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,70801017.89,valued
+12,Sweet Corn,2025,USDM,USDM_20250218,D0,USDM category,517.96,517.96,100.00,,coverage_unverified,517.96,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,1056369.33,valued
+23,Spring Wheat,2025,USDM,USDM_20250218,D0,USDM category,0.05,0.05,100.00,,coverage_unverified,0.05,,,,,,,,benchmark_unavailable
+24,Winter Wheat,2025,USDM,USDM_20250218,D0,USDM category,44.33,44.33,100.00,,coverage_unverified,44.33,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,11803.72,valued
+27,Rye,2025,USDM,USDM_20250218,D0,USDM category,44.00,44.00,100.00,,coverage_unverified,44.00,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,7455.69,valued
+28,Oats,2025,USDM,USDM_20250218,D0,USDM category,903.27,903.27,100.00,,coverage_unverified,903.27,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,295006.84,valued
+29,Millet,2025,USDM,USDM_20250218,D0,USDM category,0.15,0.15,100.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,USDM,USDM_20250218,D0,USDM category,2459.21,2459.21,100.00,,coverage_unverified,2459.21,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,1115497.00,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250218,D0,USDM category,1589.45,1589.45,100.00,,coverage_unverified,1589.45,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,347294.00,valued
+42,Dry Beans,2025,USDM,USDM_20250218,D0,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+53,Peas,2025,USDM,USDM_20250218,D0,USDM category,4.81,4.81,100.00,,coverage_unverified,4.81,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,927.27,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250218,D0,USDM category,0.59,0.59,100.00,,coverage_unverified,0.59,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250218,D0,USDM category,92.57,92.57,100.00,,coverage_unverified,92.57,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250218,D0,USDM category,14.58,14.58,100.00,,coverage_unverified,14.58,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250218,D0,USDM category,56.69,56.69,100.00,,coverage_unverified,56.69,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,557574.58,valued
+69,Grapes,2025,USDM,USDM_20250218,D0,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,USDM,USDM_20250218,D0,USDM category,3.51,3.51,100.00,,coverage_unverified,3.51,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,USDM,USDM_20250218,D0,USDM category,2.13,2.13,100.00,,coverage_unverified,2.13,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250218,D0,USDM category,70.87,70.87,100.00,,coverage_unverified,70.87,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250218,D0,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250225,D1,USDM category,160889.14,160889.14,100.00,,coverage_unverified,160889.14,204.00,BU / ACRE,4.10,$ / BU,County,State,134567679.64,valued
+4,Sorghum,2025,USDM,USDM_20250225,D1,USDM category,101.97,101.97,100.00,,coverage_unverified,101.97,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,27194.71,valued
+5,Soybeans,2025,USDM,USDM_20250225,D1,USDM category,106188.25,106188.25,100.00,,coverage_unverified,106188.25,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,70801017.89,valued
+12,Sweet Corn,2025,USDM,USDM_20250225,D1,USDM category,517.96,517.96,100.00,,coverage_unverified,517.96,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,1056369.33,valued
+23,Spring Wheat,2025,USDM,USDM_20250225,D1,USDM category,0.05,0.05,100.00,,coverage_unverified,0.05,,,,,,,,benchmark_unavailable
+24,Winter Wheat,2025,USDM,USDM_20250225,D1,USDM category,44.33,44.33,100.00,,coverage_unverified,44.33,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,11803.72,valued
+27,Rye,2025,USDM,USDM_20250225,D1,USDM category,44.00,44.00,100.00,,coverage_unverified,44.00,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,7455.69,valued
+28,Oats,2025,USDM,USDM_20250225,D1,USDM category,903.27,903.27,100.00,,coverage_unverified,903.27,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,295006.84,valued
+29,Millet,2025,USDM,USDM_20250225,D1,USDM category,0.15,0.15,100.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,USDM,USDM_20250225,D1,USDM category,2459.21,2459.21,100.00,,coverage_unverified,2459.21,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,1115497.00,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250225,D1,USDM category,1589.45,1589.45,100.00,,coverage_unverified,1589.45,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,347294.00,valued
+42,Dry Beans,2025,USDM,USDM_20250225,D1,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+53,Peas,2025,USDM,USDM_20250225,D1,USDM category,4.81,4.81,100.00,,coverage_unverified,4.81,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,927.27,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250225,D1,USDM category,0.59,0.59,100.00,,coverage_unverified,0.59,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250225,D1,USDM category,92.57,92.57,100.00,,coverage_unverified,92.57,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250225,D1,USDM category,14.58,14.58,100.00,,coverage_unverified,14.58,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250225,D1,USDM category,56.69,56.69,100.00,,coverage_unverified,56.69,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,557574.58,valued
+69,Grapes,2025,USDM,USDM_20250225,D1,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,USDM,USDM_20250225,D1,USDM category,3.51,3.51,100.00,,coverage_unverified,3.51,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,USDM,USDM_20250225,D1,USDM category,2.13,2.13,100.00,,coverage_unverified,2.13,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250225,D1,USDM category,70.87,70.87,100.00,,coverage_unverified,70.87,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250225,D1,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250304,D1,USDM category,160889.14,160889.14,100.00,,coverage_unverified,160889.14,204.00,BU / ACRE,4.10,$ / BU,County,State,134567679.64,valued
+4,Sorghum,2025,USDM,USDM_20250304,D1,USDM category,101.97,101.97,100.00,,coverage_unverified,101.97,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,27194.71,valued
+5,Soybeans,2025,USDM,USDM_20250304,D1,USDM category,106188.25,106188.25,100.00,,coverage_unverified,106188.25,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,70801017.89,valued
+12,Sweet Corn,2025,USDM,USDM_20250304,D1,USDM category,517.96,517.96,100.00,,coverage_unverified,517.96,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,1056369.33,valued
+23,Spring Wheat,2025,USDM,USDM_20250304,D1,USDM category,0.05,0.05,100.00,,coverage_unverified,0.05,,,,,,,,benchmark_unavailable
+24,Winter Wheat,2025,USDM,USDM_20250304,D1,USDM category,44.33,44.33,100.00,,coverage_unverified,44.33,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,11803.72,valued
+27,Rye,2025,USDM,USDM_20250304,D1,USDM category,44.00,44.00,100.00,,coverage_unverified,44.00,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,7455.69,valued
+28,Oats,2025,USDM,USDM_20250304,D1,USDM category,903.27,903.27,100.00,,coverage_unverified,903.27,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,295006.84,valued
+29,Millet,2025,USDM,USDM_20250304,D1,USDM category,0.15,0.15,100.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,USDM,USDM_20250304,D1,USDM category,2459.21,2459.21,100.00,,coverage_unverified,2459.21,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,1115497.00,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250304,D1,USDM category,1589.45,1589.45,100.00,,coverage_unverified,1589.45,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,347294.00,valued
+42,Dry Beans,2025,USDM,USDM_20250304,D1,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+53,Peas,2025,USDM,USDM_20250304,D1,USDM category,4.81,4.81,100.00,,coverage_unverified,4.81,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,927.27,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250304,D1,USDM category,0.59,0.59,100.00,,coverage_unverified,0.59,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250304,D1,USDM category,92.57,92.57,100.00,,coverage_unverified,92.57,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250304,D1,USDM category,14.58,14.58,100.00,,coverage_unverified,14.58,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250304,D1,USDM category,56.69,56.69,100.00,,coverage_unverified,56.69,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,557574.58,valued
+69,Grapes,2025,USDM,USDM_20250304,D1,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,USDM,USDM_20250304,D1,USDM category,3.51,3.51,100.00,,coverage_unverified,3.51,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,USDM,USDM_20250304,D1,USDM category,2.13,2.13,100.00,,coverage_unverified,2.13,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250304,D1,USDM category,70.87,70.87,100.00,,coverage_unverified,70.87,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250304,D1,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250311,D0,USDM category,160889.14,160889.14,100.00,,coverage_unverified,160889.14,204.00,BU / ACRE,4.10,$ / BU,County,State,134567679.64,valued
+4,Sorghum,2025,USDM,USDM_20250311,D0,USDM category,101.97,101.97,100.00,,coverage_unverified,101.97,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,27194.71,valued
+5,Soybeans,2025,USDM,USDM_20250311,D0,USDM category,106188.25,106188.25,100.00,,coverage_unverified,106188.25,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,70801017.89,valued
+12,Sweet Corn,2025,USDM,USDM_20250311,D0,USDM category,517.96,517.96,100.00,,coverage_unverified,517.96,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,1056369.33,valued
+23,Spring Wheat,2025,USDM,USDM_20250311,D0,USDM category,0.05,0.05,100.00,,coverage_unverified,0.05,,,,,,,,benchmark_unavailable
+24,Winter Wheat,2025,USDM,USDM_20250311,D0,USDM category,44.33,44.33,100.00,,coverage_unverified,44.33,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,11803.72,valued
+27,Rye,2025,USDM,USDM_20250311,D0,USDM category,44.00,44.00,100.00,,coverage_unverified,44.00,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,7455.69,valued
+28,Oats,2025,USDM,USDM_20250311,D0,USDM category,903.27,903.27,100.00,,coverage_unverified,903.27,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,295006.84,valued
+29,Millet,2025,USDM,USDM_20250311,D0,USDM category,0.15,0.15,100.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,USDM,USDM_20250311,D0,USDM category,2459.21,2459.21,100.00,,coverage_unverified,2459.21,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,1115497.00,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250311,D0,USDM category,1589.45,1589.45,100.00,,coverage_unverified,1589.45,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,347294.00,valued
+42,Dry Beans,2025,USDM,USDM_20250311,D0,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+53,Peas,2025,USDM,USDM_20250311,D0,USDM category,4.81,4.81,100.00,,coverage_unverified,4.81,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,927.27,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250311,D0,USDM category,0.59,0.59,100.00,,coverage_unverified,0.59,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250311,D0,USDM category,92.57,92.57,100.00,,coverage_unverified,92.57,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250311,D0,USDM category,14.58,14.58,100.00,,coverage_unverified,14.58,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250311,D0,USDM category,56.69,56.69,100.00,,coverage_unverified,56.69,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,557574.58,valued
+69,Grapes,2025,USDM,USDM_20250311,D0,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,USDM,USDM_20250311,D0,USDM category,3.51,3.51,100.00,,coverage_unverified,3.51,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,USDM,USDM_20250311,D0,USDM category,2.13,2.13,100.00,,coverage_unverified,2.13,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250311,D0,USDM category,70.87,70.87,100.00,,coverage_unverified,70.87,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250311,D0,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250318,D0,USDM category,160889.14,160889.14,100.00,,coverage_unverified,160889.14,204.00,BU / ACRE,4.10,$ / BU,County,State,134567679.64,valued
+4,Sorghum,2025,USDM,USDM_20250318,D0,USDM category,101.97,101.97,100.00,,coverage_unverified,101.97,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,27194.71,valued
+5,Soybeans,2025,USDM,USDM_20250318,D0,USDM category,106188.25,106188.25,100.00,,coverage_unverified,106188.25,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,70801017.89,valued
+12,Sweet Corn,2025,USDM,USDM_20250318,D0,USDM category,517.96,517.96,100.00,,coverage_unverified,517.96,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,1056369.33,valued
+23,Spring Wheat,2025,USDM,USDM_20250318,D0,USDM category,0.05,0.05,100.00,,coverage_unverified,0.05,,,,,,,,benchmark_unavailable
+24,Winter Wheat,2025,USDM,USDM_20250318,D0,USDM category,44.33,44.33,100.00,,coverage_unverified,44.33,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,11803.72,valued
+27,Rye,2025,USDM,USDM_20250318,D0,USDM category,44.00,44.00,100.00,,coverage_unverified,44.00,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,7455.69,valued
+28,Oats,2025,USDM,USDM_20250318,D0,USDM category,903.27,903.27,100.00,,coverage_unverified,903.27,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,295006.84,valued
+29,Millet,2025,USDM,USDM_20250318,D0,USDM category,0.15,0.15,100.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,USDM,USDM_20250318,D0,USDM category,2459.21,2459.21,100.00,,coverage_unverified,2459.21,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,1115497.00,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250318,D0,USDM category,1589.45,1589.45,100.00,,coverage_unverified,1589.45,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,347294.00,valued
+42,Dry Beans,2025,USDM,USDM_20250318,D0,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+53,Peas,2025,USDM,USDM_20250318,D0,USDM category,4.81,4.81,100.00,,coverage_unverified,4.81,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,927.27,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250318,D0,USDM category,0.59,0.59,100.00,,coverage_unverified,0.59,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250318,D0,USDM category,92.57,92.57,100.00,,coverage_unverified,92.57,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250318,D0,USDM category,14.58,14.58,100.00,,coverage_unverified,14.58,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250318,D0,USDM category,56.69,56.69,100.00,,coverage_unverified,56.69,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,557574.58,valued
+69,Grapes,2025,USDM,USDM_20250318,D0,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,USDM,USDM_20250318,D0,USDM category,3.51,3.51,100.00,,coverage_unverified,3.51,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,USDM,USDM_20250318,D0,USDM category,2.13,2.13,100.00,,coverage_unverified,2.13,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250318,D0,USDM category,70.87,70.87,100.00,,coverage_unverified,70.87,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250318,D0,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250325,D0,USDM category,160889.14,160889.14,100.00,,coverage_unverified,160889.14,204.00,BU / ACRE,4.10,$ / BU,County,State,134567679.64,valued
+4,Sorghum,2025,USDM,USDM_20250325,D0,USDM category,101.97,101.97,100.00,,coverage_unverified,101.97,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,27194.71,valued
+5,Soybeans,2025,USDM,USDM_20250325,D0,USDM category,106188.25,106188.25,100.00,,coverage_unverified,106188.25,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,70801017.89,valued
+12,Sweet Corn,2025,USDM,USDM_20250325,D0,USDM category,517.96,517.96,100.00,,coverage_unverified,517.96,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,1056369.33,valued
+23,Spring Wheat,2025,USDM,USDM_20250325,D0,USDM category,0.05,0.05,100.00,,coverage_unverified,0.05,,,,,,,,benchmark_unavailable
+24,Winter Wheat,2025,USDM,USDM_20250325,D0,USDM category,44.33,44.33,100.00,,coverage_unverified,44.33,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,11803.72,valued
+27,Rye,2025,USDM,USDM_20250325,D0,USDM category,44.00,44.00,100.00,,coverage_unverified,44.00,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,7455.69,valued
+28,Oats,2025,USDM,USDM_20250325,D0,USDM category,903.27,903.27,100.00,,coverage_unverified,903.27,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,295006.84,valued
+29,Millet,2025,USDM,USDM_20250325,D0,USDM category,0.15,0.15,100.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,USDM,USDM_20250325,D0,USDM category,2459.21,2459.21,100.00,,coverage_unverified,2459.21,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,1115497.00,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250325,D0,USDM category,1589.45,1589.45,100.00,,coverage_unverified,1589.45,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,347294.00,valued
+42,Dry Beans,2025,USDM,USDM_20250325,D0,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+53,Peas,2025,USDM,USDM_20250325,D0,USDM category,4.81,4.81,100.00,,coverage_unverified,4.81,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,927.27,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250325,D0,USDM category,0.59,0.59,100.00,,coverage_unverified,0.59,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250325,D0,USDM category,92.57,92.57,100.00,,coverage_unverified,92.57,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250325,D0,USDM category,14.58,14.58,100.00,,coverage_unverified,14.58,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250325,D0,USDM category,56.69,56.69,100.00,,coverage_unverified,56.69,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,557574.58,valued
+69,Grapes,2025,USDM,USDM_20250325,D0,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,USDM,USDM_20250325,D0,USDM category,3.51,3.51,100.00,,coverage_unverified,3.51,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,USDM,USDM_20250325,D0,USDM category,2.13,2.13,100.00,,coverage_unverified,2.13,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250325,D0,USDM category,70.87,70.87,100.00,,coverage_unverified,70.87,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250325,D0,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250401,D0,USDM category,160889.14,160889.14,100.00,,coverage_unverified,160889.14,204.00,BU / ACRE,4.10,$ / BU,County,State,134567679.64,valued
+4,Sorghum,2025,USDM,USDM_20250401,D0,USDM category,101.97,101.97,100.00,,coverage_unverified,101.97,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,27194.71,valued
+5,Soybeans,2025,USDM,USDM_20250401,D0,USDM category,106188.25,106188.25,100.00,,coverage_unverified,106188.25,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,70801017.89,valued
+12,Sweet Corn,2025,USDM,USDM_20250401,D0,USDM category,517.96,517.96,100.00,,coverage_unverified,517.96,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,1056369.33,valued
+23,Spring Wheat,2025,USDM,USDM_20250401,D0,USDM category,0.05,0.05,100.00,,coverage_unverified,0.05,,,,,,,,benchmark_unavailable
+24,Winter Wheat,2025,USDM,USDM_20250401,D0,USDM category,44.33,44.33,100.00,,coverage_unverified,44.33,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,11803.72,valued
+27,Rye,2025,USDM,USDM_20250401,D0,USDM category,44.00,44.00,100.00,,coverage_unverified,44.00,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,7455.69,valued
+28,Oats,2025,USDM,USDM_20250401,D0,USDM category,903.27,903.27,100.00,,coverage_unverified,903.27,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,295006.84,valued
+29,Millet,2025,USDM,USDM_20250401,D0,USDM category,0.15,0.15,100.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,USDM,USDM_20250401,D0,USDM category,2459.21,2459.21,100.00,,coverage_unverified,2459.21,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,1115497.00,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250401,D0,USDM category,1589.45,1589.45,100.00,,coverage_unverified,1589.45,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,347294.00,valued
+42,Dry Beans,2025,USDM,USDM_20250401,D0,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+53,Peas,2025,USDM,USDM_20250401,D0,USDM category,4.81,4.81,100.00,,coverage_unverified,4.81,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,927.27,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250401,D0,USDM category,0.59,0.59,100.00,,coverage_unverified,0.59,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250401,D0,USDM category,92.57,92.57,100.00,,coverage_unverified,92.57,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250401,D0,USDM category,14.58,14.58,100.00,,coverage_unverified,14.58,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250401,D0,USDM category,56.69,56.69,100.00,,coverage_unverified,56.69,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,557574.58,valued
+69,Grapes,2025,USDM,USDM_20250401,D0,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,USDM,USDM_20250401,D0,USDM category,3.51,3.51,100.00,,coverage_unverified,3.51,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,USDM,USDM_20250401,D0,USDM category,2.13,2.13,100.00,,coverage_unverified,2.13,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250401,D0,USDM category,70.87,70.87,100.00,,coverage_unverified,70.87,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250401,D0,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250408,D0,USDM category,160889.14,160889.14,100.00,,coverage_unverified,160889.14,204.00,BU / ACRE,4.10,$ / BU,County,State,134567679.64,valued
+4,Sorghum,2025,USDM,USDM_20250408,D0,USDM category,101.97,101.97,100.00,,coverage_unverified,101.97,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,27194.71,valued
+5,Soybeans,2025,USDM,USDM_20250408,D0,USDM category,106188.25,106188.25,100.00,,coverage_unverified,106188.25,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,70801017.89,valued
+12,Sweet Corn,2025,USDM,USDM_20250408,D0,USDM category,517.96,517.96,100.00,,coverage_unverified,517.96,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,1056369.33,valued
+23,Spring Wheat,2025,USDM,USDM_20250408,D0,USDM category,0.05,0.05,100.00,,coverage_unverified,0.05,,,,,,,,benchmark_unavailable
+24,Winter Wheat,2025,USDM,USDM_20250408,D0,USDM category,44.33,44.33,100.00,,coverage_unverified,44.33,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,11803.72,valued
+27,Rye,2025,USDM,USDM_20250408,D0,USDM category,44.00,44.00,100.00,,coverage_unverified,44.00,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,7455.69,valued
+28,Oats,2025,USDM,USDM_20250408,D0,USDM category,903.27,903.27,100.00,,coverage_unverified,903.27,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,295006.84,valued
+29,Millet,2025,USDM,USDM_20250408,D0,USDM category,0.15,0.15,100.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,USDM,USDM_20250408,D0,USDM category,2459.21,2459.21,100.00,,coverage_unverified,2459.21,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,1115497.00,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250408,D0,USDM category,1589.45,1589.45,100.00,,coverage_unverified,1589.45,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,347294.00,valued
+42,Dry Beans,2025,USDM,USDM_20250408,D0,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+53,Peas,2025,USDM,USDM_20250408,D0,USDM category,4.81,4.81,100.00,,coverage_unverified,4.81,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,927.27,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250408,D0,USDM category,0.59,0.59,100.00,,coverage_unverified,0.59,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250408,D0,USDM category,92.57,92.57,100.00,,coverage_unverified,92.57,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250408,D0,USDM category,14.58,14.58,100.00,,coverage_unverified,14.58,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250408,D0,USDM category,56.69,56.69,100.00,,coverage_unverified,56.69,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,557574.58,valued
+69,Grapes,2025,USDM,USDM_20250408,D0,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,USDM,USDM_20250408,D0,USDM category,3.51,3.51,100.00,,coverage_unverified,3.51,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,USDM,USDM_20250408,D0,USDM category,2.13,2.13,100.00,,coverage_unverified,2.13,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250408,D0,USDM category,70.87,70.87,100.00,,coverage_unverified,70.87,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250408,D0,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250415,D0,USDM category,160889.14,160889.14,100.00,,coverage_unverified,160889.14,204.00,BU / ACRE,4.10,$ / BU,County,State,134567679.64,valued
+4,Sorghum,2025,USDM,USDM_20250415,D0,USDM category,101.97,101.97,100.00,,coverage_unverified,101.97,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,27194.71,valued
+5,Soybeans,2025,USDM,USDM_20250415,D0,USDM category,106188.25,106188.25,100.00,,coverage_unverified,106188.25,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,70801017.89,valued
+12,Sweet Corn,2025,USDM,USDM_20250415,D0,USDM category,517.96,517.96,100.00,,coverage_unverified,517.96,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,1056369.33,valued
+23,Spring Wheat,2025,USDM,USDM_20250415,D0,USDM category,0.05,0.05,100.00,,coverage_unverified,0.05,,,,,,,,benchmark_unavailable
+24,Winter Wheat,2025,USDM,USDM_20250415,D0,USDM category,44.33,44.33,100.00,,coverage_unverified,44.33,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,11803.72,valued
+27,Rye,2025,USDM,USDM_20250415,D0,USDM category,44.00,44.00,100.00,,coverage_unverified,44.00,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,7455.69,valued
+28,Oats,2025,USDM,USDM_20250415,D0,USDM category,903.27,903.27,100.00,,coverage_unverified,903.27,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,295006.84,valued
+29,Millet,2025,USDM,USDM_20250415,D0,USDM category,0.15,0.15,100.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,USDM,USDM_20250415,D0,USDM category,2459.21,2459.21,100.00,,coverage_unverified,2459.21,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,1115497.00,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250415,D0,USDM category,1589.45,1589.45,100.00,,coverage_unverified,1589.45,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,347294.00,valued
+42,Dry Beans,2025,USDM,USDM_20250415,D0,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+53,Peas,2025,USDM,USDM_20250415,D0,USDM category,4.81,4.81,100.00,,coverage_unverified,4.81,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,927.27,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250415,D0,USDM category,0.59,0.59,100.00,,coverage_unverified,0.59,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250415,D0,USDM category,92.57,92.57,100.00,,coverage_unverified,92.57,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250415,D0,USDM category,14.58,14.58,100.00,,coverage_unverified,14.58,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250415,D0,USDM category,56.69,56.69,100.00,,coverage_unverified,56.69,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,557574.58,valued
+69,Grapes,2025,USDM,USDM_20250415,D0,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,USDM,USDM_20250415,D0,USDM category,3.51,3.51,100.00,,coverage_unverified,3.51,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,USDM,USDM_20250415,D0,USDM category,2.13,2.13,100.00,,coverage_unverified,2.13,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250415,D0,USDM category,70.87,70.87,100.00,,coverage_unverified,70.87,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250415,D0,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250422,D0,USDM category,14464.54,160889.14,8.99,,coverage_unverified,14464.54,204.00,BU / ACRE,4.10,$ / BU,County,State,12098140.00,valued
+4,Sorghum,2025,USDM,USDM_20250422,D0,USDM category,25.37,101.97,24.88,,coverage_unverified,25.37,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,6767.18,valued
+5,Soybeans,2025,USDM,USDM_20250422,D0,USDM category,9939.47,106188.25,9.36,,coverage_unverified,9939.47,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,6627143.24,valued
+12,Sweet Corn,2025,USDM,USDM_20250422,D0,USDM category,149.14,517.96,28.79,,coverage_unverified,149.14,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,304170.10,valued
+24,Winter Wheat,2025,USDM,USDM_20250422,D0,USDM category,10.51,44.33,23.70,,coverage_unverified,10.51,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,2798.02,valued
+27,Rye,2025,USDM,USDM_20250422,D0,USDM category,28.24,44.00,64.20,,coverage_unverified,28.24,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,4786.20,valued
+28,Oats,2025,USDM,USDM_20250422,D0,USDM category,120.66,903.27,13.36,,coverage_unverified,120.66,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,39408.34,valued
+36,Alfalfa,2025,USDM,USDM_20250422,D0,USDM category,170.92,2459.21,6.95,,coverage_unverified,170.92,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,77530.32,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250422,D0,USDM category,127.37,1589.45,8.01,,coverage_unverified,127.37,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,27830.02,valued
+42,Dry Beans,2025,USDM,USDM_20250422,D0,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250422,D0,USDM category,0.15,0.59,25.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250422,D0,USDM category,19.10,92.57,20.64,,coverage_unverified,19.10,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250422,D0,USDM category,2.27,14.58,15.59,,coverage_unverified,2.27,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250422,D0,USDM category,2.47,56.69,4.36,,coverage_unverified,2.47,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,24305.78,valued
+69,Grapes,2025,USDM,USDM_20250422,D0,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250422,D0,USDM category,0.25,70.87,0.35,,coverage_unverified,0.25,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250422,D0,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250603,D0,USDM category,43863.17,160889.14,27.26,,coverage_unverified,43863.17,204.00,BU / ACRE,4.10,$ / BU,County,State,36687159.50,valued
+4,Sorghum,2025,USDM,USDM_20250603,D0,USDM category,50.59,101.97,49.62,,coverage_unverified,50.59,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,13493.30,valued
+5,Soybeans,2025,USDM,USDM_20250603,D0,USDM category,28901.68,106188.25,27.22,,coverage_unverified,28901.68,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,19270193.57,valued
+12,Sweet Corn,2025,USDM,USDM_20250603,D0,USDM category,155.90,517.96,30.10,,coverage_unverified,155.90,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,317954.01,valued
+24,Winter Wheat,2025,USDM,USDM_20250603,D0,USDM category,7.31,44.33,16.50,,coverage_unverified,7.31,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,1947.55,valued
+27,Rye,2025,USDM,USDM_20250603,D0,USDM category,23.50,44.00,53.41,,coverage_unverified,23.50,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,3982.22,valued
+28,Oats,2025,USDM,USDM_20250603,D0,USDM category,330.42,903.27,36.58,,coverage_unverified,330.42,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,107915.72,valued
+36,Alfalfa,2025,USDM,USDM_20250603,D0,USDM category,855.27,2459.21,34.78,,coverage_unverified,855.27,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,387951.56,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250603,D0,USDM category,403.70,1589.45,25.40,,coverage_unverified,403.70,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,88207.69,valued
+42,Dry Beans,2025,USDM,USDM_20250603,D0,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250603,D0,USDM category,0.15,0.59,25.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250603,D0,USDM category,28.72,92.57,31.03,,coverage_unverified,28.72,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250603,D0,USDM category,7.78,14.58,53.39,,coverage_unverified,7.78,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250603,D0,USDM category,31.85,56.69,56.19,,coverage_unverified,31.85,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,313301.50,valued
+69,Grapes,2025,USDM,USDM_20250603,D0,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,USDM,USDM_20250603,D0,USDM category,0.12,3.51,3.52,,coverage_unverified,0.12,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250603,D0,USDM category,6.62,70.87,9.34,,coverage_unverified,6.62,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250603,D0,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250610,D0,USDM category,43863.17,160889.14,27.26,,coverage_unverified,43863.17,204.00,BU / ACRE,4.10,$ / BU,County,State,36687159.50,valued
+4,Sorghum,2025,USDM,USDM_20250610,D0,USDM category,50.59,101.97,49.62,,coverage_unverified,50.59,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,13493.30,valued
+5,Soybeans,2025,USDM,USDM_20250610,D0,USDM category,28901.68,106188.25,27.22,,coverage_unverified,28901.68,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,19270193.57,valued
+12,Sweet Corn,2025,USDM,USDM_20250610,D0,USDM category,155.90,517.96,30.10,,coverage_unverified,155.90,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,317954.01,valued
+24,Winter Wheat,2025,USDM,USDM_20250610,D0,USDM category,7.31,44.33,16.50,,coverage_unverified,7.31,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,1947.55,valued
+27,Rye,2025,USDM,USDM_20250610,D0,USDM category,23.50,44.00,53.41,,coverage_unverified,23.50,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,3982.22,valued
+28,Oats,2025,USDM,USDM_20250610,D0,USDM category,330.42,903.27,36.58,,coverage_unverified,330.42,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,107915.72,valued
+36,Alfalfa,2025,USDM,USDM_20250610,D0,USDM category,855.27,2459.21,34.78,,coverage_unverified,855.27,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,387951.56,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250610,D0,USDM category,403.70,1589.45,25.40,,coverage_unverified,403.70,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,88207.69,valued
+42,Dry Beans,2025,USDM,USDM_20250610,D0,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250610,D0,USDM category,0.15,0.59,25.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250610,D0,USDM category,28.72,92.57,31.03,,coverage_unverified,28.72,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250610,D0,USDM category,7.78,14.58,53.39,,coverage_unverified,7.78,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250610,D0,USDM category,31.85,56.69,56.19,,coverage_unverified,31.85,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,313301.50,valued
+69,Grapes,2025,USDM,USDM_20250610,D0,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,USDM,USDM_20250610,D0,USDM category,0.12,3.51,3.52,,coverage_unverified,0.12,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250610,D0,USDM category,6.62,70.87,9.34,,coverage_unverified,6.62,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250610,D0,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250617,D0,USDM category,39838.47,160889.14,24.76,,coverage_unverified,39838.47,204.00,BU / ACRE,4.10,$ / BU,County,State,33320895.86,valued
+4,Sorghum,2025,USDM,USDM_20250617,D0,USDM category,49.70,101.97,48.74,,coverage_unverified,49.70,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,13256.05,valued
+5,Soybeans,2025,USDM,USDM_20250617,D0,USDM category,27077.37,106188.25,25.50,,coverage_unverified,27077.37,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,18053836.23,valued
+12,Sweet Corn,2025,USDM,USDM_20250617,D0,USDM category,155.85,517.96,30.09,,coverage_unverified,155.85,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,317853.22,valued
+24,Winter Wheat,2025,USDM,USDM_20250617,D0,USDM category,7.31,44.33,16.50,,coverage_unverified,7.31,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,1947.55,valued
+27,Rye,2025,USDM,USDM_20250617,D0,USDM category,23.62,44.00,53.69,,coverage_unverified,23.62,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,4003.15,valued
+28,Oats,2025,USDM,USDM_20250617,D0,USDM category,330.43,903.27,36.58,,coverage_unverified,330.43,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,107919.68,valued
+36,Alfalfa,2025,USDM,USDM_20250617,D0,USDM category,804.77,2459.21,32.72,,coverage_unverified,804.77,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,365045.88,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250617,D0,USDM category,399.33,1589.45,25.12,,coverage_unverified,399.33,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,87253.18,valued
+42,Dry Beans,2025,USDM,USDM_20250617,D0,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250617,D0,USDM category,0.15,0.59,25.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250617,D0,USDM category,29.06,92.57,31.39,,coverage_unverified,29.06,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250617,D0,USDM category,7.64,14.58,52.37,,coverage_unverified,7.64,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250617,D0,USDM category,31.90,56.69,56.28,,coverage_unverified,31.90,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,313787.61,valued
+69,Grapes,2025,USDM,USDM_20250617,D0,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,USDM,USDM_20250617,D0,USDM category,0.12,3.51,3.52,,coverage_unverified,0.12,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250617,D0,USDM category,6.62,70.87,9.34,,coverage_unverified,6.62,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250617,D0,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20250624,D0,USDM category,39838.47,160889.14,24.76,,coverage_unverified,39838.47,204.00,BU / ACRE,4.10,$ / BU,County,State,33320895.86,valued
+4,Sorghum,2025,USDM,USDM_20250624,D0,USDM category,49.70,101.97,48.74,,coverage_unverified,49.70,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,13256.05,valued
+5,Soybeans,2025,USDM,USDM_20250624,D0,USDM category,27077.37,106188.25,25.50,,coverage_unverified,27077.37,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,18053836.23,valued
+12,Sweet Corn,2025,USDM,USDM_20250624,D0,USDM category,155.85,517.96,30.09,,coverage_unverified,155.85,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,317853.22,valued
+24,Winter Wheat,2025,USDM,USDM_20250624,D0,USDM category,7.31,44.33,16.50,,coverage_unverified,7.31,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,1947.55,valued
+27,Rye,2025,USDM,USDM_20250624,D0,USDM category,23.62,44.00,53.69,,coverage_unverified,23.62,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,4003.15,valued
+28,Oats,2025,USDM,USDM_20250624,D0,USDM category,330.43,903.27,36.58,,coverage_unverified,330.43,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,107919.68,valued
+36,Alfalfa,2025,USDM,USDM_20250624,D0,USDM category,804.77,2459.21,32.72,,coverage_unverified,804.77,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,365045.88,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20250624,D0,USDM category,399.33,1589.45,25.12,,coverage_unverified,399.33,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,87253.18,valued
+42,Dry Beans,2025,USDM,USDM_20250624,D0,USDM category,2.69,2.69,100.00,,coverage_unverified,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+58,Clover/Wildflowers,2025,USDM,USDM_20250624,D0,USDM category,0.15,0.59,25.00,,coverage_unverified,0.15,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,USDM,USDM_20250624,D0,USDM category,29.06,92.57,31.39,,coverage_unverified,29.06,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20250624,D0,USDM category,7.64,14.58,52.37,,coverage_unverified,7.64,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20250624,D0,USDM category,31.90,56.69,56.28,,coverage_unverified,31.90,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,313787.61,valued
+69,Grapes,2025,USDM,USDM_20250624,D0,USDM category,0.02,0.02,100.00,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,USDM,USDM_20250624,D0,USDM category,0.12,3.51,3.52,,coverage_unverified,0.12,,,,,,,,benchmark_unavailable
+205,Triticale,2025,USDM,USDM_20250624,D0,USDM category,6.62,70.87,9.34,,coverage_unverified,6.62,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,USDM,USDM_20250624,D0,USDM category,0.89,0.89,100.00,,coverage_unverified,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20251014,D0,USDM category,198.18,160889.14,0.12,,coverage_unverified,198.18,204.00,BU / ACRE,4.10,$ / BU,County,State,165756.97,valued
+5,Soybeans,2025,USDM,USDM_20251014,D0,USDM category,165.88,106188.25,0.16,,coverage_unverified,165.88,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,110599.40,valued
+12,Sweet Corn,2025,USDM,USDM_20251014,D0,USDM category,0.15,517.96,0.03,,coverage_unverified,0.15,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,302.38,valued
+28,Oats,2025,USDM,USDM_20251014,D0,USDM category,0.96,903.27,0.11,,coverage_unverified,0.96,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,314.75,valued
+36,Alfalfa,2025,USDM,USDM_20251014,D0,USDM category,1.25,2459.21,0.05,,coverage_unverified,1.25,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,567.63,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20251014,D0,USDM category,2.01,1589.45,0.13,,coverage_unverified,2.01,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,439.01,valued
+59,Sod/Grass Seed,2025,USDM,USDM_20251014,D0,USDM category,0.02,92.57,0.03,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20251021,D0,USDM category,198.18,160889.14,0.12,,coverage_unverified,198.18,204.00,BU / ACRE,4.10,$ / BU,County,State,165756.97,valued
+5,Soybeans,2025,USDM,USDM_20251021,D0,USDM category,165.88,106188.25,0.16,,coverage_unverified,165.88,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,110599.40,valued
+12,Sweet Corn,2025,USDM,USDM_20251021,D0,USDM category,0.15,517.96,0.03,,coverage_unverified,0.15,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,302.38,valued
+28,Oats,2025,USDM,USDM_20251021,D0,USDM category,0.96,903.27,0.11,,coverage_unverified,0.96,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,314.75,valued
+36,Alfalfa,2025,USDM,USDM_20251021,D0,USDM category,1.25,2459.21,0.05,,coverage_unverified,1.25,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,567.63,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20251021,D0,USDM category,2.01,1589.45,0.13,,coverage_unverified,2.01,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,439.01,valued
+59,Sod/Grass Seed,2025,USDM,USDM_20251021,D0,USDM category,0.02,92.57,0.03,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20251028,D0,USDM category,174.08,160889.14,0.11,,coverage_unverified,174.08,204.00,BU / ACRE,4.10,$ / BU,County,State,145601.51,valued
+5,Soybeans,2025,USDM,USDM_20251028,D0,USDM category,146.11,106188.25,0.14,,coverage_unverified,146.11,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,97420.78,valued
+12,Sweet Corn,2025,USDM,USDM_20251028,D0,USDM category,0.15,517.96,0.03,,coverage_unverified,0.15,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,302.38,valued
+28,Oats,2025,USDM,USDM_20251028,D0,USDM category,0.96,903.27,0.11,,coverage_unverified,0.96,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,314.75,valued
+36,Alfalfa,2025,USDM,USDM_20251028,D0,USDM category,1.05,2459.21,0.04,,coverage_unverified,1.05,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,474.85,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20251028,D0,USDM category,1.81,1589.45,0.11,,coverage_unverified,1.81,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,396.21,valued
+59,Sod/Grass Seed,2025,USDM,USDM_20251028,D0,USDM category,0.02,92.57,0.03,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20251104,D0,USDM category,152.43,160889.14,0.09,,coverage_unverified,152.43,204.00,BU / ACRE,4.10,$ / BU,County,State,127490.00,valued
+5,Soybeans,2025,USDM,USDM_20251104,D0,USDM category,115.58,106188.25,0.11,,coverage_unverified,115.58,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,77061.38,valued
+12,Sweet Corn,2025,USDM,USDM_20251104,D0,USDM category,0.08,517.96,0.02,,coverage_unverified,0.08,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,169.66,valued
+28,Oats,2025,USDM,USDM_20251104,D0,USDM category,0.96,903.27,0.11,,coverage_unverified,0.96,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,314.75,valued
+36,Alfalfa,2025,USDM,USDM_20251104,D0,USDM category,0.93,2459.21,0.04,,coverage_unverified,0.93,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,422.49,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20251104,D0,USDM category,1.70,1589.45,0.11,,coverage_unverified,1.70,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,371.19,valued
+59,Sod/Grass Seed,2025,USDM,USDM_20251104,D0,USDM category,0.02,92.57,0.03,,coverage_unverified,0.02,,,,,,,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20251111,D0,USDM category,342.06,160889.14,0.21,,coverage_unverified,342.06,204.00,BU / ACRE,4.10,$ / BU,County,State,286102.79,valued
+4,Sorghum,2025,USDM,USDM_20251111,D0,USDM category,0.01,101.97,0.01,,coverage_unverified,0.01,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,2.79,valued
+5,Soybeans,2025,USDM,USDM_20251111,D0,USDM category,237.36,106188.25,0.22,,coverage_unverified,237.36,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,158260.75,valued
+12,Sweet Corn,2025,USDM,USDM_20251111,D0,USDM category,0.15,517.96,0.03,,coverage_unverified,0.15,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,302.38,valued
+28,Oats,2025,USDM,USDM_20251111,D0,USDM category,1.76,903.27,0.19,,coverage_unverified,1.76,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,574.77,valued
+36,Alfalfa,2025,USDM,USDM_20251111,D0,USDM category,2.27,2459.21,0.09,,coverage_unverified,2.27,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,1028.68,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20251111,D0,USDM category,3.38,1589.45,0.21,,coverage_unverified,3.38,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,738.34,valued
+59,Sod/Grass Seed,2025,USDM,USDM_20251111,D0,USDM category,0.05,92.57,0.05,,coverage_unverified,0.05,,,,,,,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20251118,D0,USDM category,26895.57,160889.14,16.72,,coverage_unverified,26895.57,204.00,BU / ACRE,4.10,$ / BU,County,State,22495458.48,valued
+4,Sorghum,2025,USDM,USDM_20251118,D0,USDM category,35.07,101.97,34.39,,coverage_unverified,35.07,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,9353.39,valued
+5,Soybeans,2025,USDM,USDM_20251118,D0,USDM category,17726.34,106188.25,16.69,,coverage_unverified,17726.34,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,11819039.84,valued
+12,Sweet Corn,2025,USDM,USDM_20251118,D0,USDM category,143.44,517.96,27.69,,coverage_unverified,143.44,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,292553.98,valued
+24,Winter Wheat,2025,USDM,USDM_20251118,D0,USDM category,2.89,44.33,6.52,,coverage_unverified,2.89,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,769.81,valued
+27,Rye,2025,USDM,USDM_20251118,D0,USDM category,4.11,44.00,9.33,,coverage_unverified,4.11,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,695.83,valued
+28,Oats,2025,USDM,USDM_20251118,D0,USDM category,239.78,903.27,26.55,,coverage_unverified,239.78,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,78310.72,valued
+36,Alfalfa,2025,USDM,USDM_20251118,D0,USDM category,582.81,2459.21,23.70,,coverage_unverified,582.81,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,264360.71,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20251118,D0,USDM category,250.65,1589.45,15.77,,coverage_unverified,250.65,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,54766.52,valued
+59,Sod/Grass Seed,2025,USDM,USDM_20251118,D0,USDM category,18.27,92.57,19.73,,coverage_unverified,18.27,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20251118,D0,USDM category,5.96,14.58,40.85,,coverage_unverified,5.96,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20251118,D0,USDM category,29.48,56.69,52.01,,coverage_unverified,29.48,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,289967.95,valued
+205,Triticale,2025,USDM,USDM_20251118,D0,USDM category,0.27,70.87,0.38,,coverage_unverified,0.27,,,,,,,,benchmark_unavailable
+1,Corn,2025,USDM,USDM_20251125,D0,USDM category,26895.57,160889.14,16.72,,coverage_unverified,26895.57,204.00,BU / ACRE,4.10,$ / BU,County,State,22495458.48,valued
+4,Sorghum,2025,USDM,USDM_20251125,D0,USDM category,35.07,101.97,34.39,,coverage_unverified,35.07,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,9353.39,valued
+5,Soybeans,2025,USDM,USDM_20251125,D0,USDM category,17726.34,106188.25,16.69,,coverage_unverified,17726.34,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,11819039.84,valued
+12,Sweet Corn,2025,USDM,USDM_20251125,D0,USDM category,143.44,517.96,27.69,,coverage_unverified,143.44,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,292553.98,valued
+24,Winter Wheat,2025,USDM,USDM_20251125,D0,USDM category,2.89,44.33,6.52,,coverage_unverified,2.89,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,769.81,valued
+27,Rye,2025,USDM,USDM_20251125,D0,USDM category,4.11,44.00,9.33,,coverage_unverified,4.11,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,695.83,valued
+28,Oats,2025,USDM,USDM_20251125,D0,USDM category,239.78,903.27,26.55,,coverage_unverified,239.78,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,78310.72,valued
+36,Alfalfa,2025,USDM,USDM_20251125,D0,USDM category,582.81,2459.21,23.70,,coverage_unverified,582.81,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,264360.71,valued
+37,Other Hay/Non Alfalfa,2025,USDM,USDM_20251125,D0,USDM category,250.65,1589.45,15.77,,coverage_unverified,250.65,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,54766.52,valued
+59,Sod/Grass Seed,2025,USDM,USDM_20251125,D0,USDM category,18.27,92.57,19.73,,coverage_unverified,18.27,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,USDM,USDM_20251125,D0,USDM category,5.96,14.58,40.85,,coverage_unverified,5.96,,,,,,,,benchmark_unavailable
+68,Apples,2025,USDM,USDM_20251125,D0,USDM category,29.48,56.69,52.01,,coverage_unverified,29.48,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,289967.95,valued
+205,Triticale,2025,USDM,USDM_20251125,D0,USDM category,0.27,70.87,0.38,,coverage_unverified,0.27,,,,,,,,benchmark_unavailable
+1,Corn,2025,heat,2025-06-22,"(95, 100]",°F,8056.48,160889.14,5.01,0.00,mapped_coverage_complete,8056.48,204.00,BU / ACRE,4.10,$ / BU,County,State,6738442.04,valued
+4,Sorghum,2025,heat,2025-06-22,"(95, 100]",°F,15.20,101.97,14.90,0.00,mapped_coverage_complete,15.20,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,4053.09,valued
+5,Soybeans,2025,heat,2025-06-22,"(95, 100]",°F,6105.08,106188.25,5.75,0.00,mapped_coverage_complete,6105.08,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,4070562.89,valued
+12,Sweet Corn,2025,heat,2025-06-22,"(95, 100]",°F,163.16,517.96,31.50,0.00,mapped_coverage_complete,163.16,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,332771.32,valued
+24,Winter Wheat,2025,heat,2025-06-22,"(95, 100]",°F,3.58,44.33,8.08,0.00,mapped_coverage_complete,3.58,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,954.03,valued
+27,Rye,2025,heat,2025-06-22,"(95, 100]",°F,0.05,44.00,0.11,0.00,mapped_coverage_complete,0.05,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,8.37,valued
+28,Oats,2025,heat,2025-06-22,"(95, 100]",°F,62.96,903.27,6.97,0.00,mapped_coverage_complete,62.96,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,20561.18,valued
+36,Alfalfa,2025,heat,2025-06-22,"(95, 100]",°F,495.13,2459.21,20.13,0.00,mapped_coverage_complete,495.13,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,224591.04,valued
+37,Other Hay/Non Alfalfa,2025,heat,2025-06-22,"(95, 100]",°F,221.17,1589.45,13.92,0.00,mapped_coverage_complete,221.17,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,48326.24,valued
+58,Clover/Wildflowers,2025,heat,2025-06-22,"(95, 100]",°F,0.02,0.59,4.17,0.00,mapped_coverage_complete,0.02,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,heat,2025-06-22,"(95, 100]",°F,26.55,92.57,28.68,0.00,mapped_coverage_complete,26.55,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,heat,2025-06-22,"(95, 100]",°F,2.36,14.58,16.17,0.00,mapped_coverage_complete,2.36,,,,,,,,benchmark_unavailable
+68,Apples,2025,heat,2025-06-22,"(95, 100]",°F,6.89,56.69,12.16,0.00,mapped_coverage_complete,6.89,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,67778.71,valued
+205,Triticale,2025,heat,2025-06-22,"(95, 100]",°F,0.15,70.87,0.21,0.00,mapped_coverage_complete,0.15,,,,,,,,benchmark_unavailable
+1,Corn,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(0, 1] ft",ft,283.59,160889.14,0.18,153616.30,partial_coverage,7272.84,204.00,BU / ACRE,4.10,$ / BU,County,State,237195.49,valued
+1,Corn,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(1, 2] ft",ft,2767.97,160889.14,1.72,153616.30,partial_coverage,7272.84,204.00,BU / ACRE,4.10,$ / BU,County,State,2315128.74,valued
+1,Corn,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(2, 3] ft",ft,1991.45,160889.14,1.24,153616.30,partial_coverage,7272.84,204.00,BU / ACRE,4.10,$ / BU,County,State,1665647.97,valued
+1,Corn,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(3, 6] ft",ft,2142.28,160889.14,1.33,153616.30,partial_coverage,7272.84,204.00,BU / ACRE,4.10,$ / BU,County,State,1791805.24,valued
+1,Corn,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",>6 ft,ft,87.55,160889.14,0.05,153616.30,partial_coverage,7272.84,204.00,BU / ACRE,4.10,$ / BU,County,State,73225.97,valued
+4,Sorghum,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(0, 1] ft",ft,0.17,101.97,0.16,95.66,partial_coverage,6.30,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,44.82,valued
+4,Sorghum,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(1, 2] ft",ft,0.96,101.97,0.94,95.66,partial_coverage,6.30,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,255.27,valued
+4,Sorghum,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(2, 3] ft",ft,1.23,101.97,1.21,95.66,partial_coverage,6.30,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,328.30,valued
+4,Sorghum,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(3, 6] ft",ft,3.33,101.97,3.26,95.66,partial_coverage,6.30,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,887.41,valued
+4,Sorghum,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",>6 ft,ft,0.62,101.97,0.61,95.66,partial_coverage,6.30,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,165.26,valued
+5,Soybeans,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(0, 1] ft",ft,188.50,106188.25,0.18,101054.82,partial_coverage,5133.43,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,125684.15,valued
+5,Soybeans,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(1, 2] ft",ft,1898.96,106188.25,1.79,101054.82,partial_coverage,5133.43,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,1266133.99,valued
+5,Soybeans,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(2, 3] ft",ft,1529.01,106188.25,1.44,101054.82,partial_coverage,5133.43,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,1019467.73,valued
+5,Soybeans,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(3, 6] ft",ft,1465.37,106188.25,1.38,101054.82,partial_coverage,5133.43,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,977035.92,valued
+5,Soybeans,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",>6 ft,ft,51.59,106188.25,0.05,101054.82,partial_coverage,5133.43,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,34394.49,valued
+12,Sweet Corn,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(0, 1] ft",ft,0.13,517.96,0.02,514.32,partial_coverage,3.64,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,256.05,valued
+12,Sweet Corn,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(1, 2] ft",ft,0.89,517.96,0.17,514.32,partial_coverage,3.64,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,1807.96,valued
+12,Sweet Corn,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(2, 3] ft",ft,1.12,517.96,0.22,514.32,partial_coverage,3.64,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,2290.34,valued
+12,Sweet Corn,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(3, 6] ft",ft,1.40,517.96,0.27,514.32,partial_coverage,3.64,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,2855.08,valued
+12,Sweet Corn,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",>6 ft,ft,0.10,517.96,0.02,514.32,partial_coverage,3.64,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,212.99,valued
+24,Winter Wheat,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(0, 1] ft",ft,0.31,44.33,0.69,40.02,partial_coverage,4.31,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,81.37,valued
+24,Winter Wheat,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(1, 2] ft",ft,1.21,44.33,2.72,40.02,partial_coverage,4.31,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,321.64,valued
+24,Winter Wheat,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(2, 3] ft",ft,0.58,44.33,1.32,40.02,partial_coverage,4.31,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,155.51,valued
+24,Winter Wheat,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(3, 6] ft",ft,2.01,44.33,4.52,40.02,partial_coverage,4.31,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,534.05,valued
+24,Winter Wheat,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",>6 ft,ft,0.21,44.33,0.47,40.02,partial_coverage,4.31,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,55.78,valued
+27,Rye,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(0, 1] ft",ft,0.03,44.00,0.06,43.75,partial_coverage,0.24,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,4.65,valued
+27,Rye,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(1, 2] ft",ft,0.05,44.00,0.11,43.75,partial_coverage,0.24,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,8.34,valued
+27,Rye,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(2, 3] ft",ft,0.03,44.00,0.06,43.75,partial_coverage,0.24,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,4.81,valued
+27,Rye,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(3, 6] ft",ft,0.14,44.00,0.31,43.75,partial_coverage,0.24,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,23.28,valued
+28,Oats,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(0, 1] ft",ft,1.19,903.27,0.13,879.33,partial_coverage,23.94,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,390.11,valued
+28,Oats,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(1, 2] ft",ft,6.13,903.27,0.68,879.33,partial_coverage,23.94,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,2003.15,valued
+28,Oats,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(2, 3] ft",ft,7.28,903.27,0.81,879.33,partial_coverage,23.94,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,2376.80,valued
+28,Oats,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(3, 6] ft",ft,8.93,903.27,0.99,879.33,partial_coverage,23.94,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,2915.82,valued
+28,Oats,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",>6 ft,ft,0.41,903.27,0.04,879.33,partial_coverage,23.94,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,132.57,valued
+36,Alfalfa,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(0, 1] ft",ft,8.37,2459.21,0.34,2275.90,partial_coverage,183.31,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,3798.75,valued
+36,Alfalfa,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(1, 2] ft",ft,73.75,2459.21,3.00,2275.90,partial_coverage,183.31,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,33452.64,valued
+36,Alfalfa,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(2, 3] ft",ft,44.36,2459.21,1.80,2275.90,partial_coverage,183.31,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,20123.50,valued
+36,Alfalfa,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(3, 6] ft",ft,51.68,2459.21,2.10,2275.90,partial_coverage,183.31,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,23441.90,valued
+36,Alfalfa,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",>6 ft,ft,5.15,2459.21,0.21,2275.90,partial_coverage,183.31,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,2334.16,valued
+37,Other Hay/Non Alfalfa,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(0, 1] ft",ft,5.78,1589.45,0.36,1440.76,partial_coverage,148.69,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,1262.74,valued
+37,Other Hay/Non Alfalfa,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(1, 2] ft",ft,47.54,1589.45,2.99,1440.76,partial_coverage,148.69,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,10388.17,valued
+37,Other Hay/Non Alfalfa,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(2, 3] ft",ft,42.32,1589.45,2.66,1440.76,partial_coverage,148.69,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,9245.98,valued
+37,Other Hay/Non Alfalfa,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(3, 6] ft",ft,44.02,1589.45,2.77,1440.76,partial_coverage,148.69,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,9617.55,valued
+37,Other Hay/Non Alfalfa,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",>6 ft,ft,9.03,1589.45,0.57,1440.76,partial_coverage,148.69,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,1973.33,valued
+59,Sod/Grass Seed,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(0, 1] ft",ft,0.12,92.57,0.13,88.12,partial_coverage,4.45,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(1, 2] ft",ft,0.99,92.57,1.07,88.12,partial_coverage,4.45,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(2, 3] ft",ft,0.84,92.57,0.91,88.12,partial_coverage,4.45,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(3, 6] ft",ft,2.33,92.57,2.52,88.12,partial_coverage,4.45,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",>6 ft,ft,0.17,92.57,0.18,88.12,partial_coverage,4.45,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(0, 1] ft",ft,0.07,14.58,0.48,12.84,partial_coverage,1.74,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(1, 2] ft",ft,0.36,14.58,2.44,12.84,partial_coverage,1.74,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(2, 3] ft",ft,0.40,14.58,2.74,12.84,partial_coverage,1.74,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(3, 6] ft",ft,0.78,14.58,5.35,12.84,partial_coverage,1.74,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",>6 ft,ft,0.14,14.58,0.96,12.84,partial_coverage,1.74,,,,,,,,benchmark_unavailable
+68,Apples,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(0, 1] ft",ft,0.27,56.69,0.47,52.25,partial_coverage,4.44,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,2637.41,valued
+68,Apples,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(1, 2] ft",ft,1.14,56.69,2.02,52.25,partial_coverage,4.44,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,11245.43,valued
+68,Apples,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(2, 3] ft",ft,0.73,56.69,1.28,52.25,partial_coverage,4.44,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,7145.75,valued
+68,Apples,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(3, 6] ft",ft,2.17,56.69,3.84,52.25,partial_coverage,4.44,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,21384.95,valued
+68,Apples,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",>6 ft,ft,0.12,56.69,0.22,52.25,partial_coverage,4.44,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,1222.18,valued
+205,Triticale,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(0, 1] ft",ft,0.03,70.87,0.05,70.28,partial_coverage,0.59,,,,,,,,benchmark_unavailable
+205,Triticale,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(1, 2] ft",ft,0.09,70.87,0.13,70.28,partial_coverage,0.59,,,,,,,,benchmark_unavailable
+205,Triticale,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(2, 3] ft",ft,0.06,70.87,0.08,70.28,partial_coverage,0.59,,,,,,,,benchmark_unavailable
+205,Triticale,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood","(3, 6] ft",ft,0.40,70.87,0.57,70.28,partial_coverage,0.59,,,,,,,,benchmark_unavailable
+205,Triticale,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",>6 ft,ft,0.00,70.87,0.00,70.28,partial_coverage,0.59,,,,,,,,benchmark_unavailable
+1,Corn,2025,hail,2025-03-14,>0 to <1 in,in,49822.95,160889.14,30.97,111066.19,partial_coverage,49822.95,204.00,BU / ACRE,4.10,$ / BU,County,State,41671915.85,valued
+4,Sorghum,2025,hail,2025-03-14,>0 to <1 in,in,23.16,101.97,22.72,78.80,partial_coverage,23.16,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,6178.03,valued
+5,Soybeans,2025,hail,2025-03-14,>0 to <1 in,in,34400.37,106188.25,32.40,71787.88,partial_coverage,34400.37,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,22936448.68,valued
+12,Sweet Corn,2025,hail,2025-03-14,>0 to <1 in,in,231.26,517.96,44.65,286.70,partial_coverage,231.26,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,471651.73,valued
+24,Winter Wheat,2025,hail,2025-03-14,>0 to <1 in,in,19.51,44.33,44.00,24.82,partial_coverage,19.51,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,5194.19,valued
+27,Rye,2025,hail,2025-03-14,>0 to <1 in,in,36.62,44.00,83.23,7.38,partial_coverage,36.62,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,6205.30,valued
+28,Oats,2025,hail,2025-03-14,>0 to <1 in,in,242.90,903.27,26.89,660.37,partial_coverage,242.90,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,79330.25,valued
+29,Millet,2025,hail,2025-03-14,>0 to <1 in,in,0.02,0.15,16.67,0.12,partial_coverage,0.02,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,hail,2025-03-14,>0 to <1 in,in,667.72,2459.21,27.15,1791.49,partial_coverage,667.72,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,302878.41,valued
+37,Other Hay/Non Alfalfa,2025,hail,2025-03-14,>0 to <1 in,in,613.02,1589.45,38.57,976.43,partial_coverage,613.02,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,133944.52,valued
+42,Dry Beans,2025,hail,2025-03-14,>0 to <1 in,in,2.69,2.69,100.00,0.00,mapped_coverage_complete,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+53,Peas,2025,hail,2025-03-14,>0 to <1 in,in,2.92,4.81,60.66,1.89,partial_coverage,2.92,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,562.52,valued
+58,Clover/Wildflowers,2025,hail,2025-03-14,>0 to <1 in,in,0.57,0.59,95.83,0.02,partial_coverage,0.57,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,hail,2025-03-14,>0 to <1 in,in,30.57,92.57,33.03,61.99,partial_coverage,30.57,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,hail,2025-03-14,>0 to <1 in,in,3.31,14.58,22.71,11.27,partial_coverage,3.31,,,,,,,,benchmark_unavailable
+68,Apples,2025,hail,2025-03-14,>0 to <1 in,in,12.22,56.69,21.55,44.47,partial_coverage,12.22,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,120160.83,valued
+69,Grapes,2025,hail,2025-03-14,>0 to <1 in,in,0.02,0.02,100.00,0.00,mapped_coverage_complete,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,hail,2025-03-14,>0 to <1 in,in,0.86,3.51,24.65,2.64,partial_coverage,0.86,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,hail,2025-03-14,>0 to <1 in,in,2.05,2.13,96.51,0.07,partial_coverage,2.05,,,,,,,,benchmark_unavailable
+205,Triticale,2025,hail,2025-03-14,>0 to <1 in,in,16.16,70.87,22.80,54.71,partial_coverage,16.16,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,hail,2025-03-14,>0 to <1 in,in,0.89,0.89,100.00,0.00,mapped_coverage_complete,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,hail,2025-03-19,>0 to <1 in,in,92653.39,160889.14,57.59,68235.76,partial_coverage,92653.39,204.00,BU / ACRE,4.10,$ / BU,County,State,77495292.20,valued
+4,Sorghum,2025,hail,2025-03-19,>0 to <1 in,in,68.02,101.97,66.71,33.95,partial_coverage,68.02,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,18140.49,valued
+5,Soybeans,2025,hail,2025-03-19,>0 to <1 in,in,57886.99,106188.25,54.51,48301.26,partial_coverage,57886.99,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,38596151.16,valued
+12,Sweet Corn,2025,hail,2025-03-19,>0 to <1 in,in,371.06,517.96,71.64,146.90,partial_coverage,371.06,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,756768.39,valued
+24,Winter Wheat,2025,hail,2025-03-19,>0 to <1 in,in,24.98,44.33,56.35,19.35,partial_coverage,24.98,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,6651.79,valued
+27,Rye,2025,hail,2025-03-19,>0 to <1 in,in,26.50,44.00,60.23,17.50,partial_coverage,26.50,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,4490.76,valued
+28,Oats,2025,hail,2025-03-19,>0 to <1 in,in,584.39,903.27,64.70,318.87,partial_coverage,584.39,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,190863.30,valued
+29,Millet,2025,hail,2025-03-19,>0 to <1 in,in,0.02,0.15,16.67,0.12,partial_coverage,0.02,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,hail,2025-03-19,>0 to <1 in,in,1138.90,2459.21,46.31,1320.31,partial_coverage,1138.90,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,516606.18,valued
+37,Other Hay/Non Alfalfa,2025,hail,2025-03-19,>0 to <1 in,in,836.36,1589.45,52.62,753.09,partial_coverage,836.36,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,182743.92,valued
+42,Dry Beans,2025,hail,2025-03-19,>0 to <1 in,in,2.69,2.69,100.00,0.00,mapped_coverage_complete,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+53,Peas,2025,hail,2025-03-19,>0 to <1 in,in,2.49,4.81,51.84,2.31,partial_coverage,2.49,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,480.69,valued
+58,Clover/Wildflowers,2025,hail,2025-03-19,>0 to <1 in,in,0.17,0.59,29.17,0.42,partial_coverage,0.17,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,hail,2025-03-19,>0 to <1 in,in,57.79,92.57,62.44,34.77,partial_coverage,57.79,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,hail,2025-03-19,>0 to <1 in,in,10.80,14.58,74.06,3.78,partial_coverage,10.80,,,,,,,,benchmark_unavailable
+68,Apples,2025,hail,2025-03-19,>0 to <1 in,in,39.34,56.69,69.40,17.35,partial_coverage,39.34,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,386951.29,valued
+70,Christmas Trees,2025,hail,2025-03-19,>0 to <1 in,in,1.19,3.51,33.94,2.32,partial_coverage,1.19,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,hail,2025-03-19,>0 to <1 in,in,0.47,2.13,22.09,1.66,partial_coverage,0.47,,,,,,,,benchmark_unavailable
+205,Triticale,2025,hail,2025-03-19,>0 to <1 in,in,17.50,70.87,24.69,53.37,partial_coverage,17.50,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,hail,2025-03-19,>0 to <1 in,in,0.58,0.89,65.60,0.31,partial_coverage,0.58,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable
+1,Corn,2025,hail,2025-04-23,>0 to <1 in,in,58004.15,160889.14,36.05,101463.20,partial_coverage,59425.94,204.00,BU / ACRE,4.10,$ / BU,County,State,48514670.38,valued
+1,Corn,2025,hail,2025-04-23,1 to <2 in,in,1421.79,160889.14,0.88,101463.20,partial_coverage,59425.94,204.00,BU / ACRE,4.10,$ / BU,County,State,1189186.70,valued
+4,Sorghum,2025,hail,2025-04-23,>0 to <1 in,in,28.44,101.97,27.90,73.40,partial_coverage,28.57,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,7586.00,valued
+4,Sorghum,2025,hail,2025-04-23,1 to <2 in,in,0.12,101.97,0.12,73.40,partial_coverage,28.57,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,32.95,valued
+5,Soybeans,2025,hail,2025-04-23,>0 to <1 in,in,40499.71,106188.25,38.14,64995.42,partial_coverage,41192.84,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,27003180.48,valued
+5,Soybeans,2025,hail,2025-04-23,1 to <2 in,in,693.13,106188.25,0.65,64995.42,partial_coverage,41192.84,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,462143.23,valued
+12,Sweet Corn,2025,hail,2025-04-23,>0 to <1 in,in,111.03,517.96,21.44,406.20,partial_coverage,111.76,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,226447.20,valued
+12,Sweet Corn,2025,hail,2025-04-23,1 to <2 in,in,0.73,517.96,0.14,406.20,partial_coverage,111.76,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,1483.38,valued
+23,Spring Wheat,2025,hail,2025-04-23,>0 to <1 in,in,0.05,0.05,100.00,0.00,mapped_coverage_complete,0.05,,,,,,,,benchmark_unavailable
+24,Winter Wheat,2025,hail,2025-04-23,>0 to <1 in,in,28.78,44.33,64.91,15.55,partial_coverage,28.78,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,7662.06,valued
+27,Rye,2025,hail,2025-04-23,>0 to <1 in,in,6.97,44.00,15.84,37.03,partial_coverage,6.97,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,1180.85,valued
+28,Oats,2025,hail,2025-04-23,>0 to <1 in,in,307.65,903.27,34.06,585.53,partial_coverage,317.74,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,100478.36,valued
+28,Oats,2025,hail,2025-04-23,1 to <2 in,in,10.09,903.27,1.12,585.53,partial_coverage,317.74,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,3294.42,valued
+29,Millet,2025,hail,2025-04-23,>0 to <1 in,in,0.15,0.15,100.00,0.00,mapped_coverage_complete,0.15,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,hail,2025-04-23,>0 to <1 in,in,1150.41,2459.21,46.78,1307.64,partial_coverage,1151.57,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,521826.52,valued
+36,Alfalfa,2025,hail,2025-04-23,1 to <2 in,in,1.16,2459.21,0.05,1307.64,partial_coverage,1151.57,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,524.26,valued
+37,Other Hay/Non Alfalfa,2025,hail,2025-04-23,>0 to <1 in,in,539.80,1589.45,33.96,1047.20,partial_coverage,542.25,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,117947.08,valued
+37,Other Hay/Non Alfalfa,2025,hail,2025-04-23,1 to <2 in,in,2.45,1589.45,0.15,1047.20,partial_coverage,542.25,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,534.53,valued
+53,Peas,2025,hail,2025-04-23,>0 to <1 in,in,0.52,4.81,10.80,4.29,partial_coverage,0.52,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,100.11,valued
+58,Clover/Wildflowers,2025,hail,2025-04-23,>0 to <1 in,in,0.44,0.59,75.00,0.15,partial_coverage,0.44,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,hail,2025-04-23,>0 to <1 in,in,29.89,92.57,32.29,62.38,partial_coverage,30.19,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,hail,2025-04-23,1 to <2 in,in,0.30,92.57,0.32,62.38,partial_coverage,30.19,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,hail,2025-04-23,>0 to <1 in,in,4.52,14.58,31.02,10.06,partial_coverage,4.52,,,,,,,,benchmark_unavailable
+68,Apples,2025,hail,2025-04-23,>0 to <1 in,in,17.20,56.69,30.34,39.41,partial_coverage,17.27,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,169168.23,valued
+68,Apples,2025,hail,2025-04-23,1 to <2 in,in,0.07,56.69,0.13,39.41,partial_coverage,17.27,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,729.17,valued
+70,Christmas Trees,2025,hail,2025-04-23,>0 to <1 in,in,0.60,3.51,17.01,2.91,partial_coverage,0.60,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,hail,2025-04-23,>0 to <1 in,in,0.05,2.13,2.33,2.08,partial_coverage,0.05,,,,,,,,benchmark_unavailable
+205,Triticale,2025,hail,2025-04-23,>0 to <1 in,in,63.06,70.87,88.98,7.81,partial_coverage,63.06,,,,,,,,benchmark_unavailable
+1,Corn,2025,hail,2025-05-19,>0 to <1 in,in,67074.46,160889.14,41.69,85528.68,partial_coverage,75360.46,204.00,BU / ACRE,4.10,$ / BU,County,State,56101076.78,valued
+1,Corn,2025,hail,2025-05-19,1 to <2 in,in,8286.00,160889.14,5.15,85528.68,partial_coverage,75360.46,204.00,BU / ACRE,4.10,$ / BU,County,State,6930413.40,valued
+4,Sorghum,2025,hail,2025-05-19,>0 to <1 in,in,56.42,101.97,55.33,42.39,partial_coverage,59.58,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,15046.22,valued
+4,Sorghum,2025,hail,2025-05-19,1 to <2 in,in,3.16,101.97,3.10,42.39,partial_coverage,59.58,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,843.57,valued
+5,Soybeans,2025,hail,2025-05-19,>0 to <1 in,in,46072.73,106188.25,43.39,52887.65,partial_coverage,53300.60,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,30718991.51,valued
+5,Soybeans,2025,hail,2025-05-19,1 to <2 in,in,7227.87,106188.25,6.81,52887.65,partial_coverage,53300.60,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,4819182.44,valued
+12,Sweet Corn,2025,hail,2025-05-19,>0 to <1 in,in,315.07,517.96,60.83,196.29,partial_coverage,321.66,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,642576.98,valued
+12,Sweet Corn,2025,hail,2025-05-19,1 to <2 in,in,6.60,517.96,1.27,196.29,partial_coverage,321.66,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,13454.82,valued
+23,Spring Wheat,2025,hail,2025-05-19,>0 to <1 in,in,0.05,0.05,100.00,0.00,mapped_coverage_complete,0.05,,,,,,,,benchmark_unavailable
+24,Winter Wheat,2025,hail,2025-05-19,>0 to <1 in,in,12.51,44.33,28.21,29.16,partial_coverage,15.17,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,3329.99,valued
+24,Winter Wheat,2025,hail,2025-05-19,1 to <2 in,in,2.66,44.33,6.00,29.16,partial_coverage,15.17,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,708.28,valued
+27,Rye,2025,hail,2025-05-19,>0 to <1 in,in,11.32,44.00,25.73,29.53,partial_coverage,14.47,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,1918.40,valued
+27,Rye,2025,hail,2025-05-19,1 to <2 in,in,3.14,44.00,7.15,29.53,partial_coverage,14.47,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,532.90,valued
+28,Oats,2025,hail,2025-05-19,>0 to <1 in,in,377.13,903.27,41.75,474.52,partial_coverage,428.75,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,123171.23,valued
+28,Oats,2025,hail,2025-05-19,1 to <2 in,in,51.62,903.27,5.71,474.52,partial_coverage,428.75,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,16858.39,valued
+29,Millet,2025,hail,2025-05-19,>0 to <1 in,in,0.15,0.15,100.00,0.00,mapped_coverage_complete,0.15,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,hail,2025-05-19,>0 to <1 in,in,1108.22,2459.21,45.06,1134.23,partial_coverage,1324.98,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,502688.31,valued
+36,Alfalfa,2025,hail,2025-05-19,1 to <2 in,in,216.76,2459.21,8.81,1134.23,partial_coverage,1324.98,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,98322.78,valued
+37,Other Hay/Non Alfalfa,2025,hail,2025-05-19,>0 to <1 in,in,677.67,1589.45,42.64,803.02,partial_coverage,786.42,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,148069.95,valued
+37,Other Hay/Non Alfalfa,2025,hail,2025-05-19,1 to <2 in,in,108.76,1589.45,6.84,803.02,partial_coverage,786.42,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,23763.42,valued
+53,Peas,2025,hail,2025-05-19,>0 to <1 in,in,3.78,4.81,78.66,1.00,partial_coverage,3.81,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,729.37,valued
+53,Peas,2025,hail,2025-05-19,1 to <2 in,in,0.02,4.81,0.51,1.00,partial_coverage,3.81,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,4.77,valued
+58,Clover/Wildflowers,2025,hail,2025-05-19,>0 to <1 in,in,0.42,0.59,70.83,0.17,partial_coverage,0.42,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,hail,2025-05-19,>0 to <1 in,in,35.10,92.57,37.92,55.57,partial_coverage,36.99,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,hail,2025-05-19,1 to <2 in,in,1.89,92.57,2.05,55.57,partial_coverage,36.99,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,hail,2025-05-19,>0 to <1 in,in,9.27,14.58,63.61,5.08,partial_coverage,9.50,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,hail,2025-05-19,1 to <2 in,in,0.22,14.58,1.53,5.08,partial_coverage,9.50,,,,,,,,benchmark_unavailable
+68,Apples,2025,hail,2025-05-19,>0 to <1 in,in,35.58,56.69,62.76,15.86,partial_coverage,40.82,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,349956.01,valued
+68,Apples,2025,hail,2025-05-19,1 to <2 in,in,5.24,56.69,9.25,15.86,partial_coverage,40.82,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,51575.47,valued
+70,Christmas Trees,2025,hail,2025-05-19,>0 to <1 in,in,1.24,3.51,35.21,1.95,partial_coverage,1.56,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,hail,2025-05-19,1 to <2 in,in,0.32,3.51,9.15,1.95,partial_coverage,1.56,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,hail,2025-05-19,>0 to <1 in,in,1.95,2.13,91.86,0.12,partial_coverage,2.00,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,hail,2025-05-19,1 to <2 in,in,0.05,2.13,2.33,0.12,partial_coverage,2.00,,,,,,,,benchmark_unavailable
+205,Triticale,2025,hail,2025-05-19,>0 to <1 in,in,22.02,70.87,31.07,48.73,partial_coverage,22.14,,,,,,,,benchmark_unavailable
+205,Triticale,2025,hail,2025-05-19,1 to <2 in,in,0.12,70.87,0.18,48.73,partial_coverage,22.14,,,,,,,,benchmark_unavailable
+1,Corn,2025,hail,2025-06-20,>0 to <1 in,in,148819.42,160889.14,92.50,11086.43,partial_coverage,149802.71,204.00,BU / ACRE,4.10,$ / BU,County,State,124472561.43,valued
+1,Corn,2025,hail,2025-06-20,1 to <2 in,in,983.29,160889.14,0.61,11086.43,partial_coverage,149802.71,204.00,BU / ACRE,4.10,$ / BU,County,State,822425.00,valued
+4,Sorghum,2025,hail,2025-06-20,>0 to <1 in,in,98.27,101.97,96.38,2.04,partial_coverage,99.93,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,26209.19,valued
+4,Sorghum,2025,hail,2025-06-20,1 to <2 in,in,1.66,101.97,1.62,2.04,partial_coverage,99.93,72.60,BU / ACRE,3.67,$ / BU,National fallback,National fallback,441.56,valued
+5,Soybeans,2025,hail,2025-06-20,>0 to <1 in,in,100762.13,106188.25,94.89,4836.77,partial_coverage,101351.48,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,67183148.91,valued
+5,Soybeans,2025,hail,2025-06-20,1 to <2 in,in,589.35,106188.25,0.56,4836.77,partial_coverage,101351.48,63.50,BU / ACRE,10.50,$ / BU,State fallback,State,392949.27,valued
+12,Sweet Corn,2025,hail,2025-06-20,>0 to <1 in,in,507.55,517.96,97.99,6.19,partial_coverage,511.76,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,1035152.98,valued
+12,Sweet Corn,2025,hail,2025-06-20,1 to <2 in,in,4.21,517.96,0.81,6.19,partial_coverage,511.76,158.10,CWT / ACRE,12.90,$ / CWT,National fallback,National fallback,8584.17,valued
+23,Spring Wheat,2025,hail,2025-06-20,>0 to <1 in,in,0.05,0.05,100.00,0.00,mapped_coverage_complete,0.05,,,,,,,,benchmark_unavailable
+24,Winter Wheat,2025,hail,2025-06-20,>0 to <1 in,in,43.76,44.33,98.72,0.57,partial_coverage,43.76,54.90,BU / ACRE,4.85,$ / BU,National fallback,National fallback,11652.39,valued
+27,Rye,2025,hail,2025-06-20,>0 to <1 in,in,44.00,44.00,100.00,0.00,mapped_coverage_complete,44.00,36.60,BU / ACRE,4.63,$ / BU,National fallback,National fallback,7455.69,valued
+28,Oats,2025,hail,2025-06-20,>0 to <1 in,in,871.57,903.27,96.49,31.38,partial_coverage,871.89,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,284654.13,valued
+28,Oats,2025,hail,2025-06-20,1 to <2 in,in,0.32,903.27,0.04,31.38,partial_coverage,871.89,92.00,BU / ACRE,3.55,$ / BU,State fallback,State,104.99,valued
+29,Millet,2025,hail,2025-06-20,>0 to <1 in,in,0.15,0.15,100.00,0.00,mapped_coverage_complete,0.15,,,,,,,,benchmark_unavailable
+36,Alfalfa,2025,hail,2025-06-20,>0 to <1 in,in,2181.88,2459.21,88.72,202.74,partial_coverage,2256.47,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,989701.71,valued
+36,Alfalfa,2025,hail,2025-06-20,1 to <2 in,in,74.59,2459.21,3.03,202.74,partial_coverage,2256.47,4.20,TONS / ACRE,108.00,$ / TON,State fallback,State,33834.05,valued
+37,Other Hay/Non Alfalfa,2025,hail,2025-06-20,>0 to <1 in,in,1451.08,1589.45,91.29,133.39,partial_coverage,1456.06,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,317061.05,valued
+37,Other Hay/Non Alfalfa,2025,hail,2025-06-20,1 to <2 in,in,4.98,1589.45,0.31,133.39,partial_coverage,1456.06,2.30,TON / ACRE,95.00,$ / TON,State fallback,State,1087.37,valued
+42,Dry Beans,2025,hail,2025-06-20,>0 to <1 in,in,2.69,2.69,100.00,0.00,mapped_coverage_complete,2.69,2012.00,LB / ACRE,0.31,$ / LB,National fallback,National fallback,1685.38,valued
+53,Peas,2025,hail,2025-06-20,>0 to <1 in,in,4.81,4.81,100.00,0.00,mapped_coverage_complete,4.81,1738.00,LB / ACRE,0.11,$ / LB,National fallback,National fallback,927.27,valued
+58,Clover/Wildflowers,2025,hail,2025-06-20,>0 to <1 in,in,0.59,0.59,100.00,0.00,mapped_coverage_complete,0.59,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,hail,2025-06-20,>0 to <1 in,in,86.14,92.57,93.05,6.38,partial_coverage,86.18,,,,,,,,benchmark_unavailable
+59,Sod/Grass Seed,2025,hail,2025-06-20,1 to <2 in,in,0.05,92.57,0.05,6.38,partial_coverage,86.18,,,,,,,,benchmark_unavailable
+60,Switchgrass,2025,hail,2025-06-20,>0 to <1 in,in,14.01,14.58,96.10,0.57,partial_coverage,14.01,,,,,,,,benchmark_unavailable
+68,Apples,2025,hail,2025-06-20,>0 to <1 in,in,51.56,56.69,90.96,5.08,partial_coverage,51.61,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,507155.26,valued
+68,Apples,2025,hail,2025-06-20,1 to <2 in,in,0.05,56.69,0.09,5.08,partial_coverage,51.61,37400.00,LB / ACRE,0.26,$ / LB,National fallback,National fallback,486.12,valued
+69,Grapes,2025,hail,2025-06-20,>0 to <1 in,in,0.02,0.02,100.00,0.00,mapped_coverage_complete,0.02,,,,,,,,benchmark_unavailable
+70,Christmas Trees,2025,hail,2025-06-20,>0 to <1 in,in,3.51,3.51,100.00,0.00,mapped_coverage_complete,3.51,,,,,,,,benchmark_unavailable
+71,Other Tree Crops,2025,hail,2025-06-20,>0 to <1 in,in,2.13,2.13,100.00,0.00,mapped_coverage_complete,2.13,,,,,,,,benchmark_unavailable
+205,Triticale,2025,hail,2025-06-20,>0 to <1 in,in,70.77,70.87,99.86,0.10,partial_coverage,70.77,,,,,,,,benchmark_unavailable
+229,Pumpkins,2025,hail,2025-06-20,>0 to <1 in,in,0.89,0.89,100.00,0.00,mapped_coverage_complete,0.89,,,25.40,$ / CWT,Unavailable,National fallback,,benchmark_unavailable

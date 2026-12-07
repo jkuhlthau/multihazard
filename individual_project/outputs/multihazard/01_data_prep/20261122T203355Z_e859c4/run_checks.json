@@ -1,0 +1,22 @@
+{
+  "all_configured_dataset_ids_processed": true,
+  "processing_failures": 0,
+  "record_count": 434,
+  "record_status_counts": {
+    "needs_review": 17,
+    "prepared": 417
+  },
+  "prepared_artifacts_exist": true,
+  "complete_full_run": true,
+  "drought_weeks": 52,
+  "drought_missing_week_labels": [],
+  "crop_count": 16,
+  "soil_mapunits_joined": 36,
+  "not_reintroduced": [
+    "StormsInIA2025.csv (superseded by StormEvents_details)",
+    "MESH files without eligible local-report dates",
+    "Source files outside configured dataset patterns; regional soil rasters and companion files are not independent AOI inputs",
+    "Data.zip archive"
+  ],
+  "scope": "Agent 1 only; no later agents rerun; source data preserved."
+}

@@ -1,0 +1,202 @@
+{
+  "flood_depth": [
+    {
+      "owner": "data_prep",
+      "status": "ready",
+      "encoding_verified": true,
+      "canonical_units": "ft",
+      "canonical_scale": 1,
+      "canonical_offset": 0,
+      "declaration": {
+        "reviewed": true,
+        "source_sha256": "35fa7a45be43381ce873244806a0591f46e68cede62334c89e57c5abc076b99e",
+        "raw_scale": 0.01,
+        "raw_offset": 0.0,
+        "physical_units": "ft",
+        "evidence": "iowa_draftble_07080105_01pct_encoding.json: exact-grid comparison across 2,035,179 positive study-area cells against the local Iowa DNR viewer TIFF. Iowa DNR compressed product documentation establishes feet. See the evidence file for scope and SHA-256 hashes.",
+        "background_definition": "Unknown background. JP2 zero occurs both in the valid zero and NoData cells of the aligned reference. Mask all raw zeros.",
+        "scenario": "DraftBLE watershed 07080105, 1% annual-chance flood",
+        "zero_is_valid": false,
+        "missing_raw_values": [
+          0
+        ]
+      },
+      "output_sha256": "2096811119f1861c9a27633b5365517ff2d72407ad891f89dcdae1b0eadea083",
+      "raw_scale_to_feet": 0.01,
+      "raw_offset_feet": 0.0,
+      "scenario": "DraftBLE watershed 07080105, 1% annual-chance flood",
+      "source_sha256": "35fa7a45be43381ce873244806a0591f46e68cede62334c89e57c5abc076b99e"
+    }
+  ],
+  "hail": {
+    "owner": "data_prep",
+    "status": "needs_review",
+    "events": [
+      {
+        "owner": "data_prep",
+        "status": "ready",
+        "canonical_units": "mm",
+        "canonical_scale": 1,
+        "canonical_offset": 0,
+        "event_utc_date": "2025-03-14",
+        "window_end_utc": "2025-03-15T00:00:00+00:00",
+        "product": "MESHMax1440min",
+        "event_reports": [
+          {
+            "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv",
+            "csv_row": 6982,
+            "report_time_utc": "2025-03-14T22:35:00+00:00",
+            "report_end_time_utc": "2025-03-14T22:35:00+00:00",
+            "latitude": 42.03,
+            "longitude": -93.67,
+            "event_id": "1248470",
+            "begin_date_time_local": "3/14/2025 16:35",
+            "cz_timezone": "CST-6",
+            "coordinate_basis": "BEGIN_LAT/BEGIN_LON"
+          },
+          {
+            "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv",
+            "csv_row": 7597,
+            "report_time_utc": "2025-03-14T22:34:00+00:00",
+            "report_end_time_utc": "2025-03-14T22:34:00+00:00",
+            "latitude": 42.02,
+            "longitude": -93.67,
+            "event_id": "1248468",
+            "begin_date_time_local": "3/14/2025 16:34",
+            "cz_timezone": "CST-6",
+            "coordinate_basis": "BEGIN_LAT/BEGIN_LON"
+          },
+          {
+            "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv",
+            "csv_row": 16174,
+            "report_time_utc": "2025-03-14T22:36:00+00:00",
+            "report_end_time_utc": "2025-03-14T22:36:00+00:00",
+            "latitude": 42.04,
+            "longitude": -93.69,
+            "event_id": "1248471",
+            "begin_date_time_local": "3/14/2025 16:36",
+            "cz_timezone": "CST-6",
+            "coordinate_basis": "BEGIN_LAT/BEGIN_LON"
+          },
+          {
+            "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv",
+            "csv_row": 27629,
+            "report_time_utc": "2025-03-14T22:35:00+00:00",
+            "report_end_time_utc": "2025-03-14T22:35:00+00:00",
+            "latitude": 42.03,
+            "longitude": -93.67,
+            "event_id": "1248473",
+            "begin_date_time_local": "3/14/2025 16:35",
+            "cz_timezone": "CST-6",
+            "coordinate_basis": "BEGIN_LAT/BEGIN_LON"
+          },
+          {
+            "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv",
+            "csv_row": 28356,
+            "report_time_utc": "2025-03-14T22:34:00+00:00",
+            "report_end_time_utc": "2025-03-14T22:34:00+00:00",
+            "latitude": 42.03,
+            "longitude": -93.68,
+            "event_id": "1248469",
+            "begin_date_time_local": "3/14/2025 16:34",
+            "cz_timezone": "CST-6",
+            "coordinate_basis": "BEGIN_LAT/BEGIN_LON"
+          }
+        ],
+        "flag_definitions": {
+          "-1": "missing",
+          "-3": "no coverage",
+          "0": "no positive estimated size"
+        },
+        "flag_source": "https://www.nssl.noaa.gov/projects/mrms/operational/tables.php",
+        "source_sha256": "3646541021263d70a2e095befe20c9fa99ab8716cdd66d2def26e4efe9719f7f",
+        "output_sha256": "387521866a64ad93edf54af24d21f61f1a245c30a4ebf3f3e9417f2d0cf2c4c8"
+      },
+      {
+        "owner": "data_prep",
+        "status": "ready",
+        "canonical_units": "mm",
+        "canonical_scale": 1,
+        "canonical_offset": 0,
+        "event_utc_date": "2025-03-19",
+        "window_end_utc": "2025-03-20T00:00:00+00:00",
+        "product": "MESHMax1440min",
+        "event_reports": [
+          {
+            "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv",
+            "csv_row": 16630,
+            "report_time_utc": "2025-03-19T09:39:00+00:00",
+            "report_end_time_utc": "2025-03-19T09:39:00+00:00",
+            "latitude": 42.03,
+            "longitude": -93.61,
+            "event_id": "1244430",
+            "begin_date_time_local": "3/19/2025 3:39",
+            "cz_timezone": "CST-6",
+            "coordinate_basis": "BEGIN_LAT/BEGIN_LON"
+          },
+          {
+            "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv",
+            "csv_row": 16631,
+            "report_time_utc": "2025-03-19T09:39:00+00:00",
+            "report_end_time_utc": "2025-03-19T09:39:00+00:00",
+            "latitude": 42.01,
+            "longitude": -93.62,
+            "event_id": "1244432",
+            "begin_date_time_local": "3/19/2025 3:39",
+            "cz_timezone": "CST-6",
+            "coordinate_basis": "BEGIN_LAT/BEGIN_LON"
+          }
+        ],
+        "flag_definitions": {
+          "-1": "missing",
+          "-3": "no coverage",
+          "0": "no positive estimated size"
+        },
+        "flag_source": "https://www.nssl.noaa.gov/projects/mrms/operational/tables.php",
+        "source_sha256": "baa24b0faf712bf790dc57c1d780166c62c65574843f4b7ad6c5da246750f939",
+        "output_sha256": "b8ddf3b1b90096865e5074dc6d374f8a67cb1d8c78312c8898cbbe38f6d3629c"
+      },
+      {
+        "owner": "data_prep",
+        "status": "needs_review",
+        "event_utc_date": "2025-04-23",
+        "reason": "Exact event raster not successfully prepared"
+      },
+      {
+        "owner": "data_prep",
+        "status": "needs_review",
+        "event_utc_date": "2025-05-19",
+        "reason": "Exact event raster not successfully prepared"
+      },
+      {
+        "owner": "data_prep",
+        "status": "needs_review",
+        "event_utc_date": "2025-06-20",
+        "reason": "Exact event raster not successfully prepared"
+      }
+    ],
+    "local_report_files": [
+      {
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv",
+        "sha256": "72681edccc83578c993b821066d8ef4ad2fe21cdc4e2118581806b7ec7cc46db",
+        "schema": "NCEI StormEvents details",
+        "date_fields": [
+          "BEGIN_DATE_TIME",
+          "END_DATE_TIME"
+        ],
+        "coordinate_fields": [
+          "BEGIN_LAT",
+          "BEGIN_LON"
+        ],
+        "time_zone_basis": "CZ_TIMEZONE fixed UTC offset; no daylight-saving inference",
+        "metadata_source": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/Storm-Data-Bulk-csv-Format.pdf",
+        "spatial_rule": "Event beginning point intersects AOI; county labels and inferred tracks are not used",
+        "hail_rows": 9238,
+        "invalid_hail_coordinates": 0,
+        "invalid_hail_dates": 0,
+        "aoi_hail_rows": 15
+      }
+    ],
+    "interpretation": "No local reports is not proof of no hail. Event dates come exclusively from local report contents."
+  }
+}

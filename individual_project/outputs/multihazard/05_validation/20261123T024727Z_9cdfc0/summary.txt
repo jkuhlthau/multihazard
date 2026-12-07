@@ -1,0 +1,26 @@
+AGENT 5 VALIDATION: INCOMPLETE
+Example only: False
+AOI: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\Data\AreaofInterest\area_of_interest.shp
+Risk run: 20261123T024035Z_c4bc07
+
+PASS | risk_aoi_matches_configuration | Actual geometry comparison, not AOI name
+PASS | exposure_aoi_matches_configuration | Actual geometry comparison, not AOI name
+PASS | risk_to_exposure_hash | Explicit Agent 4 lineage and content hash
+PASS | preparation_aoi_matches_configuration | Actual geometry comparison, not AOI name
+PASS | exposure_to_preparation_hash | Explicit Agent 2 lineage
+PASS | crop_geometries_inside_aoi | Known crop footprints must stay in configured AOI
+PASS | exposure_percentage_denominators | Checked both stated AOI crop-type and all-crop denominators
+PASS | coverage_FEMA_SFHA | Coverage checked independently by crop and period; repeated row acres are not a unique seasonal total.
+WARNING | coverage_USDM | Coverage checked independently by crop and period; repeated row acres are not a unique seasonal total.
+PASS | coverage_heat | Coverage checked independently by crop and period; repeated row acres are not a unique seasonal total.
+WARNING | unavailable_flood_depth | Depth units, background/scenario definitions and exposure measure unresolved; calculation not enabled.
+WARNING | unavailable_hail | Requires AOI-specific local-report discovery, verified event MESH and resolved background/threshold definitions; calculation not enabled.
+PASS | soil_aoi_matches_configuration | Actual geometry comparison, not AOI name
+WARNING | coverage_soil_drclassdcd | Soil geometry is not sufficient; individual property ratings checked.
+WARNING | coverage_soil_aws0100wta | Soil geometry is not sufficient; individual property ratings checked.
+PASS | risk_acres_reconcile_upstream | Audit retains every exposure record even when main report condenses N/A.
+PASS | geographic_benchmarks_and_value_reconciliation | Verified actual geography portions, year/product/practice/period, matching units, valued/unvalued acres and partial-total labels.
+NOT CHECKED | actual_benchmark_values | No compatible yield/price pair in this run. Missing inputs were not replaced with zero.
+PASS | heat_na_has_valid_zero_evidence | N/A requires valid temperature coverage and no exceedances.
+PASS | internal_gis_spot_recalculation | Same software/source lineage; not independent GIS evidence.
+NOT CHECKED | independent_gis_spot_check | No matching independent GIS export with AOI geometry, run IDs, crop/scenario identifiers, method and acreage. Older Insurance verification is not a matching independent result.

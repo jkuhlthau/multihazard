@@ -1,0 +1,76 @@
+{
+  "crop_year": 2025,
+  "input_root": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T220917Z_c823fd\\inputs",
+  "aoi": "small.gpkg",
+  "analysis_crs": "EPSG:5070",
+  "hail_reports": {
+    "patterns": [
+      "StormEvents_details_example.csv"
+    ],
+    "timezone": "from_CZ_TIMEZONE"
+  },
+  "output_root": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T220917Z_c823fd\\small\\outputs",
+  "datasets": [
+    {
+      "id": "crops",
+      "kind": "raster",
+      "pattern": "crops.tif",
+      "metadata": "metadata.xml"
+    },
+    {
+      "id": "flood_depth",
+      "kind": "raster",
+      "pattern": "depth.tif",
+      "depth_unit_metadata": {
+        "units": "ft",
+        "basis": "SYNTHETIC fixture depths in feet; known identity encoding",
+        "encoding_status": "SYNTHETIC identity scale verified",
+        "source_url": "SYNTHETIC EXAMPLE ONLY"
+      },
+      "depth_encoding": {
+        "reviewed": true,
+        "source_sha256": "bb2946e47cac4ce6f29f98a2b12d58cf6a91c5d3f217a1df86a3cc1c7d340020",
+        "raw_scale": 1,
+        "raw_offset": 0,
+        "physical_units": "ft",
+        "evidence": "SYNTHETIC fixture creation: explicitly written physical feet",
+        "background_definition": "Zero means zero modeled depth; source mask means unknown",
+        "scenario": "SYNTHETIC 1pct flood scenario",
+        "zero_is_valid": true,
+        "missing_raw_values": []
+      }
+    },
+    {
+      "id": "fema",
+      "kind": "vector",
+      "pattern": "fema.gpkg"
+    },
+    {
+      "id": "counties",
+      "kind": "vector",
+      "pattern": "counties.gpkg"
+    },
+    {
+      "id": "heat",
+      "kind": "netcdf",
+      "pattern": "heat.nc"
+    },
+    {
+      "id": "drought",
+      "kind": "vector",
+      "pattern": "USDM_*/*.shp"
+    },
+    {
+      "id": "hail",
+      "kind": "raster",
+      "pattern": "*.grib2"
+    },
+    {
+      "id": "gnatsgo",
+      "kind": "soil_mapunits",
+      "pattern": "soil.tif",
+      "attribute_database": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T220917Z_c823fd\\inputs\\soil.sqlite",
+      "crop_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T220917Z_c823fd\\small\\old_run_that_does_not_exist\\handoff.json"
+    }
+  ]
+}

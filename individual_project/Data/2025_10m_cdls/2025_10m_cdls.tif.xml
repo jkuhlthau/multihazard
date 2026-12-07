@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="en"><Esri><CreaDate>20260224</CreaDate><CreaTime>15042000</CreaTime><ArcGISFormat>1.0</ArcGISFormat><SyncOnce>TRUE</SyncOnce><DataProperties><lineage><Process ToolSource="c:\program files\arcgis\pro\Resources\ArcToolbox\toolboxes\Data Management Tools.tbx\BuildPyramids" Date="20260224" Time="150420">BuildPyramids T:Scenes\CDL_archive\National_Mosaics\2025\10m_TIF\2025_10m_cdls.tif -1 NONE NEAREST LZ77 75 OVERWRITE</Process></lineage></DataProperties></Esri></metadata>

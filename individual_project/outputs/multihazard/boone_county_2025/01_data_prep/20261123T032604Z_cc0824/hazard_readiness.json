@@ -1,0 +1,146 @@
+{
+  "flood_depth": [
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+    },
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+    },
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+    },
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+    },
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+    },
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+    },
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+    },
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+    },
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+    }
+  ],
+  "hail": {
+    "owner": "data_prep",
+    "status": "ready",
+    "events": [
+      {
+        "owner": "data_prep",
+        "status": "ready",
+        "canonical_units": "mm",
+        "canonical_scale": 1,
+        "canonical_offset": 0,
+        "event_utc_date": "2025-03-14",
+        "window_end_utc": "2025-03-15T00:00:00+00:00",
+        "product": "MESHMax1440min",
+        "event_reports": [
+          {
+            "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv",
+            "csv_row": 15509,
+            "report_time_utc": "2025-03-14T22:45:00+00:00",
+            "report_end_time_utc": "2025-03-14T22:45:00+00:00",
+            "latitude": 42.12,
+            "longitude": -93.71,
+            "event_id": "1248475",
+            "begin_date_time_local": "3/14/2025 16:45",
+            "cz_timezone": "CST-6",
+            "coordinate_basis": "BEGIN_LAT/BEGIN_LON"
+          }
+        ],
+        "flag_definitions": {
+          "-1": "missing",
+          "-3": "no coverage",
+          "0": "no positive estimated size"
+        },
+        "flag_source": "https://www.nssl.noaa.gov/projects/mrms/operational/tables.php",
+        "source_sha256": "3646541021263d70a2e095befe20c9fa99ab8716cdd66d2def26e4efe9719f7f",
+        "output_sha256": "406cddb8389f3fdb2c62b76850189ee83ae2e0c559295af6bbe38e59fc76f612"
+      }
+    ],
+    "local_report_files": [
+      {
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv",
+        "sha256": "72681edccc83578c993b821066d8ef4ad2fe21cdc4e2118581806b7ec7cc46db",
+        "schema": "NCEI StormEvents details",
+        "date_fields": [
+          "BEGIN_DATE_TIME",
+          "END_DATE_TIME"
+        ],
+        "coordinate_fields": [
+          "BEGIN_LAT",
+          "BEGIN_LON"
+        ],
+        "time_zone_basis": "CZ_TIMEZONE fixed UTC offset; no daylight-saving inference",
+        "metadata_source": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/Storm-Data-Bulk-csv-Format.pdf",
+        "spatial_rule": "Event beginning point intersects AOI; county labels and inferred tracks are not used",
+        "hail_rows": 9238,
+        "invalid_hail_coordinates": 0,
+        "invalid_hail_dates": 0,
+        "aoi_hail_rows": 1
+      }
+    ],
+    "interpretation": "No local reports is not proof of no hail. Event dates come exclusively from local report contents."
+  }
+}

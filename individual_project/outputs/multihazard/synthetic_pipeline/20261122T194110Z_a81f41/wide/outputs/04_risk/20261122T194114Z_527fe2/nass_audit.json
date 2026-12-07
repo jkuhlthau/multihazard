@@ -1,0 +1,174 @@
+{
+  "e4cbcebcdf0d5262d246303c9813a7ca929e7f6d54280faadee0fa5d66269650": {
+    "endpoint": "https://quickstats.nass.usda.gov/api/api_GET/",
+    "query": {
+      "year": "2025",
+      "source_desc": "SURVEY",
+      "sector_desc": "CROPS",
+      "commodity_desc": "SOYBEANS",
+      "class_desc": "ALL CLASSES",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+      "domain_desc": "TOTAL",
+      "domaincat_desc": "NOT SPECIFIED",
+      "freq_desc": "ANNUAL",
+      "state_ansi": "19",
+      "agg_level_desc": "STATE",
+      "statisticcat_desc": "YIELD",
+      "unit_desc": "BU / ACRE",
+      "reference_period_desc": "YEAR"
+    },
+    "data": [
+      {
+        "year": "2025",
+        "source_desc": "SURVEY",
+        "sector_desc": "CROPS",
+        "commodity_desc": "SOYBEANS",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+        "domain_desc": "TOTAL",
+        "domaincat_desc": "NOT SPECIFIED",
+        "freq_desc": "ANNUAL",
+        "state_ansi": "19",
+        "agg_level_desc": "STATE",
+        "statisticcat_desc": "YIELD",
+        "unit_desc": "BU / ACRE",
+        "reference_period_desc": "YEAR",
+        "short_desc": "SYNTHETIC EXAMPLE ONLY",
+        "Value": "50"
+      }
+    ],
+    "error": null,
+    "retrieved_at_utc": "2026-11-22T19:41:14.013273+00:00"
+  },
+  "d7cac1f7255caf86554c118e28cb7e8c1fe5b66ce2a09180e3ba401b7a3ec913": {
+    "endpoint": "https://quickstats.nass.usda.gov/api/api_GET/",
+    "query": {
+      "year": "2025",
+      "source_desc": "SURVEY",
+      "sector_desc": "CROPS",
+      "commodity_desc": "SOYBEANS",
+      "class_desc": "ALL CLASSES",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+      "domain_desc": "TOTAL",
+      "domaincat_desc": "NOT SPECIFIED",
+      "freq_desc": "ANNUAL",
+      "state_ansi": "19",
+      "statisticcat_desc": "PRICE RECEIVED",
+      "unit_desc": "$ / BU",
+      "reference_period_desc": "MARKETING YEAR",
+      "agg_level_desc": "STATE"
+    },
+    "data": [
+      {
+        "year": "2025",
+        "source_desc": "SURVEY",
+        "sector_desc": "CROPS",
+        "commodity_desc": "SOYBEANS",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+        "domain_desc": "TOTAL",
+        "domaincat_desc": "NOT SPECIFIED",
+        "freq_desc": "ANNUAL",
+        "state_ansi": "19",
+        "statisticcat_desc": "PRICE RECEIVED",
+        "unit_desc": "$ / BU",
+        "reference_period_desc": "MARKETING YEAR",
+        "agg_level_desc": "STATE",
+        "short_desc": "SYNTHETIC EXAMPLE ONLY",
+        "Value": "10"
+      }
+    ],
+    "error": null,
+    "retrieved_at_utc": "2026-11-22T19:41:14.016273+00:00"
+  },
+  "128b3ef7d656172cc8a688b485462a4c0973d573eb90526f786e067873212c71": {
+    "endpoint": "https://quickstats.nass.usda.gov/api/api_GET/",
+    "query": {
+      "year": "2025",
+      "source_desc": "SURVEY",
+      "sector_desc": "CROPS",
+      "commodity_desc": "WHEAT",
+      "class_desc": "WINTER",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+      "domain_desc": "TOTAL",
+      "domaincat_desc": "NOT SPECIFIED",
+      "freq_desc": "ANNUAL",
+      "state_ansi": "20",
+      "agg_level_desc": "STATE",
+      "statisticcat_desc": "YIELD",
+      "unit_desc": "BU / ACRE",
+      "reference_period_desc": "YEAR"
+    },
+    "data": [
+      {
+        "year": "2025",
+        "source_desc": "SURVEY",
+        "sector_desc": "CROPS",
+        "commodity_desc": "WHEAT",
+        "class_desc": "WINTER",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+        "domain_desc": "TOTAL",
+        "domaincat_desc": "NOT SPECIFIED",
+        "freq_desc": "ANNUAL",
+        "state_ansi": "20",
+        "agg_level_desc": "STATE",
+        "statisticcat_desc": "YIELD",
+        "unit_desc": "BU / ACRE",
+        "reference_period_desc": "YEAR",
+        "short_desc": "SYNTHETIC EXAMPLE ONLY",
+        "Value": "50"
+      }
+    ],
+    "error": null,
+    "retrieved_at_utc": "2026-11-22T19:41:14.036300+00:00"
+  },
+  "e413168c588f98dbd6f2a0fe641f8d26bc7208293ba7cef4db677737d40fd82d": {
+    "endpoint": "https://quickstats.nass.usda.gov/api/api_GET/",
+    "query": {
+      "year": "2025",
+      "source_desc": "SURVEY",
+      "sector_desc": "CROPS",
+      "commodity_desc": "WHEAT",
+      "class_desc": "WINTER",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+      "domain_desc": "TOTAL",
+      "domaincat_desc": "NOT SPECIFIED",
+      "freq_desc": "ANNUAL",
+      "state_ansi": "20",
+      "statisticcat_desc": "PRICE RECEIVED",
+      "unit_desc": "$ / BU",
+      "reference_period_desc": "MARKETING YEAR",
+      "agg_level_desc": "STATE"
+    },
+    "data": [
+      {
+        "year": "2025",
+        "source_desc": "SURVEY",
+        "sector_desc": "CROPS",
+        "commodity_desc": "WHEAT",
+        "class_desc": "WINTER",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+        "domain_desc": "TOTAL",
+        "domaincat_desc": "NOT SPECIFIED",
+        "freq_desc": "ANNUAL",
+        "state_ansi": "20",
+        "statisticcat_desc": "PRICE RECEIVED",
+        "unit_desc": "$ / BU",
+        "reference_period_desc": "MARKETING YEAR",
+        "agg_level_desc": "STATE",
+        "short_desc": "SYNTHETIC EXAMPLE ONLY",
+        "Value": "10"
+      }
+    ],
+    "error": null,
+    "retrieved_at_utc": "2026-11-22T19:41:14.037818+00:00"
+  }
+}

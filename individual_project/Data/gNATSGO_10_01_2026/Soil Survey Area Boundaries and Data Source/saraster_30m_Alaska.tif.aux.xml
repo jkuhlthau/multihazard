@@ -1,0 +1,581 @@
+<PAMDataset>
+  <Metadata domain="Esri"><MDI key="PyramidResamplingType">NEAREST</MDI></Metadata><PAMRasterBand band="1">
+    <Histograms>
+      <HistItem>
+        <HistMin>10192</HistMin>
+        <HistMax>128778</HistMax>
+        <BucketCount>256</BucketCount>
+        <IncludeOutOfRange>0</IncludeOutOfRange>
+        <Approximate>0</Approximate>
+        <HistCounts>196545881|0|0|0|0|0|0|0|0|0|0|43926720|2150047|0|0|0|0|2207391|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|900987|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|11337915|0|0|0|0|0|0|0|0|0|0|332142|0|0|0|0|0|29868323|0|26158473|0|0|42461321|0|0|0|0|0|0|0|0|0|0|0|6613935|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|7149400|0|0|0|0|0|0|0|0|66472773|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|1555057|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|1394170271|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0</HistCounts>
+      </HistItem>
+    </Histograms>
+    <GDALRasterAttributeTable tableType="thematic">
+      <FieldDefn index="0">
+        <Name>Value</Name>
+        <Type typeAsString="Integer">0</Type>
+        <Usage usageAsString="MinMax">5</Usage>
+      </FieldDefn>
+      <FieldDefn index="1">
+        <Name>Count</Name>
+        <Type typeAsString="Real">1</Type>
+        <Usage usageAsString="PixelCount">1</Usage>
+      </FieldDefn>
+      <Row index="0">
+        <F>10192</F>
+        <F>8143993</F>
+      </Row>
+      <Row index="1">
+        <F>10193</F>
+        <F>1187082</F>
+      </Row>
+      <Row index="2">
+        <F>10194</F>
+        <F>1997307</F>
+      </Row>
+      <Row index="3">
+        <F>10198</F>
+        <F>2736569</F>
+      </Row>
+      <Row index="4">
+        <F>10200</F>
+        <F>390608</F>
+      </Row>
+      <Row index="5">
+        <F>10203</F>
+        <F>2665952</F>
+      </Row>
+      <Row index="6">
+        <F>10207</F>
+        <F>15117076</F>
+      </Row>
+      <Row index="7">
+        <F>10208</F>
+        <F>1551670</F>
+      </Row>
+      <Row index="8">
+        <F>10209</F>
+        <F>731065</F>
+      </Row>
+      <Row index="9">
+        <F>10210</F>
+        <F>1717398</F>
+      </Row>
+      <Row index="10">
+        <F>10211</F>
+        <F>7207468</F>
+      </Row>
+      <Row index="11">
+        <F>10212</F>
+        <F>2248955</F>
+      </Row>
+      <Row index="12">
+        <F>10213</F>
+        <F>38998379</F>
+      </Row>
+      <Row index="13">
+        <F>10214</F>
+        <F>24692990</F>
+      </Row>
+      <Row index="14">
+        <F>10215</F>
+        <F>46346384</F>
+      </Row>
+      <Row index="15">
+        <F>10219</F>
+        <F>413651</F>
+      </Row>
+      <Row index="16">
+        <F>10220</F>
+        <F>5478644</F>
+      </Row>
+      <Row index="17">
+        <F>10221</F>
+        <F>27109536</F>
+      </Row>
+      <Row index="18">
+        <F>10222</F>
+        <F>4189685</F>
+      </Row>
+      <Row index="19">
+        <F>10223</F>
+        <F>717041</F>
+      </Row>
+      <Row index="20">
+        <F>10245</F>
+        <F>2904428</F>
+      </Row>
+      <Row index="21">
+        <F>15608</F>
+        <F>43926720</F>
+      </Row>
+      <Row index="22">
+        <F>16099</F>
+        <F>2150047</F>
+      </Row>
+      <Row index="23">
+        <F>18373</F>
+        <F>1879279</F>
+      </Row>
+      <Row index="24">
+        <F>18395</F>
+        <F>213276</F>
+      </Row>
+      <Row index="25">
+        <F>18495</F>
+        <F>114836</F>
+      </Row>
+      <Row index="26">
+        <F>28768</F>
+        <F>900987</F>
+      </Row>
+      <Row index="27">
+        <F>39527</F>
+        <F>11337915</F>
+      </Row>
+      <Row index="28">
+        <F>44481</F>
+        <F>332142</F>
+      </Row>
+      <Row index="29">
+        <F>47576</F>
+        <F>29868323</F>
+      </Row>
+      <Row index="30">
+        <F>48577</F>
+        <F>15013736</F>
+      </Row>
+      <Row index="31">
+        <F>48580</F>
+        <F>11144737</F>
+      </Row>
+      <Row index="32">
+        <F>49776</F>
+        <F>42461321</F>
+      </Row>
+      <Row index="33">
+        <F>55579</F>
+        <F>6613935</F>
+      </Row>
+      <Row index="34">
+        <F>68876</F>
+        <F>7149400</F>
+      </Row>
+      <Row index="35">
+        <F>72878</F>
+        <F>35533027</F>
+      </Row>
+      <Row index="36">
+        <F>72880</F>
+        <F>1734482</F>
+      </Row>
+      <Row index="37">
+        <F>72881</F>
+        <F>29205264</F>
+      </Row>
+      <Row index="38">
+        <F>83076</F>
+        <F>1555057</F>
+      </Row>
+      <Row index="39">
+        <F>93776</F>
+        <F>1294826</F>
+      </Row>
+      <Row index="40">
+        <F>93777</F>
+        <F>28217646</F>
+      </Row>
+      <Row index="41">
+        <F>93778</F>
+        <F>45981751</F>
+      </Row>
+      <Row index="42">
+        <F>93779</F>
+        <F>8520353</F>
+      </Row>
+      <Row index="43">
+        <F>93780</F>
+        <F>10444051</F>
+      </Row>
+      <Row index="44">
+        <F>93781</F>
+        <F>14036044</F>
+      </Row>
+      <Row index="45">
+        <F>93782</F>
+        <F>4044439</F>
+      </Row>
+      <Row index="46">
+        <F>93783</F>
+        <F>35679202</F>
+      </Row>
+      <Row index="47">
+        <F>93784</F>
+        <F>1597098</F>
+      </Row>
+      <Row index="48">
+        <F>93785</F>
+        <F>1111688</F>
+      </Row>
+      <Row index="49">
+        <F>93786</F>
+        <F>1564075</F>
+      </Row>
+      <Row index="50">
+        <F>93787</F>
+        <F>749206</F>
+      </Row>
+      <Row index="51">
+        <F>93788</F>
+        <F>28919716</F>
+      </Row>
+      <Row index="52">
+        <F>93789</F>
+        <F>815389</F>
+      </Row>
+      <Row index="53">
+        <F>93790</F>
+        <F>9676054</F>
+      </Row>
+      <Row index="54">
+        <F>93791</F>
+        <F>439318</F>
+      </Row>
+      <Row index="55">
+        <F>93792</F>
+        <F>946847</F>
+      </Row>
+      <Row index="56">
+        <F>93793</F>
+        <F>139802</F>
+      </Row>
+      <Row index="57">
+        <F>93794</F>
+        <F>56862569</F>
+      </Row>
+      <Row index="58">
+        <F>93795</F>
+        <F>1364893</F>
+      </Row>
+      <Row index="59">
+        <F>93796</F>
+        <F>5002787</F>
+      </Row>
+      <Row index="60">
+        <F>93797</F>
+        <F>8444263</F>
+      </Row>
+      <Row index="61">
+        <F>93798</F>
+        <F>1800104</F>
+      </Row>
+      <Row index="62">
+        <F>93799</F>
+        <F>14844684</F>
+      </Row>
+      <Row index="63">
+        <F>93800</F>
+        <F>10504214</F>
+      </Row>
+      <Row index="64">
+        <F>93801</F>
+        <F>15972495</F>
+      </Row>
+      <Row index="65">
+        <F>93802</F>
+        <F>30683245</F>
+      </Row>
+      <Row index="66">
+        <F>93803</F>
+        <F>8342635</F>
+      </Row>
+      <Row index="67">
+        <F>93804</F>
+        <F>4569468</F>
+      </Row>
+      <Row index="68">
+        <F>93805</F>
+        <F>9379112</F>
+      </Row>
+      <Row index="69">
+        <F>93806</F>
+        <F>13980843</F>
+      </Row>
+      <Row index="70">
+        <F>93807</F>
+        <F>15553206</F>
+      </Row>
+      <Row index="71">
+        <F>93808</F>
+        <F>25172972</F>
+      </Row>
+      <Row index="72">
+        <F>93809</F>
+        <F>53013432</F>
+      </Row>
+      <Row index="73">
+        <F>93810</F>
+        <F>19202518</F>
+      </Row>
+      <Row index="74">
+        <F>93811</F>
+        <F>6777201</F>
+      </Row>
+      <Row index="75">
+        <F>93812</F>
+        <F>3549853</F>
+      </Row>
+      <Row index="76">
+        <F>93813</F>
+        <F>31115587</F>
+      </Row>
+      <Row index="77">
+        <F>93814</F>
+        <F>15567178</F>
+      </Row>
+      <Row index="78">
+        <F>93815</F>
+        <F>37411164</F>
+      </Row>
+      <Row index="79">
+        <F>93816</F>
+        <F>37092618</F>
+      </Row>
+      <Row index="80">
+        <F>93817</F>
+        <F>17518960</F>
+      </Row>
+      <Row index="81">
+        <F>93818</F>
+        <F>29793297</F>
+      </Row>
+      <Row index="82">
+        <F>93819</F>
+        <F>30248583</F>
+      </Row>
+      <Row index="83">
+        <F>93820</F>
+        <F>32475848</F>
+      </Row>
+      <Row index="84">
+        <F>93821</F>
+        <F>8557221</F>
+      </Row>
+      <Row index="85">
+        <F>93822</F>
+        <F>22178924</F>
+      </Row>
+      <Row index="86">
+        <F>93823</F>
+        <F>13370857</F>
+      </Row>
+      <Row index="87">
+        <F>93824</F>
+        <F>10048990</F>
+      </Row>
+      <Row index="88">
+        <F>93825</F>
+        <F>7357971</F>
+      </Row>
+      <Row index="89">
+        <F>93826</F>
+        <F>13042352</F>
+      </Row>
+      <Row index="90">
+        <F>93827</F>
+        <F>10344400</F>
+      </Row>
+      <Row index="91">
+        <F>93828</F>
+        <F>18192077</F>
+      </Row>
+      <Row index="92">
+        <F>93829</F>
+        <F>9394279</F>
+      </Row>
+      <Row index="93">
+        <F>93830</F>
+        <F>14630535</F>
+      </Row>
+      <Row index="94">
+        <F>93831</F>
+        <F>15543529</F>
+      </Row>
+      <Row index="95">
+        <F>93832</F>
+        <F>651636</F>
+      </Row>
+      <Row index="96">
+        <F>93833</F>
+        <F>9414450</F>
+      </Row>
+      <Row index="97">
+        <F>93834</F>
+        <F>7735324</F>
+      </Row>
+      <Row index="98">
+        <F>93835</F>
+        <F>6413464</F>
+      </Row>
+      <Row index="99">
+        <F>93836</F>
+        <F>44156795</F>
+      </Row>
+      <Row index="100">
+        <F>93837</F>
+        <F>1431907</F>
+      </Row>
+      <Row index="101">
+        <F>93838</F>
+        <F>9918360</F>
+      </Row>
+      <Row index="102">
+        <F>93839</F>
+        <F>20289958</F>
+      </Row>
+      <Row index="103">
+        <F>93840</F>
+        <F>12902295</F>
+      </Row>
+      <Row index="104">
+        <F>93841</F>
+        <F>9328792</F>
+      </Row>
+      <Row index="105">
+        <F>93842</F>
+        <F>38094352</F>
+      </Row>
+      <Row index="106">
+        <F>93843</F>
+        <F>16055016</F>
+      </Row>
+      <Row index="107">
+        <F>93844</F>
+        <F>19178544</F>
+      </Row>
+      <Row index="108">
+        <F>93845</F>
+        <F>20242421</F>
+      </Row>
+      <Row index="109">
+        <F>93846</F>
+        <F>3385470</F>
+      </Row>
+      <Row index="110">
+        <F>93847</F>
+        <F>26719892</F>
+      </Row>
+      <Row index="111">
+        <F>93848</F>
+        <F>32065916</F>
+      </Row>
+      <Row index="112">
+        <F>93849</F>
+        <F>11658606</F>
+      </Row>
+      <Row index="113">
+        <F>93850</F>
+        <F>7832804</F>
+      </Row>
+      <Row index="114">
+        <F>93851</F>
+        <F>15197768</F>
+      </Row>
+      <Row index="115">
+        <F>93852</F>
+        <F>59293258</F>
+      </Row>
+      <Row index="116">
+        <F>93853</F>
+        <F>19892780</F>
+      </Row>
+      <Row index="117">
+        <F>93854</F>
+        <F>11059787</F>
+      </Row>
+      <Row index="118">
+        <F>93855</F>
+        <F>28502172</F>
+      </Row>
+      <Row index="119">
+        <F>93856</F>
+        <F>22400769</F>
+      </Row>
+      <Row index="120">
+        <F>93857</F>
+        <F>12357999</F>
+      </Row>
+      <Row index="121">
+        <F>93858</F>
+        <F>7800282</F>
+      </Row>
+      <Row index="122">
+        <F>93859</F>
+        <F>4928140</F>
+      </Row>
+      <Row index="123">
+        <F>93860</F>
+        <F>13232080</F>
+      </Row>
+      <Row index="124">
+        <F>93861</F>
+        <F>7994578</F>
+      </Row>
+      <Row index="125">
+        <F>93862</F>
+        <F>226065</F>
+      </Row>
+      <Row index="126">
+        <F>93863</F>
+        <F>275642</F>
+      </Row>
+      <Row index="127">
+        <F>93864</F>
+        <F>533004</F>
+      </Row>
+      <Row index="128">
+        <F>93865</F>
+        <F>954744</F>
+      </Row>
+      <Row index="129">
+        <F>93866</F>
+        <F>3419262</F>
+      </Row>
+      <Row index="130">
+        <F>93867</F>
+        <F>1054892</F>
+      </Row>
+      <Row index="131">
+        <F>93868</F>
+        <F>301628</F>
+      </Row>
+      <Row index="132">
+        <F>93869</F>
+        <F>744363</F>
+      </Row>
+      <Row index="133">
+        <F>93870</F>
+        <F>4201004</F>
+      </Row>
+      <Row index="134">
+        <F>93871</F>
+        <F>2549843</F>
+      </Row>
+      <Row index="135">
+        <F>93872</F>
+        <F>6691840</F>
+      </Row>
+      <Row index="136">
+        <F>128778</F>
+        <F>23463034</F>
+      </Row>
+    </GDALRasterAttributeTable>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">10192</MDI>
+      <MDI key="STATISTICS_MAXIMUM">128778</MDI>
+      <MDI key="STATISTICS_MEAN">79620.325417585</MDI>
+      <MDI key="STATISTICS_STDDEV">29402.97725862</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">23.04</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

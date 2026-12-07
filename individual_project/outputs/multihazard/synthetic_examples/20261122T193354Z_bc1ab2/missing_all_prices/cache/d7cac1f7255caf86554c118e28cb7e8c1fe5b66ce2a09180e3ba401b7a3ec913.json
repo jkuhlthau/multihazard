@@ -1,0 +1,25 @@
+{
+  "data": [
+    {
+      "year": "2025",
+      "source_desc": "SURVEY",
+      "sector_desc": "CROPS",
+      "commodity_desc": "SOYBEANS",
+      "class_desc": "ALL CLASSES",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+      "domain_desc": "TOTAL",
+      "domaincat_desc": "NOT SPECIFIED",
+      "freq_desc": "ANNUAL",
+      "state_ansi": "19",
+      "statisticcat_desc": "PRICE RECEIVED",
+      "unit_desc": "$ / BU",
+      "reference_period_desc": "MARKETING YEAR",
+      "agg_level_desc": "STATE",
+      "short_desc": "SYNTHETIC EXAMPLE ONLY: PRICE RECEIVED",
+      "Value": "(D)"
+    }
+  ],
+  "error": null,
+  "retrieved_at_utc": "2026-11-22T19:33:55.304635+00:00"
+}

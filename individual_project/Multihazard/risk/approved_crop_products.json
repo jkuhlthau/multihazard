@@ -1,0 +1,40 @@
+{
+  "1": {
+    "crop_label": "Corn",
+    "commodity_desc": "CORN",
+    "class_desc": "ALL CLASSES",
+    "util_practice_desc": "GRAIN",
+    "production_unit": "BU",
+    "match_evidence": "User confirmed that CDL crop ID 1 (Corn) should be valued as corn for grain. USDA NASS reports grain in bushels and publishes separate silage estimates."
+  },
+  "4": {
+    "crop_label": "Sorghum",
+    "commodity_desc": "SORGHUM",
+    "class_desc": "ALL CLASSES",
+    "util_practice_desc": "GRAIN",
+    "production_unit": "BU",
+    "price_per_cwt": true,
+    "match_evidence": "User confirmed grain. Quick Stats reports sorghum-grain yield in BU / ACRE and marketing-year price in $ / CWT. USDA ERS documents 56 lb per bushel."
+  },
+  "36": {
+    "crop_label": "Alfalfa",
+    "unavailable_reason": "No compatible grain product for this crop. User requested unknown when a grain benchmark is unavailable."
+  },
+  "42": {
+    "crop_label": "Dry Beans",
+    "commodity_desc": "BEANS",
+    "class_desc": "DRY EDIBLE, (EXCL CHICKPEAS)",
+    "util_practice_desc": "ALL UTILIZATION PRACTICES",
+    "production_unit": "LB",
+    "price_per_cwt": true,
+    "match_evidence": "User confirmed grain. The 2025 CDL lists Dry Beans separately from Chick Peas. Use USDA dry edible beans excluding chickpeas, with yield in LB / ACRE and marketing-year price in $ / CWT."
+  },
+  "59": {
+    "crop_label": "Sod/Grass Seed",
+    "unavailable_reason": "No compatible grain product for this crop. User requested unknown when a grain benchmark is unavailable."
+  },
+  "205": {
+    "crop_label": "Triticale",
+    "unavailable_reason": "User confirmed grain. No compatible published triticale grain yield and price pair was verified in Quick Stats for the current run."
+  }
+}

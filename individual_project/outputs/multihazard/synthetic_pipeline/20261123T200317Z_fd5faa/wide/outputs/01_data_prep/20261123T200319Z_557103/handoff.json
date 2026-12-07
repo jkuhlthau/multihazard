@@ -1,0 +1,256 @@
+{
+  "agent": "data_prep",
+  "execution": "Sequential; no downstream agents executed",
+  "tool_sha256": "799344f270fb8cc7b8583c64b0f2536dc597cd8e0362de6077702b38d4ae3fed",
+  "package_versions": {
+    "rasterio": "1.5.1",
+    "geopandas": "1.1.4",
+    "pyogrio": "0.13.0",
+    "xarray": "2026.9.0",
+    "rioxarray": "0.23.0"
+  },
+  "crop_year": 2025,
+  "config": {
+    "crop_year": 2025,
+    "input_root": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T200317Z_fd5faa\\inputs",
+    "aoi": "wide.gpkg",
+    "analysis_crs": "EPSG:5070",
+    "hail_reports": {
+      "patterns": [
+        "StormEvents_details_example.csv"
+      ],
+      "timezone": "from_CZ_TIMEZONE"
+    },
+    "output_root": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T200317Z_fd5faa\\wide\\outputs",
+    "datasets": [
+      {
+        "id": "crops",
+        "kind": "raster",
+        "pattern": "crops.tif",
+        "metadata": "metadata.xml"
+      },
+      {
+        "id": "draft_dfirm_depth",
+        "kind": "raster",
+        "pattern": "depth.tif",
+        "depth_unit_metadata": {
+          "units": "ft",
+          "basis": "SYNTHETIC fixture depths in feet; known identity encoding",
+          "encoding_status": "SYNTHETIC identity scale verified",
+          "source_url": "SYNTHETIC EXAMPLE ONLY"
+        },
+        "depth_encoding": {
+          "reviewed": true,
+          "source_sha256": "bb2946e47cac4ce6f29f98a2b12d58cf6a91c5d3f217a1df86a3cc1c7d340020",
+          "raw_scale": 1,
+          "raw_offset": 0,
+          "physical_units": "ft",
+          "evidence": "SYNTHETIC fixture creation: explicitly written physical feet",
+          "background_definition": "Zero means zero modeled depth; source mask means unknown",
+          "scenario": "SYNTHETIC 1pct flood scenario",
+          "zero_is_valid": true,
+          "missing_raw_values": []
+        }
+      },
+      {
+        "id": "fema",
+        "kind": "vector",
+        "pattern": "fema.gpkg"
+      },
+      {
+        "id": "counties",
+        "kind": "vector",
+        "pattern": "counties.gpkg"
+      },
+      {
+        "id": "heat",
+        "kind": "netcdf",
+        "pattern": "heat.nc"
+      },
+      {
+        "id": "drought",
+        "kind": "vector",
+        "pattern": "USDM_*/*.shp"
+      },
+      {
+        "id": "hail",
+        "kind": "raster",
+        "pattern": "*.grib2"
+      },
+      {
+        "id": "gnatsgo",
+        "kind": "soil_mapunits",
+        "pattern": "soil.tif",
+        "attribute_database": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T200317Z_fd5faa\\inputs\\soil.sqlite",
+        "crop_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T200317Z_fd5faa\\wide\\outputs\\01_data_prep\\20261123T200317Z_3e3fea\\handoff.json"
+      }
+    ]
+  },
+  "aoi": {
+    "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T200317Z_fd5faa\\inputs\\wide.gpkg",
+    "crs": "EPSG:5070",
+    "geometry_sha256": "0febce43a1624816c78bf6c98d8ecc079fe736c20adb2cf9d769b622ac5f8095",
+    "selection": {
+      "layer": null,
+      "field": null,
+      "value": null
+    },
+    "repaired_geometries": 0,
+    "geodesic_area_km2": 0.24000000018258394,
+    "analysis_crs": "EPSG:5070",
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T200317Z_fd5faa\\wide\\outputs\\01_data_prep\\20261123T200319Z_557103\\aoi.gpkg"
+  },
+  "methods": {
+    "raster": "Native grids; all_touched=True; edge footprints require later exact AOI trimming",
+    "vector": "Source CRS recorded; EPSG:5070 exact geometry intersection; invalid geometry repaired",
+    "readiness": "Preparation checks only, not independent validation"
+  },
+  "records": [
+    {
+      "dataset": "gnatsgo",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T200317Z_fd5faa\\inputs\\soil.tif",
+      "issues": [
+        "Soil covariates require temporal applicability review and a sourced vulnerability model."
+      ],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 454,
+      "source_date_tokens": [],
+      "value_semantics": "categorical_identifier",
+      "value_units": "Soil map-unit identifier; not a physical soil property or vulnerability score",
+      "crs": "EPSG:5070",
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "resolution": [
+        100.0,
+        100.0
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        -343106.175954501,
+        1782131.944307074,
+        -342506.175954501,
+        1782531.944307074
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 24,
+          "source_mask_valid_cells": 24,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 0,
+          "negative_values": 0,
+          "zero_values": 0,
+          "minimum": 1.0,
+          "maximum": 2.0
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T200317Z_fd5faa\\wide\\outputs\\01_data_prep\\20261123T200319Z_557103\\gnatsgo\\000_soil.tif",
+      "soil_readiness": {
+        "status": "soil_covariates_prepared_vulnerability_model_still_required",
+        "mapunit_count": 2,
+        "missing_lookup_values": [],
+        "mapunit_lookup": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T200317Z_fd5faa\\wide\\outputs\\01_data_prep\\20261123T200319Z_557103\\gnatsgo\\mapunit_lookup.csv",
+        "mapunit_polygons": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T200317Z_fd5faa\\wide\\outputs\\01_data_prep\\20261123T200319Z_557103\\gnatsgo\\soil_mapunits.gpkg",
+        "mapunit_area_m2": 240000.0,
+        "aoi_area_m2": 240000.0,
+        "source_release_label": "inputs",
+        "release_date_statement": "SYNTHETIC soil fixture, 2025; not gNATSGO observations.",
+        "crop_year": 2025,
+        "temporal_status": "Soil-data release differs from crop year; historical applicability requires review",
+        "soil_property_status": "AOI subset joined from local muaggatt; source aggregation retained",
+        "required_for_vulnerability": [
+          "Assess temporal applicability of 2026 soil snapshot to 2025 crops",
+          "Select a sourced crop-response model before converting soil covariates to damage adjustments"
+        ],
+        "citations": {
+          "raster": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T200317Z_fd5faa\\inputs\\soil.tif",
+          "raster_attribute_table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T200317Z_fd5faa\\inputs\\soil.tif.vat.dbf",
+          "readme": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T200317Z_fd5faa\\inputs\\_ReadMe.txt",
+          "readme_sha256": "5695e0e09bc7ed787def42964e65171288a73f07cd33fd483312a5dc53012f9c",
+          "documentation_url": "https://www.nrcs.usda.gov/resources/data-and-reports/gridded-national-soil-survey-geographic-database-gnatsgo",
+          "retrieval_note": "Local supplied files reused; original download URL/time not supplied. Documentation URL is not a claimed data download.",
+          "soil_database": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T200317Z_fd5faa\\inputs\\soil.sqlite",
+          "attribute_fields": "muaggatt; definitions from mdstattabcols; survey dates from sacatalog joined through mapunit/legend"
+        },
+        "limitations": [
+          "Map units can contain multiple soil components; a raster key is not a field measurement.",
+          "Native 30 m soil information is not downscaled to the 10 m CDL grid."
+        ],
+        "crop_coverage": {
+          "crop_area_m2": 240000.0,
+          "soil_overlap_m2": 240000.0,
+          "outside_soil_footprints_m2": 0,
+          "missing_mukey_overlap_m2": 0.0
+        },
+        "crop_reference": {
+          "handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T200317Z_fd5faa\\wide\\outputs\\01_data_prep\\20261123T200317Z_3e3fea\\handoff.json",
+          "crop_layer": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T200317Z_fd5faa\\wide\\outputs\\01_data_prep\\20261123T200317Z_3e3fea\\crop_inventory\\crop_areas.gpkg"
+        },
+        "property_join": {
+          "database": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T200317Z_fd5faa\\inputs\\soil.sqlite",
+          "database_bytes": 28672,
+          "table": "muaggatt",
+          "join_key": "MUKEY",
+          "matched_mapunits": 2,
+          "missing_mapunits": [],
+          "field_missing_counts": {
+            "muname": 0,
+            "drclassdcd": 0,
+            "drclasswettest": 0,
+            "hydgrpdcd": 0,
+            "aws025wta": 0,
+            "aws050wta": 0,
+            "aws0100wta": 0,
+            "aws0150wta": 0,
+            "wtdepannmin": 0
+          },
+          "survey_dates": [
+            {
+              "areasymbol": "EXAMPLE",
+              "areaname": "SYNTHETIC",
+              "saverest": "2025-01-01",
+              "saversion": 1
+            }
+          ],
+          "aggregation": "Use the supplied muaggatt dominant-condition, wettest and weighted-average values; no custom component weighting.",
+          "categorical_warning": "Drainage/hydrologic classes are not numeric damage scores. Dual hydrologic groups retained literally.",
+          "water_storage_units": "See exact muaggatt field definitions: centimetres of water over the stated soil depth interval.",
+          "component_table": "soil_components.csv preserves component percentages and drainage/hydrologic classes for auditing mixtures."
+        }
+      },
+      "status": "needs_review"
+    }
+  ],
+  "status": "partial",
+  "hazard_readiness": {},
+  "partial_selection": [
+    "gnatsgo"
+  ],
+  "dataset_summaries": {},
+  "next_stage_authorized": false,
+  "completed_at_utc": "2026-11-23T20:03:20.049911+00:00"
+}

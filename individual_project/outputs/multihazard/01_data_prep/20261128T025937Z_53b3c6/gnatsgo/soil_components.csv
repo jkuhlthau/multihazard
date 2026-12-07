@@ -1,0 +1,572 @@
+mukey,cokey,compname,comppct_r,majcompflag,drainagecl,hydgrp
+406450,28566035,Webster,85,Yes,Poorly drained,C/D
+406450,28566036,Okoboji,5,No,Very poorly drained,C/D
+406450,28566037,Nicollet,5,No,Somewhat poorly drained,C/D
+406450,28566038,Glencoe,3,No,Very poorly drained,C/D
+406450,28566039,Canisteo,2,No,Poorly drained,C/D
+406451,28566123,Estherville,10,No,Somewhat excessively drained,A
+406451,28566124,Dickinson,5,No,Well drained,A
+406451,28566125,Wadena,85,Yes,Well drained,B
+406453,28566130,Coland,90,Yes,Poorly drained,C/D
+406453,28566131,Spillville,10,No,Somewhat poorly drained,B/D
+406454,28566021,Clarion,85,Yes,Moderately well drained,C
+406454,28566022,Nicollet,5,No,Somewhat poorly drained,C/D
+406454,28566023,Webster,5,No,Poorly drained,C/D
+406454,28566024,Storden,5,No,Well drained,B
+406458,28565977,Clarion,100,Yes,Well drained,B
+406469,28566116,Cylinder,85,Yes,Somewhat poorly drained,B/D
+406469,28566117,Biscay,10,No,Poorly drained,C/D
+406469,28566118,Biscay,5,No,Very poorly drained,C/D
+406474,28566044,Okoboji,2,No,Very poorly drained,C/D
+406474,28566045,Biscay,85,Yes,Poorly drained,C/D
+406474,28566046,Mayer,3,No,Poorly drained,B/D
+406474,28566047,Biscay,10,No,Very poorly drained,C/D
+406477,28566132,Ottosen,5,No,Somewhat poorly drained,C/D
+406477,28566133,Guckeen,90,Yes,Somewhat poorly drained,C/D
+406477,28566134,Marna,5,No,Poorly drained,C/D
+406478,28566119,Cylinder,4,No,Somewhat poorly drained,C/D
+406478,28566120,Biscay,1,No,Poorly drained,C/D
+406478,28566121,Wadena,85,Yes,Well drained,B
+406478,28566122,Estherville,10,No,Somewhat excessively drained,A
+406481,28566138,Kossuth,85,Yes,Poorly drained,C/D
+406481,28566139,Cumulic Endoaquolls,10,No,Poorly drained,C/D
+406481,28566140,Ottosen,5,No,Somewhat poorly drained,C/D
+406486,28565996,"Pits, sand and gravel",100,Yes,,
+406491,28566082,Canisteo,75,Yes,Poorly drained,C/D
+406491,28566083,Harps,5,No,Poorly drained,C/D
+406491,28566084,Okoboji,13,No,Very poorly drained,C/D
+406491,28566085,Glencoe,2,No,Very poorly drained,C/D
+406491,28566086,Webster,5,No,Poorly drained,C/D
+406494,28566141,Kamrar,5,No,Moderately well drained,D
+406494,28566142,Cumulic Hapludolls,10,No,Moderately well drained,C
+406494,28566143,Bode,85,Yes,Moderately well drained,C
+406498,28566031,Nicollet,85,Yes,Somewhat poorly drained,C/D
+406498,28566032,Okoboji,5,No,Very poorly drained,C/D
+406498,28566033,Clarion,5,No,Moderately well drained,C
+406498,28566034,Webster,5,No,Poorly drained,C/D
+406500,28566062,Okoboji,85,Yes,Very poorly drained,C/D
+406500,28566063,Canisteo,10,No,Poorly drained,C/D
+406500,28566064,Harps,5,No,Poorly drained,C/D
+406502,28566080,Storden,88,Yes,Well drained,B
+406502,28566081,Clarion,12,No,Well drained,B
+406505,28566065,Storden,40,Yes,Well drained,B
+406505,28566066,Clarion,45,Yes,Well drained,B
+406505,28566067,Delft,5,No,Poorly drained,C/D
+406505,28566068,Terril,10,No,Moderately well drained,B
+406506,28566004,Zenor,95,Yes,Somewhat excessively drained,A
+406506,28566005,Storden,5,No,Well drained,B
+406507,28566006,Zenor,95,Yes,Somewhat excessively drained,A
+406507,28566007,Storden,5,No,Well drained,B
+406511,28566040,Harps,85,Yes,Poorly drained,C/D
+406511,28566041,Glencoe,10,No,Very poorly drained,C/D
+406511,28566042,Okoboji,3,No,Very poorly drained,C/D
+406511,28566043,Canisteo,2,No,Poorly drained,C/D
+406512,28566069,Harps,55,Yes,Poorly drained,C/D
+406512,28566070,Okoboji,35,Yes,Very poorly drained,C/D
+406512,28566071,Canisteo,10,No,Poorly drained,C/D
+406614,28566686,Coland,90,Yes,Poorly drained,C/D
+406614,28566687,Spillville,10,No,Somewhat poorly drained,B/D
+406637,28566426,Coland,50,Yes,Poorly drained,C/D
+406637,28566427,Terril,35,Yes,Moderately well drained,B
+406637,28566428,Spillville,15,No,Moderately well drained,B
+406650,28566599,Terril,80,Yes,Well drained,B
+406650,28566600,Delft,8,No,Poorly drained,C/D
+406650,28566601,Storden,7,No,Well drained,B
+406650,28566602,Clarion,5,No,Well drained,B
+406675,28566446,Wacousta,95,Yes,Very poorly drained,C/D
+406675,28566447,Harps,5,No,Poorly drained,B/D
+406676,28566645,Canisteo,75,Yes,Poorly drained,C/D
+406676,28566646,Harps,5,No,Poorly drained,C/D
+406676,28566647,Okoboji,13,No,Very poorly drained,C/D
+406676,28566648,Glencoe,2,No,Very poorly drained,C/D
+406676,28566649,Webster,5,No,Poorly drained,C/D
+406680,28566603,Okoboji,85,Yes,Very poorly drained,C/D
+406680,28566604,Canisteo,10,No,Poorly drained,C/D
+406680,28566605,Harps,5,No,Poorly drained,C/D
+406691,28566681,Calco,85,Yes,Poorly drained,C/D
+406691,28566682,Colo,10,No,Poorly drained,C/D
+406691,28566683,Spillville,5,No,Somewhat poorly drained,B/D
+407587,28631089,Canisteo,2,No,Poorly drained,C/D
+407587,28631090,Webster,90,Yes,Poorly drained,C/D
+407587,28631091,Nicollet,5,No,Somewhat poorly drained,B/D
+407587,28631092,Okoboji,3,No,Very poorly drained,C/D
+407616,28631127,Belview,10,No,Well drained,B
+407616,28631128,Hayden,90,Yes,Well drained,C
+407640,28631103,Lester,85,Yes,Well drained,C
+407640,28631104,Le Sueur,3,No,Somewhat poorly drained,C/D
+407640,28631105,Storden,10,No,Well drained,B
+407640,28631106,Terril,2,No,Moderately well drained,C
+407641,28631107,Lester,3,No,Well drained,C
+407641,28631108,Lester,85,Yes,Well drained,C
+407641,28631109,Storden,10,No,Well drained,B
+407641,28631110,Terril,2,No,Moderately well drained,C
+407667,28631086,Nicollet,85,Yes,Somewhat poorly drained,B/D
+407667,28631087,Clarion,10,No,Well drained,B
+407667,28631088,Webster,5,No,Poorly drained,C/D
+409400,28633874,Canisteo,2,No,Poorly drained,C/D
+409400,28633875,Webster,90,Yes,Poorly drained,C/D
+409400,28633876,Nicollet,5,No,Somewhat poorly drained,B/D
+409400,28633877,Okoboji,3,No,Very poorly drained,C/D
+409416,28633937,Coland,90,Yes,Poorly drained,C/D
+409416,28633938,Spillville,10,No,Somewhat poorly drained,B/D
+409420,28633699,Clarion,95,Yes,Well drained,B
+409420,28633700,Storden,5,No,Well drained,B
+409421,28633701,Clarion,95,Yes,Well drained,B
+409421,28633702,Storden,5,No,Well drained,B
+409430,28633798,Fayette,90,Yes,Well drained,C
+409430,28633799,Rozetta,5,No,Moderately well drained,B
+409430,28633800,Stronghurst,5,No,Somewhat poorly drained,C
+409440,28633837,Waukee,90,Yes,Well drained,B
+409440,28633838,Lawler,5,No,Somewhat poorly drained,B/D
+409440,28633839,Saude,5,No,Well drained,B
+409443,28633706,Gara,85,Yes,Well drained,C
+409443,28633707,Armstrong,5,No,Somewhat poorly drained,D
+409443,28633708,Lindley,2,No,Well drained,C
+409443,28633709,Downs,1,No,Well drained,B
+409443,28633710,Lamoni,5,No,Somewhat poorly drained,C/D
+409443,28633711,Boone,2,No,Excessively drained,C
+409446,28633717,Terril,20,Yes,Moderately well drained,B
+409446,28633718,Coland,70,Yes,Poorly drained,C/D
+409446,28633719,Zook,5,No,Poorly drained,C/D
+409446,28633720,Judson,5,No,Well drained,C
+409455,28633893,Nicollet,5,No,Somewhat poorly drained,B/D
+409455,28633894,Lester,2,No,Well drained,C
+409455,28633895,Lester,80,Yes,Well drained,C
+409455,28633896,Le Sueur,10,No,Somewhat poorly drained,C/D
+409455,28633897,Storden,3,No,Well drained,B
+409456,28633889,Lester,85,Yes,Well drained,C
+409456,28633890,Le Sueur,3,No,Somewhat poorly drained,C/D
+409456,28633891,Storden,10,No,Well drained,B
+409456,28633892,Terril,2,No,Moderately well drained,C
+409457,28633898,Lester,3,No,Well drained,C
+409457,28633899,Lester,85,Yes,Well drained,C
+409457,28633900,Storden,10,No,Well drained,B
+409457,28633901,Terril,2,No,Moderately well drained,C
+409458,28633902,Storden,10,No,Well drained,B
+409458,28633903,Terril,2,No,Moderately well drained,C
+409458,28633904,Lester,3,No,Well drained,C
+409458,28633905,Lester,85,Yes,Well drained,C
+409465,28633725,Terril,100,Yes,Moderately well drained,B
+409487,28633932,Spillville,90,Yes,Somewhat poorly drained,B/D
+409487,28633933,Coland,10,No,Poorly drained,C/D
+409494,28633871,Nicollet,85,Yes,Somewhat poorly drained,B/D
+409494,28633872,Clarion,10,No,Well drained,B
+409494,28633873,Webster,5,No,Poorly drained,C/D
+409497,28633886,Okoboji,85,Yes,Very poorly drained,C/D
+409497,28633887,Canisteo,10,No,Poorly drained,C/D
+409497,28633888,Harps,5,No,Poorly drained,C/D
+411275,28635532,Cylinder,4,No,Somewhat poorly drained,C/D
+411275,28635533,Biscay,1,No,Poorly drained,C/D
+411275,28635534,Wadena,85,Yes,Well drained,B
+411275,28635535,Estherville,10,No,Somewhat excessively drained,A
+411276,28635536,Estherville,10,No,Somewhat excessively drained,A
+411276,28635537,Dickinson,5,No,Well drained,A
+411276,28635538,Wadena,85,Yes,Well drained,B
+411277,28635325,Waukee variant,100,Yes,Well drained,B
+411278,28635326,Hanlon,60,Yes,Moderately well drained,A
+411278,28635327,Spillville,30,Yes,Moderately well drained,B/D
+411278,28635328,Spillville,5,No,Moderately well drained,B
+411278,28635329,Coland,5,No,Poorly drained,C/D
+411279,28635543,Coland,90,Yes,Poorly drained,C/D
+411279,28635544,Spillville,10,No,Somewhat poorly drained,B/D
+411280,28635330,Ankeny,100,Yes,Well drained,A
+411282,28635425,Clarion,85,Yes,Well drained,B
+411282,28635426,Storden,10,No,Well drained,B
+411282,28635427,Nicollet,5,No,Somewhat poorly drained,C/D
+411283,28635417,Clarion,85,Yes,Well drained,B
+411283,28635418,Storden,5,No,Well drained,B
+411283,28635419,Clarion,10,No,Moderately well drained,C
+411284,28635331,Clarion,100,Yes,Well drained,B
+411285,28635332,Spillville,60,Yes,Moderately well drained,B/D
+411285,28635333,Coland,30,Yes,Poorly drained,C/D
+411285,28635334,Coland,5,No,Poorly drained,C/D
+411285,28635335,Spillville,5,No,Moderately well drained,B
+411286,28635511,Hayden,85,Yes,Well drained,C
+411286,28635512,Glencoe,5,No,Very poorly drained,C/D
+411286,28635513,Le Sueur,10,No,Somewhat poorly drained,C/D
+411287,28635517,Hayden,85,Yes,Well drained,C
+411287,28635518,Le Sueur,10,No,Somewhat poorly drained,C/D
+411287,28635519,Dundas,5,No,Poorly drained,C/D
+411288,28635520,Hayden,85,Yes,Well drained,C
+411288,28635521,Le Sueur,5,No,Somewhat poorly drained,C/D
+411288,28635522,Dundas,8,No,Poorly drained,C/D
+411288,28635523,Storden,2,No,Well drained,B
+411289,28635524,Belview,10,No,Well drained,B
+411289,28635525,Hayden,90,Yes,Well drained,C
+411290,28635336,Dickinson,95,Yes,Somewhat excessively drained,A
+411290,28635337,Cylinder,5,No,Somewhat poorly drained,C
+411291,28635338,Dickinson,95,Yes,Somewhat excessively drained,A
+411291,28635339,Cylinder,5,No,Somewhat poorly drained,C
+411292,28635340,Dickinson,90,Yes,Somewhat excessively drained,A
+411292,28635341,Clarion,5,No,Well drained,B
+411292,28635342,Zenor,5,No,Somewhat excessively drained,A
+411293,28635343,Coland,65,Yes,Poorly drained,C/D
+411293,28635344,Terril,30,Yes,Moderately well drained,C
+411293,28635345,Spillville,5,No,Moderately well drained,B
+411295,28635529,Cylinder,85,Yes,Somewhat poorly drained,B/D
+411295,28635530,Biscay,10,No,Poorly drained,C/D
+411295,28635531,Biscay,5,No,Very poorly drained,C/D
+411296,28635387,Okoboji,5,No,Very poorly drained,C/D
+411296,28635388,Canisteo,5,No,Poorly drained,C/D
+411296,28635389,Klossner,90,Yes,Very poorly drained,C/D
+411297,28635453,Lester,80,Yes,Well drained,C
+411297,28635454,Cordova,5,No,Poorly drained,C/D
+411297,28635455,Le Sueur,10,No,Somewhat poorly drained,C/D
+411297,28635456,Webster,5,No,Poorly drained,C/D
+411298,28635464,Nicollet,5,No,Somewhat poorly drained,B/D
+411298,28635465,Lester,2,No,Well drained,C
+411298,28635466,Lester,80,Yes,Well drained,C
+411298,28635467,Le Sueur,10,No,Somewhat poorly drained,C/D
+411298,28635468,Storden,3,No,Well drained,B
+411299,28635460,Lester,85,Yes,Well drained,C
+411299,28635461,Le Sueur,3,No,Somewhat poorly drained,C/D
+411299,28635462,Storden,10,No,Well drained,B
+411299,28635463,Terril,2,No,Moderately well drained,C
+411300,28635473,Storden,3,No,Well drained,B
+411300,28635474,Terril,2,No,Moderately well drained,C
+411300,28635475,Lester,10,No,Well drained,C
+411300,28635476,Lester,85,Yes,Well drained,C
+411301,28635469,Lester,3,No,Well drained,C
+411301,28635470,Lester,85,Yes,Well drained,C
+411301,28635471,Storden,10,No,Well drained,B
+411301,28635472,Terril,2,No,Moderately well drained,C
+411303,28635477,Storden,10,No,Well drained,B
+411303,28635478,Terril,2,No,Moderately well drained,C
+411303,28635479,Lester,3,No,Well drained,C
+411303,28635480,Lester,85,Yes,Well drained,C
+411304,28635346,Farrar,90,Yes,Well drained,B
+411304,28635347,Clarion,5,No,Well drained,B
+411304,28635348,Storden,5,No,Well drained,B
+411305,28635413,Okoboji,2,No,Very poorly drained,C/D
+411305,28635414,Biscay,85,Yes,Poorly drained,C/D
+411305,28635415,Mayer,3,No,Poorly drained,B/D
+411305,28635416,Biscay,10,No,Very poorly drained,C/D
+411306,28635508,Glencoe,5,No,Very poorly drained,C/D
+411306,28635509,Rolfe,85,Yes,Very poorly drained,C/D
+411306,28635510,Webster,10,No,Poorly drained,C/D
+411307,28635432,Terril,80,Yes,Well drained,B
+411307,28635433,Delft,8,No,Poorly drained,C/D
+411307,28635434,Storden,7,No,Well drained,B
+411307,28635435,Clarion,5,No,Well drained,B
+411308,28635349,Terril,100,Yes,Moderately well drained,B
+411309,28635350,Flagler,95,Yes,Somewhat excessively drained,A
+411309,28635351,Wadena,5,No,Well drained,B
+411310,28635352,Flagler,100,Yes,Somewhat excessively drained,A
+411311,28635545,Ottosen,5,No,Somewhat poorly drained,C/D
+411311,28635546,Guckeen,90,Yes,Somewhat poorly drained,C/D
+411311,28635547,Marna,5,No,Poorly drained,C/D
+411312,28635428,Dickinson,8,No,Well drained,A
+411312,28635429,Estherville,85,Yes,Somewhat excessively drained,A
+411312,28635430,Biscay,1,No,Poorly drained,B/D
+411312,28635431,Wadena,6,No,Well drained,B
+411313,28635353,Hayden,60,Yes,Well drained,B
+411313,28635354,Storden,40,Yes,Well drained,B
+411314,28635485,Le Sueur,10,No,Somewhat poorly drained,C/D
+411314,28635486,Cordova,85,Yes,Poorly drained,C/D
+411314,28635487,Glencoe,5,No,Very poorly drained,C/D
+411315,28635548,Kossuth,85,Yes,Poorly drained,C/D
+411315,28635549,Cumulic Endoaquolls,10,No,Poorly drained,C/D
+411315,28635550,Ottosen,5,No,Somewhat poorly drained,C/D
+411316,28635355,Urban land,100,Yes,,
+411317,28635356,Sparta,100,Yes,Excessively drained,A
+411318,28635357,Sparta,100,Yes,Excessively drained,A
+411319,28635358,Sparta,90,Yes,Excessively drained,A
+411319,28635359,Storden,10,No,Well drained,B
+411320,28635539,Spillville,90,Yes,Somewhat poorly drained,B/D
+411320,28635540,Coland,10,No,Poorly drained,C/D
+411321,28635360,"Pits, sand and gravel",100,Yes,,
+411322,28635361,"Pits, limestone quarry",100,Yes,,
+411323,28635362,"Udorthents, loamy",100,Yes,,
+411325,28635363,Wacousta,100,Yes,Very poorly drained,C/D
+411326,28635364,"Pits, clay",100,Yes,,
+411327,28635488,Canisteo,75,Yes,Poorly drained,C/D
+411327,28635489,Harps,5,No,Poorly drained,C/D
+411327,28635490,Okoboji,13,No,Very poorly drained,C/D
+411327,28635491,Glencoe,2,No,Very poorly drained,C/D
+411327,28635492,Webster,5,No,Poorly drained,C/D
+411328,28635551,Kamrar,5,No,Moderately well drained,D
+411328,28635552,Cumulic Hapludolls,10,No,Moderately well drained,C
+411328,28635553,Bode,85,Yes,Moderately well drained,C
+411329,28635365,Hanlon,90,Yes,Moderately well drained,A
+411329,28635366,Havelock,10,No,Poorly drained,C/D
+411330,28635541,Coland,10,No,Poorly drained,C/D
+411330,28635542,Zook,90,Yes,Poorly drained,C/D
+411332,28635367,Talcot,100,Yes,Poorly drained,C/D
+411333,28635436,Okoboji,85,Yes,Very poorly drained,C/D
+411333,28635437,Canisteo,10,No,Poorly drained,C/D
+411333,28635438,Harps,5,No,Poorly drained,C/D
+411336,28635481,Storden,88,Yes,Well drained,B
+411336,28635482,Clarion,12,No,Well drained,B
+411337,28635499,Storden,85,Yes,Well drained,B
+411337,28635500,Clarion,10,No,Well drained,B
+411337,28635501,Terril,5,No,Moderately well drained,C
+411340,28635439,Storden,40,Yes,Well drained,B
+411340,28635440,Clarion,45,Yes,Well drained,B
+411340,28635441,Delft,5,No,Poorly drained,C/D
+411340,28635442,Terril,10,No,Moderately well drained,B
+411341,28635526,Storden,35,Yes,Well drained,B
+411341,28635527,Terril,10,No,Well drained,B
+411341,28635528,Omsrud,55,Yes,Well drained,B
+411342,28635368,Lindley,95,Yes,Well drained,C
+411342,28635369,Keswick,5,No,Somewhat poorly drained,C/D
+411343,28635370,Zenor,85,Yes,Somewhat excessively drained,A
+411343,28635371,Storden,15,No,Well drained,B
+411344,28635372,Zenor,85,Yes,Somewhat excessively drained,A
+411344,28635373,Storden,15,No,Well drained,B
+411345,28635374,Okoboji,95,Yes,Very poorly drained,C/D
+411345,28635375,Harps,5,No,Poorly drained,B/D
+411346,28635406,Harps,85,Yes,Poorly drained,C/D
+411346,28635407,Glencoe,10,No,Very poorly drained,C/D
+411346,28635408,Okoboji,3,No,Very poorly drained,C/D
+411346,28635409,Canisteo,2,No,Poorly drained,C/D
+411347,28635450,Harps,55,Yes,Poorly drained,C/D
+411347,28635451,Okoboji,35,Yes,Very poorly drained,C/D
+411347,28635452,Canisteo,10,No,Poorly drained,C/D
+411348,28635376,Water,100,Yes,,
+412818,28645736,Canisteo,2,No,Poorly drained,C/D
+412818,28645737,Webster,90,Yes,Poorly drained,C/D
+412818,28645738,Nicollet,5,No,Somewhat poorly drained,B/D
+412818,28645739,Okoboji,3,No,Very poorly drained,C/D
+412819,28644769,Cylinder,4,No,Somewhat poorly drained,C/D
+412819,28644833,Biscay,1,No,Poorly drained,C/D
+412819,28644834,Wadena,85,Yes,Well drained,B
+412819,28644835,Estherville,10,No,Somewhat excessively drained,A
+412830,28644841,Coland,10,No,Poorly drained,C/D
+412830,28644905,Zook,90,Yes,Poorly drained,C/D
+412831,28644906,Coland,90,Yes,Poorly drained,C/D
+412831,28644907,Spillville,10,No,Somewhat poorly drained,B/D
+412838,28643367,Clarion,95,Yes,Well drained,B
+412838,28643368,Storden,5,No,Well drained,B
+412839,28643369,Spillville,60,Yes,Moderately well drained,B
+412839,28643370,Coland,35,Yes,Poorly drained,C/D
+412839,28643371,Zook,3,No,Very poorly drained,C/D
+412839,28643443,Nodaway,2,No,Moderately well drained,B
+412867,28643518,Coland,55,Yes,Poorly drained,C/D
+412867,28643519,Terril,45,Yes,Moderately well drained,B
+412882,28645784,Okoboji,2,No,Very poorly drained,C/D
+412882,28645785,Biscay,85,Yes,Poorly drained,C/D
+412882,28645786,Mayer,3,No,Poorly drained,B/D
+412882,28645787,Biscay,10,No,Very poorly drained,C/D
+412883,28645863,Terril,80,Yes,Well drained,B
+412883,28645864,Delft,8,No,Poorly drained,C/D
+412883,28645865,Storden,7,No,Well drained,B
+412883,28645866,Clarion,5,No,Well drained,B
+412926,28643915,Sparta,95,Yes,Excessively drained,A
+412926,28643916,Dickinson,5,No,Somewhat excessively drained,A
+412945,28644839,Spillville,90,Yes,Somewhat poorly drained,B/D
+412945,28644840,Coland,10,No,Poorly drained,C/D
+412960,28645733,Nicollet,85,Yes,Somewhat poorly drained,B/D
+412960,28645734,Clarion,10,No,Well drained,B
+412960,28645735,Webster,5,No,Poorly drained,C/D
+412961,28645867,Okoboji,85,Yes,Very poorly drained,C/D
+412961,28645868,Canisteo,10,No,Poorly drained,C/D
+412961,28645869,Harps,5,No,Poorly drained,C/D
+412967,28646259,Storden,35,Yes,Well drained,B
+412967,28646260,Terril,10,No,Well drained,B
+412967,28646261,Omsrud,55,Yes,Well drained,B
+412992,28644315,Water,100,Yes,,
+1428042,28635377,Animal waste lagoon,100,Yes,,
+1428043,28635378,Sewage lagoon,100,Yes,,
+1428044,28635379,Intermittent water,100,Yes,,
+2407083,28633840,Waukee,10,No,Well drained,B
+2407083,28633841,Lawler,80,Yes,Somewhat poorly drained,B/D
+2407083,28633842,Shandep,5,No,Poorly drained,C/D
+2407083,28633843,Marshan,5,No,Poorly drained,C/D
+2506533,28631052,Spillville,60,Yes,Moderately well drained,B
+2506533,28631053,Coland,35,Yes,Poorly drained,C/D
+2506533,28631054,Zook,3,No,Very poorly drained,D
+2506533,28631055,Nodaway,2,No,Moderately well drained,B
+2550233,28627986,Fluvaquents,5,No,Very poorly drained,B/D
+2550233,28627987,Coland,85,Yes,Poorly drained,C/D
+2550233,28627988,Spillville,10,No,Somewhat poorly drained,B/D
+2550234,28627984,Coland,90,Yes,Poorly drained,C/D
+2550234,28627985,Spillville,10,No,Somewhat poorly drained,B/D
+2550236,28627857,Clarion,85,Yes,Well drained,B
+2550236,28627858,Storden,10,No,Well drained,B
+2550236,28627859,Nicollet,5,No,Somewhat poorly drained,C/D
+2550276,28627892,Canisteo,75,Yes,Poorly drained,C/D
+2550276,28627893,Harps,5,No,Poorly drained,C/D
+2550276,28627894,Okoboji,13,No,Very poorly drained,C/D
+2550276,28627895,Glencoe,2,No,Very poorly drained,C/D
+2550276,28627896,Webster,5,No,Poorly drained,C/D
+2550284,28627729,Coland,50,Yes,Poorly drained,C/D
+2550284,28627730,Spillville,40,Yes,Moderately well drained,B
+2550284,28627731,Buckney,10,No,Excessively drained,A
+2550292,28627737,Storden,60,Yes,Well drained,B
+2550292,28627738,Salida,30,Yes,Excessively drained,A
+2550292,28627739,Zenor,10,No,Somewhat excessively drained,A
+2550302,28627746,Ridgeport,100,Yes,Somewhat excessively drained,A
+2550303,28627747,Zenor,95,Yes,Somewhat excessively drained,B
+2550303,28627748,Storden,5,No,Well drained,B
+2550306,28627753,Zenor,50,Yes,Somewhat excessively drained,B
+2550306,28627754,Storden,30,Yes,Well drained,B
+2550306,28627755,Salida,20,No,Excessively drained,A
+2550308,28627759,Okoboji,95,Yes,Very poorly drained,C/D
+2550308,28627760,Harps,5,No,Poorly drained,B/D
+2765522,28627765,Storden,10,No,Well drained,B
+2765522,28627766,Nicollet,5,No,Somewhat poorly drained,B/D
+2765522,28627767,Clarion,85,Yes,Well drained,B
+2765532,28566470,Storden,10,No,Well drained,B
+2765532,28566471,Nicollet,5,No,Somewhat poorly drained,B/D
+2765532,28566472,Clarion,85,Yes,Well drained,B
+2765533,28631058,Storden,10,No,Well drained,B
+2765533,28631059,Nicollet,5,No,Somewhat poorly drained,B/D
+2765533,28631060,Clarion,85,Yes,Well drained,B
+2765534,28633754,Storden,10,No,Well drained,B
+2765534,28633755,Nicollet,5,No,Somewhat poorly drained,B/D
+2765534,28633756,Clarion,85,Yes,Well drained,B
+2765535,28645439,Storden,10,No,Well drained,B
+2765535,28645440,Nicollet,5,No,Somewhat poorly drained,B/D
+2765535,28645441,Clarion,85,Yes,Well drained,B
+2765537,28635380,Storden,10,No,Well drained,B
+2765537,28635381,Nicollet,5,No,Somewhat poorly drained,B/D
+2765537,28635382,Clarion,85,Yes,Well drained,B
+2765538,28627768,Clarion,85,Yes,Moderately well drained,C
+2765538,28627769,Nicollet,5,No,Somewhat poorly drained,C/D
+2765538,28627770,Webster,5,No,Poorly drained,C/D
+2765538,28627771,Storden,5,No,Well drained,B
+2765545,28566473,Clarion,85,Yes,Moderately well drained,C
+2765545,28566474,Nicollet,5,No,Somewhat poorly drained,C/D
+2765545,28566475,Webster,5,No,Poorly drained,C/D
+2765545,28566476,Storden,5,No,Well drained,B
+2765547,28635383,Clarion,85,Yes,Moderately well drained,C
+2765547,28635384,Nicollet,5,No,Somewhat poorly drained,C/D
+2765547,28635385,Webster,5,No,Poorly drained,C/D
+2765547,28635386,Storden,5,No,Well drained,B
+2800480,28635394,Nicollet,85,Yes,Somewhat poorly drained,B/D
+2800480,28635395,Clarion,10,No,Well drained,B
+2800480,28635396,Webster,5,No,Poorly drained,C/D
+2800481,28635390,Nicollet,85,Yes,Somewhat poorly drained,C/D
+2800481,28635391,Okoboji,5,No,Very poorly drained,C/D
+2800481,28635392,Clarion,5,No,Moderately well drained,C
+2800481,28635393,Webster,5,No,Poorly drained,C/D
+2834845,28566566,Nicollet,85,Yes,Somewhat poorly drained,B/D
+2834845,28566567,Clarion,10,No,Well drained,B
+2834845,28566568,Webster,5,No,Poorly drained,C/D
+2834848,28627775,Nicollet,85,Yes,Somewhat poorly drained,C/D
+2834848,28627776,Okoboji,5,No,Very poorly drained,C/D
+2834848,28627777,Clarion,5,No,Moderately well drained,C
+2834848,28627778,Webster,5,No,Poorly drained,C/D
+2834849,28627779,Nicollet,85,Yes,Somewhat poorly drained,B/D
+2834849,28627780,Clarion,10,No,Well drained,B
+2834849,28627781,Webster,5,No,Poorly drained,C/D
+2834933,28635457,Nicollet,5,No,Somewhat poorly drained,B/D
+2834933,28635458,Lester,85,Yes,Well drained,C
+2834933,28635459,Le Sueur,10,No,Somewhat poorly drained,C/D
+2835012,28627782,Canisteo,2,No,Poorly drained,C/D
+2835012,28627783,Webster,90,Yes,Poorly drained,C/D
+2835012,28627784,Nicollet,5,No,Somewhat poorly drained,B/D
+2835012,28627785,Okoboji,3,No,Very poorly drained,C/D
+2835019,28566569,Canisteo,2,No,Poorly drained,C/D
+2835019,28566570,Webster,90,Yes,Poorly drained,C/D
+2835019,28566571,Nicollet,5,No,Somewhat poorly drained,B/D
+2835019,28566572,Okoboji,3,No,Very poorly drained,C/D
+2835021,28635397,Canisteo,2,No,Poorly drained,C/D
+2835021,28635398,Webster,90,Yes,Poorly drained,C/D
+2835021,28635399,Nicollet,5,No,Somewhat poorly drained,B/D
+2835021,28635400,Okoboji,3,No,Very poorly drained,C/D
+2835023,28627786,Webster,85,Yes,Poorly drained,C/D
+2835023,28627787,Okoboji,5,No,Very poorly drained,C/D
+2835023,28627788,Nicollet,5,No,Somewhat poorly drained,C/D
+2835023,28627789,Glencoe,3,No,Very poorly drained,C/D
+2835023,28627790,Canisteo,2,No,Poorly drained,C/D
+2835032,28635401,Webster,85,Yes,Poorly drained,C/D
+2835032,28635402,Okoboji,5,No,Very poorly drained,C/D
+2835032,28635403,Nicollet,5,No,Somewhat poorly drained,C/D
+2835032,28635404,Glencoe,3,No,Very poorly drained,C/D
+2835032,28635405,Canisteo,2,No,Poorly drained,C/D
+2835146,28627795,Canisteo,10,No,Poorly drained,C/D
+2835146,28627796,Okoboji,5,No,Very poorly drained,C/D
+2835146,28627797,Harps,85,Yes,Poorly drained,C/D
+2835155,28566582,Canisteo,10,No,Poorly drained,C/D
+2835155,28566583,Okoboji,5,No,Very poorly drained,C/D
+2835155,28566584,Harps,85,Yes,Poorly drained,C/D
+2835156,28633878,Canisteo,10,No,Poorly drained,C/D
+2835156,28633879,Okoboji,5,No,Very poorly drained,C/D
+2835156,28633880,Harps,85,Yes,Poorly drained,C/D
+2835194,28635410,Canisteo,10,No,Poorly drained,C/D
+2835194,28635411,Okoboji,5,No,Very poorly drained,C/D
+2835194,28635412,Harps,85,Yes,Poorly drained,C/D
+2877298,28633884,Storden,10,No,Well drained,B
+2877298,28633885,Clarion,90,Yes,Well drained,B
+2877299,28645791,Storden,10,No,Well drained,B
+2877299,28645862,Clarion,90,Yes,Well drained,B
+2877301,28635423,Storden,10,No,Well drained,B
+2877301,28635424,Clarion,90,Yes,Well drained,B
+2877320,28627805,Storden,5,No,Well drained,B
+2877320,28627806,Clarion,10,No,Well drained,B
+2877320,28627807,Clarion,85,Yes,Well drained,B
+2877329,28566588,Storden,5,No,Well drained,B
+2877329,28566589,Clarion,10,No,Well drained,B
+2877329,28566590,Clarion,85,Yes,Well drained,B
+2877330,28631093,Storden,5,No,Well drained,B
+2877330,28631094,Clarion,10,No,Well drained,B
+2877330,28631095,Clarion,85,Yes,Well drained,B
+2877331,28633881,Storden,5,No,Well drained,B
+2877331,28633882,Clarion,10,No,Well drained,B
+2877331,28633883,Clarion,85,Yes,Well drained,B
+2877332,28645788,Storden,5,No,Well drained,B
+2877332,28645789,Clarion,10,No,Well drained,B
+2877332,28645790,Clarion,85,Yes,Well drained,B
+2877334,28635420,Storden,5,No,Well drained,B
+2877334,28635421,Clarion,10,No,Well drained,B
+2877334,28635422,Clarion,85,Yes,Well drained,B
+2884321,28566591,Webster,50,Yes,Poorly drained,C/D
+2884321,28566592,Nicollet,35,Yes,Somewhat poorly drained,B/D
+2884321,28566593,Clarion,12,No,Well drained,B
+2884321,28566594,Okoboji,3,No,Very poorly drained,C/D
+2916637,28635443,Clarion,45,Yes,Well drained,B
+2916637,28635444,Storden,40,Yes,Well drained,B
+2916637,28635445,Terril,10,No,Moderately well drained,B
+2916637,28635446,Delft,5,No,Poorly drained,C/D
+2916668,28627903,Storden,86,Yes,Well drained,B
+2916668,28627904,Clarion,14,No,Well drained,B
+2916675,28646140,Storden,86,Yes,Well drained,B
+2916675,28646141,Clarion,14,No,Well drained,B
+2916677,28635497,Storden,86,Yes,Well drained,B
+2916677,28635498,Clarion,14,No,Well drained,B
+2916691,28627883,Storden,88,Yes,Well drained,B
+2916691,28627884,Clarion,12,No,Well drained,B
+2916699,28633906,Storden,88,Yes,Well drained,B
+2916699,28633907,Clarion,12,No,Well drained,B
+2916702,28635483,Storden,88,Yes,Well drained,B
+2916702,28635484,Clarion,12,No,Well drained,B
+2916730,28635502,Clarion,10,No,Well drained,B
+2916730,28635503,Terril,5,No,Moderately well drained,C
+2916730,28635504,Storden,85,Yes,Well drained,B
+2916770,28646145,Terril,10,No,Moderately well drained,C
+2916770,28646146,Clarion,5,No,Well drained,B
+2916770,28646147,Belview,85,Yes,Well drained,B
+2916771,28635505,Terril,10,No,Moderately well drained,C
+2916771,28635506,Clarion,5,No,Well drained,B
+2916771,28635507,Belview,85,Yes,Well drained,B
+2921878,28566614,Canisteo,10,No,Poorly drained,C/D
+2921878,28566615,Okoboji,35,Yes,Very poorly drained,C/D
+2921878,28566616,Harps,55,Yes,Poorly drained,C/D
+2921879,28635447,Canisteo,10,No,Poorly drained,C/D
+2921879,28635448,Okoboji,35,Yes,Very poorly drained,C/D
+2921879,28635449,Harps,55,Yes,Poorly drained,C/D
+2922007,28627897,Okoboji,8,No,Very poorly drained,C/D
+2922007,28627898,Canisteo,85,Yes,Poorly drained,C/D
+2922007,28627899,Harps,2,No,Poorly drained,C/D
+2922007,28627900,Webster,5,No,Poorly drained,C/D
+2922026,28566650,Okoboji,8,No,Very poorly drained,C/D
+2922026,28566651,Canisteo,85,Yes,Poorly drained,C/D
+2922026,28566652,Harps,2,No,Poorly drained,C/D
+2922026,28566653,Webster,5,No,Poorly drained,C/D
+2922028,28633908,Okoboji,8,No,Very poorly drained,C/D
+2922028,28633909,Canisteo,85,Yes,Poorly drained,C/D
+2922028,28633910,Harps,2,No,Poorly drained,C/D
+2922028,28633911,Webster,5,No,Poorly drained,C/D
+2922029,28646064,Okoboji,8,No,Very poorly drained,C/D
+2922029,28646065,Canisteo,85,Yes,Poorly drained,C/D
+2922029,28646066,Harps,2,No,Poorly drained,C/D
+2922029,28646067,Webster,5,No,Poorly drained,C/D
+2922031,28635493,Okoboji,8,No,Very poorly drained,C/D
+2922031,28635494,Canisteo,85,Yes,Poorly drained,C/D
+2922031,28635495,Harps,2,No,Poorly drained,C/D
+2922031,28635496,Webster,5,No,Poorly drained,C/D
+2993422,28635514,Hayden,85,Yes,Well drained,C
+2993422,28635515,Okoboji,5,No,Very poorly drained,C/D
+2993422,28635516,Le Sueur,10,No,Somewhat poorly drained,C/D
+3051932,28633966,Water,100,Yes,,

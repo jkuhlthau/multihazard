@@ -1,0 +1,16 @@
+[
+  {
+    "source_local_file": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Insurance\\Commodities per price.original.csv",
+    "copied_export": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\USDA_QuickStats\\Commodities per price.original.csv",
+    "sha256": "1e1cf66c3d040c6a2315ed121c17df0fe01f8c571a33f64c962a778e67c9c02f",
+    "original_download_date": null,
+    "note": "Existing project original-format Quick Stats export; not a new download."
+  },
+  {
+    "source_local_file": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Insurance\\complete commedy per price.csv",
+    "copied_export": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\USDA_QuickStats\\complete commedy per price.csv",
+    "sha256": "32c0a87ce8308b5a75d55ab78e6f1a8b4217edfb43ae6ea6bada7e8ecf36147f",
+    "original_download_date": null,
+    "note": "Existing project original-format Quick Stats export; not a new download."
+  }
+]

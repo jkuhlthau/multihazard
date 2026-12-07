@@ -1,0 +1,12 @@
+{
+  "example_only": true,
+  "cross_state_geographic_checks": "PASS",
+  "positive_county_yield_and_state_price_portions": 14,
+  "aoi_configuration_requires_no_code_edits": true,
+  "mismatched_geometry_rejected": true,
+  "second_aoi_matching_run_validated": true,
+  "second_aoi_validation_report": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\validation_examples\\20261123T025617Z_a64f95\\small\\outputs\\05_validation\\20261123T025618Z_0f896a\\summary.txt",
+  "independent_gis": "NOT CHECKED; no external independent result supplied",
+  "validation_report": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\validation_examples\\20261123T025617Z_a64f95\\outputs\\05_validation\\20261123T025617Z_d80271\\summary.txt",
+  "risk_report": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\validation_examples\\20261123T025617Z_a64f95\\outputs\\04_risk\\20261123T025617Z_6914d5\\exposed_crop_value.csv"
+}

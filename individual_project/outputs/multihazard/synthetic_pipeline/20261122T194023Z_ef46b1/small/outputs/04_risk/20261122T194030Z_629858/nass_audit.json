@@ -1,0 +1,92 @@
+{
+  "d47005402a9236b16db7b7e3250d6c10e22a4a18385c9fe8f82ae8b179f8d83a": {
+    "endpoint": "https://quickstats.nass.usda.gov/api/api_GET/",
+    "query": {
+      "year": "2025",
+      "source_desc": "SURVEY",
+      "sector_desc": "CROPS",
+      "commodity_desc": "SOYBEANS",
+      "class_desc": "ALL CLASSES",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+      "domain_desc": "TOTAL",
+      "domaincat_desc": "NOT SPECIFIED",
+      "freq_desc": "ANNUAL",
+      "state_ansi": "19",
+      "agg_level_desc": "COUNTY",
+      "county_ansi": "001",
+      "statisticcat_desc": "YIELD",
+      "unit_desc": "BU / ACRE",
+      "reference_period_desc": "YEAR"
+    },
+    "data": [
+      {
+        "year": "2025",
+        "source_desc": "SURVEY",
+        "sector_desc": "CROPS",
+        "commodity_desc": "SOYBEANS",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+        "domain_desc": "TOTAL",
+        "domaincat_desc": "NOT SPECIFIED",
+        "freq_desc": "ANNUAL",
+        "state_ansi": "19",
+        "agg_level_desc": "COUNTY",
+        "county_ansi": "001",
+        "statisticcat_desc": "YIELD",
+        "unit_desc": "BU / ACRE",
+        "reference_period_desc": "YEAR",
+        "short_desc": "SYNTHETIC EXAMPLE ONLY",
+        "Value": "50"
+      }
+    ],
+    "error": null,
+    "retrieved_at_utc": "2026-11-22T19:40:30.788635+00:00"
+  },
+  "073c1e1dcbe7e237d4a66372486736230857d14fff64f30f4bc85cae5e930b5f": {
+    "endpoint": "https://quickstats.nass.usda.gov/api/api_GET/",
+    "query": {
+      "year": "2025",
+      "source_desc": "SURVEY",
+      "sector_desc": "CROPS",
+      "commodity_desc": "SOYBEANS",
+      "class_desc": "ALL CLASSES",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+      "domain_desc": "TOTAL",
+      "domaincat_desc": "NOT SPECIFIED",
+      "freq_desc": "ANNUAL",
+      "state_ansi": "19",
+      "statisticcat_desc": "PRICE RECEIVED",
+      "unit_desc": "$ / BU",
+      "reference_period_desc": "MARKETING YEAR",
+      "agg_level_desc": "COUNTY",
+      "county_ansi": "001"
+    },
+    "data": [
+      {
+        "year": "2025",
+        "source_desc": "SURVEY",
+        "sector_desc": "CROPS",
+        "commodity_desc": "SOYBEANS",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+        "domain_desc": "TOTAL",
+        "domaincat_desc": "NOT SPECIFIED",
+        "freq_desc": "ANNUAL",
+        "state_ansi": "19",
+        "statisticcat_desc": "PRICE RECEIVED",
+        "unit_desc": "$ / BU",
+        "reference_period_desc": "MARKETING YEAR",
+        "agg_level_desc": "COUNTY",
+        "county_ansi": "001",
+        "short_desc": "SYNTHETIC EXAMPLE ONLY",
+        "Value": "10"
+      }
+    ],
+    "error": null,
+    "retrieved_at_utc": "2026-11-22T19:40:30.789635+00:00"
+  }
+}

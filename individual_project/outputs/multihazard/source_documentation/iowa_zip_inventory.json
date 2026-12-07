@@ -1,0 +1,37 @@
+{
+  "url": "https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080105.zip",
+  "entries": [
+    {
+      "name": "07080105_RAW_01pct_StormWaterDepth.jp2",
+      "bytes": 874501950
+    },
+    {
+      "name": "07080105_DraftBLE_Depth_0_2pct.jp2",
+      "bytes": 635198922
+    },
+    {
+      "name": "07080105_DraftBLE_Depth_01pct.jp2",
+      "bytes": 336251837
+    },
+    {
+      "name": "07080105_DraftBLE_Depth_01plus.jp2",
+      "bytes": 512606547
+    },
+    {
+      "name": "07080105_DraftBLE_Depth_02pct.jp2",
+      "bytes": 435831642
+    },
+    {
+      "name": "07080105_DraftBLE_Depth_04pct.jp2",
+      "bytes": 398304526
+    },
+    {
+      "name": "07080105_DraftBLE_Depth_10pct.jp2",
+      "bytes": 368883049
+    },
+    {
+      "name": "07080105_RAW_0_2pct_StormWaterDepth.jp2",
+      "bytes": 961035185
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "agent": "validation",
+  "assessment": "numerical_vulnerability_and_loss",
+  "status": "INCOMPLETE",
+  "risk_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\04_risk\\20261204T214653Z_numerical_f75392\\handoff.json",
+  "risk_sha256": "1004172c4bb8ab60d76189de4e7a05600ad4bbece8b6dd41734b4c8266b7f8bb",
+  "checks": [
+    {
+      "check": "source_handoff_integrity",
+      "status": "PASS",
+      "detail": "SHA256 of exact input artifact"
+    },
+    {
+      "check": "source_table_integrity",
+      "status": "PASS",
+      "detail": "SHA256 of exact input artifact"
+    },
+    {
+      "check": "exposure_integrity",
+      "status": "PASS",
+      "detail": "SHA256 of exact input artifact"
+    },
+    {
+      "check": "reference_snapshot_integrity",
+      "status": "PASS",
+      "detail": "SHA256 of exact input artifact"
+    },
+    {
+      "check": "vulnerability_handoff_integrity",
+      "status": "PASS",
+      "detail": "SHA256 of exact input artifact"
+    },
+    {
+      "check": "risk_table_integrity",
+      "status": "PASS",
+      "detail": "SHA256 of exact input artifact"
+    },
+    {
+      "check": "vulnerability_table_integrity",
+      "status": "PASS",
+      "detail": "Agent 3 artifact hash"
+    },
+    {
+      "check": "row_count",
+      "status": "PASS",
+      "detail": "All source rows retained in order"
+    },
+    {
+      "check": "original_fields_preserved",
+      "status": "PASS",
+      "detail": "Crop/year/hazard/band/coverage/acres/values retained exactly"
+    },
+    {
+      "check": "parameters_units_conditions_and_fractions",
+      "status": "PASS",
+      "detail": "Reevaluate exact reference, applicability, endpoint, units and fraction bounds"
+    },
+    {
+      "check": "economic_loss_and_missingness",
+      "status": "PASS",
+      "detail": "USD times dimensionless damage fraction; no factor substitution or missing-to-zero conversion"
+    },
+    {
+      "check": "numerical_parameter_availability",
+      "status": "NOT CHECKED",
+      "detail": "709 rows missing compatible parameters; 709 rows lack damage fractions"
+    },
+    {
+      "check": "scientific_and_independent_GIS_validation",
+      "status": "NOT CHECKED",
+      "detail": "User applicability declaration is recorded; scientific evidence and independent GIS are not validated by this arithmetic audit"
+    }
+  ]
+}

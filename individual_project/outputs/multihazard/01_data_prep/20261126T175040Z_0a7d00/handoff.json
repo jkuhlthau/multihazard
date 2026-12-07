@@ -1,0 +1,298 @@
+{
+  "agent": "data_prep",
+  "execution": "Sequential; no downstream agents executed",
+  "tool_sha256": "07b908b3fce988518126b315e3000078ea4fddfe0dbbe88bc78bf2e8e1502f85",
+  "package_versions": {
+    "rasterio": "1.5.1",
+    "geopandas": "1.1.4",
+    "pyogrio": "0.13.0",
+    "xarray": "2026.9.0",
+    "rioxarray": "0.23.0"
+  },
+  "crop_year": 2025,
+  "config": {
+    "crop_year": 2025,
+    "input_root": "../../Data",
+    "aoi": "AreaofInterest/area_of_interest.shp",
+    "analysis_crs": "EPSG:5070",
+    "hail_reports": {
+      "patterns": [
+        "StormEvents_details*.csv/StormEvents_details*.csv",
+        "StormEvents_details*.csv"
+      ],
+      "timezone": "from_CZ_TIMEZONE"
+    },
+    "output_root": "../../outputs/multihazard",
+    "execution_order": [
+      "data_prep",
+      "exposure",
+      "vulnerability",
+      "risk",
+      "validation"
+    ],
+    "datasets": [
+      {
+        "id": "crops",
+        "kind": "raster",
+        "pattern": "2025_10m_cdls/2025_10m_cdls.tif",
+        "date_label": "2025 crop year",
+        "units_label": "categorical crop codes",
+        "metadata": "2025_10m_cdls/metadata_CDL25_ISO_19115-3.xml"
+      },
+      {
+        "id": "flood_depth",
+        "kind": "raster",
+        "pattern": "Flood Depth 2025/07080105_DraftBLE_Depth_01pct.jp2",
+        "depth_encoding": {
+          "reviewed": true,
+          "source_sha256": "35fa7a45be43381ce873244806a0591f46e68cede62334c89e57c5abc076b99e",
+          "raw_scale": 0.01,
+          "raw_offset": 0.0,
+          "physical_units": "ft",
+          "evidence": "iowa_draftble_07080105_01pct_encoding.json: exact-grid comparison across 2,035,179 positive study-area cells against the local Iowa DNR viewer TIFF. Iowa DNR compressed product documentation establishes feet. See the evidence file for scope and SHA-256 hashes.",
+          "background_definition": "Unknown background. JP2 zero occurs both in the valid zero and NoData cells of the aligned reference. Mask all raw zeros.",
+          "scenario": "DraftBLE watershed 07080105, 1% annual-chance flood",
+          "zero_is_valid": false,
+          "missing_raw_values": [
+            0
+          ]
+        },
+        "date_label": "modeled scenario, not observed 2025 flooding",
+        "depth_unit_metadata": {
+          "units": "ft",
+          "source_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+          "metadata_api_url": "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+          "documentation_retrieved_at_utc": "2026-11-21T19:35:59.233982+00:00",
+          "basis": "Iowa DNR compressed-depth download page explicitly documents feet; official watershed ZIP directory matches all eight local JP2 filenames and file sizes. Raw pixel encoding/scaling is not established by that statement.",
+          "encoding_status": "Stored positive integers are hundredths of a foot, verified against the aligned local DNR-viewer TIFF over the study area. Mask raw zero as unknown background.",
+          "physical_feet_to_metres_factor": 0.3048
+        },
+        "source_citation": {
+          "provider": "Iowa DNR / Iowa Geodata",
+          "download_url": "https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080105.zip",
+          "original_retrieval_date": null,
+          "documentation_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true"
+        }
+      },
+      {
+        "id": "fema",
+        "kind": "vector",
+        "pattern": "IAFloodLayer/*.gdb",
+        "layer": "S_FLD_HAZ_AR",
+        "date_label": "NFHL snapshot filename dated 2026-09-27",
+        "review": "2026 mapping applied to 2025 crops; document temporal limitation."
+      },
+      {
+        "id": "counties",
+        "kind": "vector",
+        "pattern": "US_County_Boundaries.geojson",
+        "review": "Boundary vintage not verified; context only."
+      },
+      {
+        "id": "heat",
+        "kind": "netcdf",
+        "pattern": "ncdd-2025*-grd-scaled.nc",
+        "analysis_months": [
+          6,
+          7,
+          8
+        ],
+        "analysis_period_basis": "User: June-August target coverage; additional supplied dates accepted and preserved. No full-year requirement."
+      },
+      {
+        "id": "drought",
+        "kind": "vector",
+        "pattern": "2025_USDM/USDM_2025*/*.shp",
+        "date_label": "weekly release date from parent folder; not a daily observation"
+      },
+      {
+        "id": "hail",
+        "kind": "raster",
+        "pattern": "MRMS*/*.grib2",
+        "review": "Resolve negative/background codes before exposure; March crop presence is a later vulnerability question."
+      },
+      {
+        "id": "spei",
+        "kind": "raster",
+        "pattern": "NCLIMGRID_DAILY-speih-90d.tif",
+        "review": "Observation date and index definition require source documentation."
+      },
+      {
+        "id": "gnatsgo",
+        "kind": "soil_mapunits",
+        "pattern": "gNATSGO_10_01_2026/muraster_30m.tif",
+        "date_label": "Local gNATSGO package dated 2026-10-01; retain survey-specific sacatalog dates; not 2025 measurements",
+        "crop_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261122T203331Z_ae8031\\handoff.json",
+        "review": "Use supplied soil property aggregation and verify temporal applicability to 2025 crop year; no automatic damage scores.",
+        "attribute_database": "../../Data/gNATSGO_10_01_2026/gNATSGO_10_01_2026.gpkg"
+      }
+    ]
+  },
+  "aoi": {
+    "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\AreaofInterest\\area_of_interest.shp",
+    "crs": "EPSG:4326",
+    "geometry_sha256": "68d67acc9646098af05cc06ea1a688a58dceafb2d8a4755742ade631dc6b27e1",
+    "selection": {
+      "layer": null,
+      "field": null,
+      "value": null
+    },
+    "repaired_geometries": 0,
+    "geodesic_area_km2": 60.36220807079315,
+    "analysis_crs": "EPSG:5070",
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T175040Z_0a7d00\\aoi.gpkg"
+  },
+  "methods": {
+    "raster": "Native grids; all_touched=True; edge footprints require later exact AOI trimming",
+    "vector": "Source CRS recorded; EPSG:5070 exact geometry intersection; invalid geometry repaired",
+    "readiness": "Preparation checks only, not independent validation"
+  },
+  "records": [
+    {
+      "dataset": "flood_depth",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\Flood Depth 2025\\07080105_DraftBLE_Depth_01pct.jp2",
+      "issues": [
+        "Value units absent from raster metadata",
+        "Physical unit documented at product level. Agent 1 preparation_readiness separately determines exact-file encoding/background readiness; unit annotation alone is not approval."
+      ],
+      "date_label": "modeled scenario, not observed 2025 flooding",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": {
+        "units": "ft",
+        "source_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+        "metadata_api_url": "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+        "documentation_retrieved_at_utc": "2026-11-21T19:35:59.233982+00:00",
+        "basis": "Iowa DNR compressed-depth download page explicitly documents feet; official watershed ZIP directory matches all eight local JP2 filenames and file sizes. Raw pixel encoding/scaling is not established by that statement.",
+        "encoding_status": "Stored positive integers are hundredths of a foot, verified against the aligned local DNR-viewer TIFF over the study area. Mask raw zero as unknown background.",
+        "physical_feet_to_metres_factor": 0.3048
+      },
+      "source_citation": {
+        "provider": "Iowa DNR / Iowa Geodata",
+        "download_url": "https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080105.zip",
+        "original_retrieval_date": null,
+        "documentation_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true"
+      },
+      "file_bytes": 336251837,
+      "source_date_tokens": [],
+      "crs": "EPSG:3417",
+      "crs_axis_units": [
+        "US survey foot",
+        "US survey foot"
+      ],
+      "resolution": [
+        3.280833329999977,
+        3.28083332999998
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        4811323.261535659,
+        3160536.608853043,
+        5326748.739345316,
+        3645279.73336054
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 60379069,
+          "source_mask_valid_cells": 60379069,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 359443,
+          "negative_values": 0,
+          "zero_values": 58343890,
+          "minimum": 0.0,
+          "maximum": 1230.0
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T175040Z_0a7d00\\flood_depth\\ready_depth_a3d1f827.tif",
+      "prepared_units": [
+        "ft"
+      ],
+      "status": "needs_review",
+      "raw_prepared_output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T175040Z_0a7d00\\flood_depth\\000_07080105_DraftBLE_Depth_01pct.tif",
+      "preparation_readiness": {
+        "owner": "data_prep",
+        "status": "ready",
+        "encoding_verified": true,
+        "canonical_units": "m",
+        "canonical_scale": 1,
+        "canonical_offset": 0,
+        "declaration": {
+          "reviewed": true,
+          "source_sha256": "35fa7a45be43381ce873244806a0591f46e68cede62334c89e57c5abc076b99e",
+          "raw_scale": 0.01,
+          "raw_offset": 0.0,
+          "physical_units": "ft",
+          "evidence": "iowa_draftble_07080105_01pct_encoding.json: exact-grid comparison across 2,035,179 positive study-area cells against the local Iowa DNR viewer TIFF. Iowa DNR compressed product documentation establishes feet. See the evidence file for scope and SHA-256 hashes.",
+          "background_definition": "Unknown background. JP2 zero occurs both in the valid zero and NoData cells of the aligned reference. Mask all raw zeros.",
+          "scenario": "DraftBLE watershed 07080105, 1% annual-chance flood",
+          "zero_is_valid": false,
+          "missing_raw_values": [
+            0
+          ]
+        },
+        "output_sha256": "b082df3499325aa2491565cf0fad82050d4fca25b4277fe1e685b2fc54401fb2",
+        "raw_scale_to_meters": 0.0030480000000000004,
+        "raw_offset_meters": 0.0,
+        "scenario": "DraftBLE watershed 07080105, 1% annual-chance flood",
+        "source_sha256": "35fa7a45be43381ce873244806a0591f46e68cede62334c89e57c5abc076b99e"
+      }
+    }
+  ],
+  "status": "partial",
+  "hazard_readiness": {
+    "flood_depth": [
+      {
+        "owner": "data_prep",
+        "status": "ready",
+        "encoding_verified": true,
+        "canonical_units": "m",
+        "canonical_scale": 1,
+        "canonical_offset": 0,
+        "declaration": {
+          "reviewed": true,
+          "source_sha256": "35fa7a45be43381ce873244806a0591f46e68cede62334c89e57c5abc076b99e",
+          "raw_scale": 0.01,
+          "raw_offset": 0.0,
+          "physical_units": "ft",
+          "evidence": "iowa_draftble_07080105_01pct_encoding.json: exact-grid comparison across 2,035,179 positive study-area cells against the local Iowa DNR viewer TIFF. Iowa DNR compressed product documentation establishes feet. See the evidence file for scope and SHA-256 hashes.",
+          "background_definition": "Unknown background. JP2 zero occurs both in the valid zero and NoData cells of the aligned reference. Mask all raw zeros.",
+          "scenario": "DraftBLE watershed 07080105, 1% annual-chance flood",
+          "zero_is_valid": false,
+          "missing_raw_values": [
+            0
+          ]
+        },
+        "output_sha256": "b082df3499325aa2491565cf0fad82050d4fca25b4277fe1e685b2fc54401fb2",
+        "raw_scale_to_meters": 0.0030480000000000004,
+        "raw_offset_meters": 0.0,
+        "scenario": "DraftBLE watershed 07080105, 1% annual-chance flood",
+        "source_sha256": "35fa7a45be43381ce873244806a0591f46e68cede62334c89e57c5abc076b99e"
+      }
+    ]
+  },
+  "partial_selection": [
+    "flood_depth"
+  ],
+  "dataset_summaries": {},
+  "next_stage_authorized": false,
+  "completed_at_utc": "2026-11-26T17:51:07.161605+00:00"
+}

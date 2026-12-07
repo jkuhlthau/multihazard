@@ -1,0 +1,1 @@
+{"url": "https://quickstats.nass.usda.gov/row_counts", "criteria": {"year": "2025", "agg_level_desc": "COUNTY", "state_name": "IOWA", "county_name": "BOONE", "statisticcat_desc": "PRICE RECEIVED", "sector_desc": "CROPS"}, "http_status": 200, "retrieved_at": "2026-11-16T02:29:39.895877+00:00"}

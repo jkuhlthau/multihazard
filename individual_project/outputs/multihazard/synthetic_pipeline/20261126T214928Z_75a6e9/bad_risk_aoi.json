@@ -1,0 +1,81 @@
+{
+  "valuation_basis": "vulnerability",
+  "valuation_year": 2025,
+  "county_boundaries": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T214928Z_75a6e9\\inputs\\counties.gpkg",
+  "crop_products": {
+    "5": {
+      "crop_label": "Soybeans",
+      "commodity_desc": "SOYBEANS",
+      "class_desc": "ALL CLASSES",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "production_unit": "BU",
+      "match_evidence": "CDL crop code 5 names soybeans. Require the exact NASS soybean series."
+    },
+    "24": {
+      "crop_label": "Winter Wheat",
+      "commodity_desc": "WHEAT",
+      "class_desc": "WINTER",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "production_unit": "BU",
+      "match_evidence": "CDL code 24 specifically winter wheat; do not substitute all wheat."
+    },
+    "28": {
+      "crop_label": "Oats",
+      "commodity_desc": "OATS",
+      "class_desc": "ALL CLASSES",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "production_unit": "BU",
+      "match_evidence": "CDL code 28 identifies oats. Use grain yield and the matching bushel price."
+    },
+    "12": {
+      "crop_label": "Sweet Corn",
+      "commodity_desc": "SWEET CORN",
+      "class_desc": "ALL CLASSES",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "production_unit": "CWT",
+      "match_evidence": "CDL class 12 Sweet Corn. Use the combined sweet corn product only; fresh-market and processing series are separate. CDL metadata: https://www.nass.usda.gov/research-and-science/cropland/metadata/metadata-cdl25-fgdc-std-001-1998"
+    },
+    "27": {
+      "crop_label": "Rye",
+      "commodity_desc": "RYE",
+      "class_desc": "ALL CLASSES",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "production_unit": "BU",
+      "match_evidence": "CDL class 27 Rye. Use the aggregate rye grain series. CDL metadata: https://www.nass.usda.gov/research-and-science/cropland/metadata/metadata-cdl25-fgdc-std-001-1998"
+    },
+    "37": {
+      "crop_label": "Other Hay/Non Alfalfa",
+      "commodity_desc": "HAY",
+      "class_desc": "(EXCL ALFALFA)",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "production_unit": "TON",
+      "match_evidence": "CDL class 37 Other Hay/Non Alfalfa. Use USDA other hay excluding alfalfa. Haylage is a separate product. CDL metadata: https://www.nass.usda.gov/research-and-science/cropland/metadata/metadata-cdl25-fgdc-std-001-1998"
+    },
+    "68": {
+      "crop_label": "Apples",
+      "commodity_desc": "APPLES",
+      "class_desc": "ALL CLASSES",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "production_unit": "LB",
+      "match_evidence": "CDL class 68 Apples. Use the combined commercial apple crop, covering fresh and processing markets. CDL metadata: https://www.nass.usda.gov/research-and-science/cropland/metadata/metadata-cdl25-fgdc-std-001-1998"
+    }
+  },
+  "crop_year": 2025,
+  "exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T214928Z_75a6e9\\small\\outputs\\02_exposure\\20261126T214933Z_87e0b0\\handoff.json",
+  "vulnerability_handoffs": {
+    "flood": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T214928Z_75a6e9\\wide\\outputs\\03_vulnerability\\20261126T214930Z_82a43b\\handoff.json",
+    "drought": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T214928Z_75a6e9\\small\\outputs\\03_vulnerability\\20261126T214934Z_1dad93\\handoff.json",
+    "heat": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T214928Z_75a6e9\\small\\outputs\\03_vulnerability\\20261126T214934Z_1a3e61\\handoff.json",
+    "hail": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T214928Z_75a6e9\\small\\outputs\\03_vulnerability\\20261126T214934Z_e2d7f6\\handoff.json"
+  },
+  "economic_inputs_reviewed": false,
+  "yield_input": null,
+  "price_input": null,
+  "loss_response_input": null,
+  "target": "exposed_crop_value_usd",
+  "valuation_source": "public_web",
+  "quickstats_csv_folder": "../../Data/USDA_QuickStats",
+  "price_geography_policy": "county_preferred",
+  "yield_geography_policy": "state_for_multicounty",
+  "allow_same_year_national_fallback": true
+}

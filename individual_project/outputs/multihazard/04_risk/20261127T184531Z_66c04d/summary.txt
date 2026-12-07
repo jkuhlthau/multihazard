@@ -1,0 +1,3 @@
+SIMULATED - SYNTHETIC CURVES - NOT FOR INSURANCE RECOMMENDATIONS
+Calculated rows: 126
+Crop loss is in acre-equivalents. Dollar loss is in USD. Unknown inputs retain blank losses.

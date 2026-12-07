@@ -1,0 +1,10 @@
+[
+  {
+    "source_csv": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261123T030638Z_99438a\\partial_price\\csv_exports\\SYNTHETIC_EXAMPLE_ONLY.csv",
+    "sha256": "58e53ddb454215808b86fbe9a42826de13393ec2adb925bb74c673fa1883f4bf",
+    "loaded_at_utc": "2026-11-23T03:06:38.654304+00:00",
+    "retrieved_at_utc": null,
+    "status": "loaded",
+    "rows": 6
+  }
+]

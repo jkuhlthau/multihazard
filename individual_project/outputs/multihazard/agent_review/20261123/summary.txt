@@ -1,0 +1,64 @@
+MULTIHAZARD AGENTS 1-5 REVIEW
+Review date: 2026-11-23 UTC (2026-11-22 local)
+Result: Ready for a supervised sequential run with the documented handoff updates.
+This review did not rerun the full real-data preparation or replace pilot results.
+
+CORRECTIONS
+- Added AGENTS.md entry points to each of the five stage folders, referencing
+  the detailed agent.md and the new Multihazard/RUNBOOK.md.
+- Documented sequential execution and exact handoff/config updates for new runs.
+- Documented crop-inventory preparation before the gNATSGO crop-soil overlay.
+- Clarified that Agent 3 uses four indicator scripts. Its generic run.py is the
+  optional damage-model runner, not the current descriptive workflow.
+- Removed contradictory superseded Agent 4 instructions. Current default is
+  exposure-basis Exposed Crop Value, local official CSVs, county-portion yields
+  and state marketing-year prices.
+- Corrected future Agent 4 handoffs to describe the configured yield policy.
+- Removed obsolete language claiming downstream stages are not implemented.
+
+VERIFICATION
+All 75 tests passed: preparation 22, exposure 5, vulnerability 24, risk 19,
+validation 5. Risk tests also passed again after the metadata correction.
+All configured handoff files exist. Source glob counts:
+  draft depth 1; crop raster 1; JP2 depths 8; FEMA geodatabase 1;
+  county boundaries 1; summer temperature files 3; USDM shapefiles 416;
+  cached MESH rasters 2; SPEI raster 1; gNATSGO mapunit raster 1.
+These counts establish discovery, not scientific readiness or full AOI coverage.
+
+Fresh Agents 1-4 synthetic pipeline: PASS, all four positive hazards, two AOIs,
+known acreage checks, mixed-AOI rejection, pilot pointers unchanged.
+  ../../synthetic_pipeline/20261123T030639Z_83480a/verification.json
+Offline CSV valuation examples: PASS, positive, fallback and missing inputs.
+  ../../synthetic_examples/20261123T030638Z_99438a/verification.json
+Fresh Agent 5 examples: PASS for intended cross-state and config-only AOI checks;
+deliberate mismatched geometry rejected; independent GIS remains NOT CHECKED.
+  ../../validation_examples/20261123T030716Z_ffb2ad/verification.json
+Paths above are relative to this dated review folder.
+
+BEFORE EACH NEW STAGE
+Existing configs deliberately still identify historical pilot handoffs. They are
+not an automatically connected future run. Follow RUNBOOK.md to replace explicit
+paths with each new selected output, keeping AOI/year and lineage consistent.
+Agent 5 needs the exact newly selected risk folder ID. Never guess from latest.
+
+REMAINING REAL-DATA LIMITS
+- Exact-file flood-depth encoding is unresolved. Agent 1 owns readiness; new
+  depth-band vulnerability must remain blocked until approved, regardless of
+  historical provisional outputs. Do not fabricate a conversion or bypass checks.
+- Local CSVs currently lack compatible county yields and state prices. Exposed
+  acres remain reportable; missing dollar values remain blank.
+- Missing/partial hazard coverage and unrated soil properties remain unknown.
+- A matching independent GIS acreage result is still needed for the real audit.
+- No local hail report points means no eligible report-driven events, not proven
+  absence of hail. Zero heat requires valid temperature coverage.
+- The optional vulnerability-basis valuation adapter requires four matching
+  indicator handoffs; it cannot be completed by inserting an old blocked result.
+- Synthetic MESH fixtures do not verify the real GRIB codec or source encoding.
+- Current equal-area calculations support contiguous-US AOIs; source coverage
+  remains geographically limited, especially the Iowa flood datasets.
+
+AGENT INTERFACE
+The role files and AGENTS.md entry points provide project instructions. They do
+not themselves register selectable custom agents. Start each stage by explicitly
+asking the agent to read its stage files, as shown in RUNBOOK.md, and stop before
+the next stage. No five-agent production run was started during this review.

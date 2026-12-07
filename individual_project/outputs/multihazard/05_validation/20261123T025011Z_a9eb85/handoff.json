@@ -1,0 +1,166 @@
+{
+  "agent": "validation",
+  "status": "INCOMPLETE",
+  "example_only": false,
+  "risk_run_id": "20261123T024035Z_c4bc07",
+  "exposure_run_id": "20261120T191635Z_0f4fb9",
+  "preparation_run_id": "20261120T183738Z_62741a",
+  "aoi_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\AreaofInterest\\area_of_interest.shp",
+  "aoi_geometry_sha256": "dee059c2bea4c3e6531105f2895eb2f5c72a41e394bece22dad0208c07195d26",
+  "checks": [
+    {
+      "check": "risk_aoi_matches_configuration",
+      "status": "PASS",
+      "detail": "Actual geometry comparison, not AOI name",
+      "difference_m2": 0.0
+    },
+    {
+      "check": "exposure_aoi_matches_configuration",
+      "status": "PASS",
+      "detail": "Actual geometry comparison, not AOI name",
+      "difference_m2": 0.0
+    },
+    {
+      "check": "risk_to_exposure_hash",
+      "status": "PASS",
+      "detail": "Explicit Agent 4 lineage and content hash",
+      "exposure_run_id": "20261120T191635Z_0f4fb9"
+    },
+    {
+      "check": "preparation_aoi_matches_configuration",
+      "status": "PASS",
+      "detail": "Actual geometry comparison, not AOI name",
+      "difference_m2": 0.0
+    },
+    {
+      "check": "exposure_to_preparation_hash",
+      "status": "PASS",
+      "detail": "Explicit Agent 2 lineage",
+      "preparation_run_id": "20261120T183738Z_62741a"
+    },
+    {
+      "check": "crop_geometries_inside_aoi",
+      "status": "PASS",
+      "detail": "Known crop footprints must stay in configured AOI",
+      "crop_acres": 12102.83222108309
+    },
+    {
+      "check": "exposure_percentage_denominators",
+      "status": "PASS",
+      "detail": "Checked both stated AOI crop-type and all-crop denominators",
+      "mismatches": 0
+    },
+    {
+      "check": "coverage_FEMA_SFHA",
+      "status": "PASS",
+      "detail": "Coverage checked independently by crop and period; repeated row acres are not a unique seasonal total.",
+      "rows": 16,
+      "rows_with_unknown_coverage": 0
+    },
+    {
+      "check": "coverage_USDM",
+      "status": "WARNING",
+      "detail": "Coverage checked independently by crop and period; repeated row acres are not a unique seasonal total.",
+      "rows": 4160,
+      "rows_with_unknown_coverage": 3882
+    },
+    {
+      "check": "coverage_heat",
+      "status": "PASS",
+      "detail": "Coverage checked independently by crop and period; repeated row acres are not a unique seasonal total.",
+      "rows": 1472,
+      "rows_with_unknown_coverage": 0
+    },
+    {
+      "check": "unavailable_flood_depth",
+      "status": "WARNING",
+      "detail": "Depth units, background/scenario definitions and exposure measure unresolved; calculation not enabled."
+    },
+    {
+      "check": "unavailable_hail",
+      "status": "WARNING",
+      "detail": "Requires AOI-specific local-report discovery, verified event MESH and resolved background/threshold definitions; calculation not enabled."
+    },
+    {
+      "check": "source_dataset_coverage_limits",
+      "status": "WARNING",
+      "detail": "Some prepared sources lack resolved quantitative coverage/readiness. Listed separately in dataset_coverage.csv; no zero-coverage inference."
+    },
+    {
+      "check": "soil_aoi_matches_configuration",
+      "status": "PASS",
+      "detail": "Actual geometry comparison, not AOI name",
+      "difference_m2": 0.0
+    },
+    {
+      "check": "coverage_soil_drclassdcd",
+      "status": "WARNING",
+      "detail": "Soil geometry is not sufficient; individual property ratings checked.",
+      "unknown_property_acres": 2.6687381198453854
+    },
+    {
+      "check": "coverage_soil_aws0100wta",
+      "status": "WARNING",
+      "detail": "Soil geometry is not sufficient; individual property ratings checked.",
+      "unknown_property_acres": 2.6687381198453854
+    },
+    {
+      "check": "risk_acres_reconcile_upstream",
+      "status": "PASS",
+      "detail": "Audit retains every exposure record even when main report condenses N/A.",
+      "mismatches": 0
+    },
+    {
+      "check": "geographic_benchmarks_and_value_reconciliation",
+      "status": "PASS",
+      "detail": "Verified actual geography portions, year/product/practice/period, matching units, valued/unvalued acres and partial-total labels.",
+      "errors": {},
+      "valued_portions": 0
+    },
+    {
+      "check": "actual_benchmark_values",
+      "status": "NOT CHECKED",
+      "detail": "No compatible yield/price pair in this run. Missing inputs were not replaced with zero."
+    },
+    {
+      "check": "heat_na_has_valid_zero_evidence",
+      "status": "PASS",
+      "detail": "N/A requires valid temperature coverage and no exceedances."
+    },
+    {
+      "check": "internal_gis_spot_recalculation",
+      "status": "PASS",
+      "detail": "Same software/source lineage; not independent GIS evidence.",
+      "crop": "Corn",
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "reported_acres": 143.68749869451813,
+      "recalculated_acres": 143.68749869451838
+    },
+    {
+      "check": "independent_gis_spot_check",
+      "status": "NOT CHECKED",
+      "detail": "No matching independent GIS export with AOI geometry, run IDs, crop/scenario identifiers, method and acreage. Older Insurance verification is not a matching independent result.",
+      "selected_crop": "Corn",
+      "selected_hazard": "FEMA_SFHA",
+      "selected_period": "2026 mapping / 2025 crops"
+    }
+  ],
+  "sources": {
+    "risk_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\04_risk\\20261123T024035Z_c4bc07\\handoff.json",
+    "risk_handoff_sha256": "b89e7f4cd815dab27edd6d3bade235f2d97ea1f9acd0648c452c397ba9bbbb1c",
+    "exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\02_exposure\\20261120T191635Z_0f4fb9\\handoff.json",
+    "preparation_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261120T183738Z_62741a\\handoff.json"
+  },
+  "independent_spot_check": "See explicitly separate internal and independent checks.",
+  "config": {
+    "data_prep_config": "../data_prep/config.json",
+    "risk_handoff": "../../outputs/multihazard/04_risk/20261123T024035Z_c4bc07/handoff.json",
+    "risk_run_id": "20261123T024035Z_c4bc07",
+    "soil_handoff": "../../outputs/multihazard/01_data_prep/20261122T023057Z_475c00/handoff.json",
+    "independent_gis_result": null,
+    "acre_tolerance": 0.01,
+    "example_only": false
+  }
+}

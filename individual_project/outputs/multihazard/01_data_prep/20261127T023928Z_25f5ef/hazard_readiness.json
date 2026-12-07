@@ -1,0 +1,31 @@
+{
+  "flood_depth": [
+    {
+      "owner": "data_prep",
+      "status": "ready",
+      "encoding_verified": true,
+      "canonical_units": "ft",
+      "canonical_scale": 1,
+      "canonical_offset": 0,
+      "declaration": {
+        "reviewed": true,
+        "source_sha256": "35fa7a45be43381ce873244806a0591f46e68cede62334c89e57c5abc076b99e",
+        "raw_scale": 0.01,
+        "raw_offset": 0.0,
+        "physical_units": "ft",
+        "evidence": "iowa_draftble_07080105_01pct_encoding.json: exact-grid comparison across 2,035,179 positive study-area cells against the local Iowa DNR viewer TIFF. Iowa DNR compressed product documentation establishes feet. See the evidence file for scope and SHA-256 hashes.",
+        "background_definition": "Unknown background. JP2 zero occurs both in the valid zero and NoData cells of the aligned reference. Mask all raw zeros.",
+        "scenario": "DraftBLE watershed 07080105, 1% annual-chance flood",
+        "zero_is_valid": false,
+        "missing_raw_values": [
+          0
+        ]
+      },
+      "output_sha256": "f1ef1c6fb6a017f8420501a7cd1dc1a72dcf7ff3df702bb2c66d43caa99f1c32",
+      "raw_scale_to_feet": 0.01,
+      "raw_offset_feet": 0.0,
+      "scenario": "DraftBLE watershed 07080105, 1% annual-chance flood",
+      "source_sha256": "35fa7a45be43381ce873244806a0591f46e68cede62334c89e57c5abc076b99e"
+    }
+  ]
+}

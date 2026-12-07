@@ -1,0 +1,49 @@
+SYNTHETIC EXAMPLE ONLY - NO LIVE API REQUESTS
+Exposed crop value — valuation year 2025
+
+Main report rows: 7; upstream rows retained in audit: 7
+Rows with valued acreage: 4
+Valuation source: offline Quick Stats CSV exports (1 files); no API key or network required.
+
+Dollars are exposed crop value, not economic loss.
+Totals are independent per hazard/event/threshold. Do not sum nested thresholds or repeated dates.
+See hazard_value_summary.csv for independent totals; geographic_valuations.csv contains supporting detail and must not be added to the main rows.
+
+Report: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_examples\20261123T030638Z_99438a\multi_state\04_risk\20261123T030638Z_c53090\exposed_crop_value.csv
+SYNTHETIC EXAMPLE ONLY - NO LIVE API REQUESTS
+Exposed crop value — valuation year 2025
+
+Main report rows: 7; upstream rows retained in audit: 7
+Rows with valued acreage: 3
+Valuation source: offline Quick Stats CSV exports (1 files); no API key or network required.
+
+Dollars are exposed crop value, not economic loss.
+Totals are independent per hazard/event/threshold. Do not sum nested thresholds or repeated dates.
+See hazard_value_summary.csv for independent totals; geographic_valuations.csv contains supporting detail and must not be added to the main rows.
+
+Report: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_examples\20261123T030638Z_99438a\partial_price\04_risk\20261123T030638Z_d1bacb\exposed_crop_value.csv
+SYNTHETIC EXAMPLE ONLY - NO LIVE API REQUESTS
+Exposed crop value — valuation year 2025
+
+Main report rows: 7; upstream rows retained in audit: 7
+Rows with valued acreage: 4
+Valuation source: offline Quick Stats CSV exports (1 files); no API key or network required.
+
+Dollars are exposed crop value, not economic loss.
+Totals are independent per hazard/event/threshold. Do not sum nested thresholds or repeated dates.
+See hazard_value_summary.csv for independent totals; geographic_valuations.csv contains supporting detail and must not be added to the main rows.
+
+Report: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_examples\20261123T030638Z_99438a\single_county_fallback\04_risk\20261123T030638Z_d9493c\exposed_crop_value.csv
+SYNTHETIC EXAMPLE ONLY - NO LIVE API REQUESTS
+Exposed crop value — valuation year 2025
+
+Main report rows: 7; upstream rows retained in audit: 7
+Rows with valued acreage: 0
+Valuation source: offline Quick Stats CSV exports (1 files); no API key or network required.
+
+Dollars are exposed crop value, not economic loss.
+Totals are independent per hazard/event/threshold. Do not sum nested thresholds or repeated dates.
+See hazard_value_summary.csv for independent totals; geographic_valuations.csv contains supporting detail and must not be added to the main rows.
+
+Report: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_examples\20261123T030638Z_99438a\missing_all_prices\04_risk\20261123T030638Z_ba7364\exposed_crop_value.csv
+Synthetic verification PASSED: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_examples\20261123T030638Z_99438a\verification.json

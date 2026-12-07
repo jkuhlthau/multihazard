@@ -1,0 +1,1 @@
+ALL DATA IN THIS FOLDER ARE FABRICATED TEST FIXTURES. No live NASS requests. Pilot outputs and pointers are untouched.

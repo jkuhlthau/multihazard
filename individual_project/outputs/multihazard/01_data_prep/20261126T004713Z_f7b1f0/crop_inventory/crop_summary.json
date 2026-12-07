@@ -1,0 +1,117 @@
+{
+  "status": "computed_from_mapped_crop_footprints",
+  "crop_types": [
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "area_m2": 532190.4577779588,
+      "area_ha": 53.219045777795884,
+      "area_acres": 131.50712608240786,
+      "pct_aoi": 53.1814536898885,
+      "pct_mapped_crop_area": 63.0888055572981,
+      "raster_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004713Z_f7b1f0\\crops\\000_2025_10m_cdls.tif",
+      "classification_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\metadata_CDL25_ISO_19115-3.xml"
+    },
+    {
+      "crop_code": 1,
+      "crop_name": "Corn",
+      "crop_year": 2025,
+      "area_m2": 272345.94976016646,
+      "area_ha": 27.234594976016645,
+      "area_acres": 67.29814980652338,
+      "pct_aoi": 27.215357402822736,
+      "pct_mapped_crop_area": 32.28539786390816,
+      "raster_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004713Z_f7b1f0\\crops\\000_2025_10m_cdls.tif",
+      "classification_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\metadata_CDL25_ISO_19115-3.xml"
+    },
+    {
+      "crop_code": 28,
+      "crop_name": "Oats",
+      "crop_year": 2025,
+      "area_m2": 23430.32596365083,
+      "area_ha": 2.343032596365083,
+      "area_acres": 5.789759635147966,
+      "pct_aoi": 2.3413775594127073,
+      "pct_mapped_crop_area": 2.777560659461529,
+      "raster_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004713Z_f7b1f0\\crops\\000_2025_10m_cdls.tif",
+      "classification_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\metadata_CDL25_ISO_19115-3.xml"
+    },
+    {
+      "crop_code": 36,
+      "crop_name": "Alfalfa",
+      "crop_year": 2025,
+      "area_m2": 13800.0,
+      "area_ha": 1.38,
+      "area_acres": 3.4100542642468814,
+      "pct_aoi": 1.379025215868605,
+      "pct_mapped_crop_area": 1.6359284612614329,
+      "raster_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004713Z_f7b1f0\\crops\\000_2025_10m_cdls.tif",
+      "classification_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\metadata_CDL25_ISO_19115-3.xml"
+    },
+    {
+      "crop_code": 37,
+      "crop_name": "Other Hay/Non Alfalfa",
+      "crop_year": 2025,
+      "area_m2": 1690.9358451515436,
+      "area_ha": 0.16909358451515435,
+      "area_acres": 0.4178393470526758,
+      "pct_aoi": 0.1689741426724688,
+      "pct_mapped_crop_area": 0.20045290400366417,
+      "raster_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004713Z_f7b1f0\\crops\\000_2025_10m_cdls.tif",
+      "classification_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\metadata_CDL25_ISO_19115-3.xml"
+    },
+    {
+      "crop_code": 4,
+      "crop_name": "Sorghum",
+      "crop_year": 2025,
+      "area_m2": 100.0,
+      "area_ha": 0.01,
+      "area_acres": 0.024710538146716532,
+      "pct_aoi": 0.009992936346873949,
+      "pct_mapped_crop_area": 0.011854554067111833,
+      "raster_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004713Z_f7b1f0\\crops\\000_2025_10m_cdls.tif",
+      "classification_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\metadata_CDL25_ISO_19115-3.xml"
+    }
+  ],
+  "crop_type_count": 6,
+  "total_crop_area_m2": 843557.6693469277,
+  "total_crop_acres": 208.4476396735255,
+  "aoi_area_m2": 1000706.8646172514,
+  "valid_raster_footprint_m2": 1000706.8646172676,
+  "outside_valid_raster_footprint_m2": 0,
+  "unknown_or_unclassified_codes": [],
+  "unknown_or_unclassified_m2": 0.0,
+  "landcover_area_m2_by_code": {
+    "1": 272345.94976016646,
+    "4": 100.0,
+    "5": 532190.4577779588,
+    "28": 23430.32596365083,
+    "36": 13800.0,
+    "37": 1690.9358451515436,
+    "121": 13108.76486059948,
+    "122": 13344.234454284888,
+    "123": 10100.0,
+    "124": 8637.631437915843,
+    "131": 7310.03912720058,
+    "152": 100.0,
+    "176": 94652.21606769874,
+    "195": 9896.3093226403
+  },
+  "measurement_crs": "EPSG:5070",
+  "m2_per_acre": 4046.8564224,
+  "crop_selection": "Planted crops, hay, seed crops, orchards and double crops; excludes fallow, pasture, background and non-crop land",
+  "method": "Native valid CDL pixel polygons; exact AOI intersection. Pixel footprints are not surveyed field boundaries.",
+  "sources": {
+    "prepared_raster": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004713Z_f7b1f0\\crops\\000_2025_10m_cdls.tif",
+    "classification_metadata": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\metadata_CDL25_ISO_19115-3.xml",
+    "raster_sha256": "3b2a8db301c060abe55b9842fc204d8f9191801cef0b8eb0e95a3dc575aa4fe0",
+    "metadata_sha256": "c9bf6a0cba1e951ef946f827137dc9d7ee1537dcaa5f5ec9bb7ab3aa39d0ecf5",
+    "retrieval_note": "Existing local files reused; no new download. Original download URL/time unavailable unless recorded in parent handoff.",
+    "original_raster": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\2025_10m_cdls.tif"
+  },
+  "outputs": {
+    "table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004713Z_f7b1f0\\crop_inventory\\crop_summary.csv",
+    "spatial": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004713Z_f7b1f0\\crop_inventory\\crop_areas.gpkg"
+  }
+}

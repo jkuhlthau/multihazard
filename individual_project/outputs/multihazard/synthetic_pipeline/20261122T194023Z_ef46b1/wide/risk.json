@@ -1,0 +1,47 @@
+{
+  "valuation_basis": "vulnerability",
+  "valuation_year": 2025,
+  "county_boundaries": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\inputs\\counties.gpkg",
+  "crop_products": {
+    "5": {
+      "crop_label": "Soybeans",
+      "commodity_desc": "SOYBEANS",
+      "class_desc": "ALL CLASSES",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+      "production_unit": "BU",
+      "match_evidence": "CDL crop code 5 names soybeans; no production practice specified. Require exact NASS soybean series, not soybean seed or another product."
+    },
+    "24": {
+      "crop_label": "Winter Wheat",
+      "commodity_desc": "WHEAT",
+      "class_desc": "WINTER",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+      "production_unit": "BU",
+      "match_evidence": "CDL code 24 specifically winter wheat; do not substitute all wheat."
+    },
+    "28": {
+      "crop_label": "Oats",
+      "commodity_desc": "OATS",
+      "class_desc": "ALL CLASSES",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+      "production_unit": "BU",
+      "match_evidence": "CDL code 28 is oats, practice unspecified; exact grain yield and matching bushel price only."
+    }
+  },
+  "crop_year": 2025,
+  "exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\wide\\outputs\\02_exposure\\20261122T194025Z_5b0e84\\handoff.json",
+  "vulnerability_handoffs": {
+    "flood": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\wide\\outputs\\03_vulnerability\\20261122T194026Z_426985\\handoff.json",
+    "drought": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\wide\\outputs\\03_vulnerability\\20261122T194026Z_335e6a\\handoff.json",
+    "heat": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\wide\\outputs\\03_vulnerability\\20261122T194027Z_beaf8a\\handoff.json",
+    "hail": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\wide\\outputs\\03_vulnerability\\20261122T194027Z_15aeed\\handoff.json"
+  },
+  "economic_inputs_reviewed": false,
+  "yield_input": null,
+  "price_input": null,
+  "loss_response_input": null,
+  "target": "exposed_crop_value_usd"
+}

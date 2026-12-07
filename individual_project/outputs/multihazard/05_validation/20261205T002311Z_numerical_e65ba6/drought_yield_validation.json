@@ -1,0 +1,99 @@
+{
+  "agent": "validation",
+  "assessment": "county_year_drought_yield_loss",
+  "status": "INCOMPLETE",
+  "vulnerability_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261205T002311Z_numerical_e65ba6\\drought_yield_loss.handoff.json",
+  "vulnerability_sha256": "93924d661db49bb4fafa9203ece18dc3c8187ee281ba0696e483ae1638d4a9f8",
+  "checks": [
+    {
+      "check": "exposure_handoff_integrity",
+      "status": "PASS",
+      "detail": "Recorded input/output SHA256"
+    },
+    {
+      "check": "table_integrity",
+      "status": "PASS",
+      "detail": "Recorded input/output SHA256"
+    },
+    {
+      "check": "weekly_table_integrity",
+      "status": "PASS",
+      "detail": "Recorded input/output SHA256"
+    },
+    {
+      "check": "model_snapshot_integrity",
+      "status": "PASS",
+      "detail": "Recorded input/output SHA256"
+    },
+    {
+      "check": "exposure_table_integrity",
+      "status": "PASS",
+      "detail": "Recorded input/output SHA256"
+    },
+    {
+      "check": "inventory_artifact_handoff.json",
+      "status": "PASS",
+      "detail": "AOI/county/crop/preparation artifact SHA256"
+    },
+    {
+      "check": "inventory_artifact_crop_areas.gpkg",
+      "status": "PASS",
+      "detail": "AOI/county/crop/preparation artifact SHA256"
+    },
+    {
+      "check": "inventory_artifact_US_County_Boundaries.geojson",
+      "status": "PASS",
+      "detail": "AOI/county/crop/preparation artifact SHA256"
+    },
+    {
+      "check": "inventory_artifact_aoi.gpkg",
+      "status": "PASS",
+      "detail": "AOI/county/crop/preparation artifact SHA256"
+    },
+    {
+      "check": "table_matches_handoff",
+      "status": "PASS",
+      "detail": "Every county-year row matches the reported values"
+    },
+    {
+      "check": "recompute_from_exposure",
+      "status": "PASS",
+      "detail": "Sum all agricultural crop classes with one denominator; reconcile weekly inputs"
+    },
+    {
+      "check": "all_requested_crops",
+      "status": "PASS",
+      "detail": "All 22 requested crop classes retained"
+    },
+    {
+      "check": "unique_county_crop_year",
+      "status": "PASS",
+      "detail": "One fraction per county/crop/year"
+    },
+    {
+      "check": "fractions_and_unsupported_classes",
+      "status": "PASS",
+      "detail": "Independent exponential calculation; unknown is not zero; Sweet Corn unsupported"
+    },
+    {
+      "check": "user_half_week_check",
+      "status": "PASS",
+      "detail": "Corn 0.5 weighted D1 weeks: 0.001588736620"
+    },
+    {
+      "check": "countywide_baseline_loss",
+      "status": "PASS",
+      "detail": "Countywide baseline value times county-year fraction exactly once; no weekly/exposed-value multiplication"
+    },
+    {
+      "check": "window_and_coverage",
+      "status": "NOT CHECKED",
+      "detail": "Incomplete weeks/coverage withhold supported fractions"
+    },
+    {
+      "check": "scientific_and_independent_GIS_validation",
+      "status": "NOT CHECKED",
+      "detail": "User-supplied model selection; paper not independently retrieved; audit is internal"
+    }
+  ]
+}

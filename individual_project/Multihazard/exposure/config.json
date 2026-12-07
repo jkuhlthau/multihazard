@@ -1,0 +1,10 @@
+{
+  "measurement_crs": "EPSG:5070",
+  "heat_definition": {"tmax_threshold_f": 95, "comparison": ">", "duration": "individual days", "decision_source": "User: Tmax anything over 95 degrees; interpreted as Fahrenheit"},
+  "limitations": [
+    "CDL footprints describe crop locations, not surveyed fields or crop presence on every event date.",
+    "FEMA mapping is the supplied 2026 snapshot applied to 2025 crop locations.",
+    "USDM cumulative thresholds and weekly exposures must not be added as unique seasonal acreage.",
+    "Results measure mapped exposure, not vulnerability or economic loss."
+  ]
+}

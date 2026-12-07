@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "pilot": "actual upstream exposure, no live NASS credentials available",
+  "rows_preserved": 5648,
+  "every_row_acres_reconciles": true,
+  "all_crops_retained": 16,
+  "missing_benchmarks_leave_dollars_blank": true,
+  "synthetic_unit_and_partial_valuation_tests": "passed; not USDA observations"
+}

@@ -1,0 +1,29 @@
+AGENT 5 VALIDATION: INCOMPLETE
+Example only: True
+AOI: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_pipeline\20261123T195206Z_8ca272\wide\outputs\01_data_prep\20261123T195207Z_d74029\aoi.gpkg
+Risk run: 20261123T195221Z_04c964
+
+PASS | risk_aoi_matches_configuration | Actual geometry comparison, not AOI name
+PASS | exposure_aoi_matches_configuration | Actual geometry comparison, not AOI name
+PASS | crop_year_consistency | Crop year is distinct from valuation year; verify both explicitly.
+PASS | risk_to_exposure_hash | Explicit Agent 4 lineage and content hash
+PASS | preparation_aoi_matches_configuration | Actual geometry comparison, not AOI name
+PASS | exposure_to_preparation_hash | Explicit Agent 2 lineage
+PASS | crop_geometries_inside_aoi | Known crop footprints must stay in configured AOI
+PASS | exposure_percentage_denominators | Checked both stated AOI crop-type and all-crop denominators
+PASS | coverage_FEMA_SFHA | Coverage checked independently by crop and period; repeated row acres are not a unique seasonal total.
+WARNING | coverage_USDM | Coverage checked independently by crop and period; repeated row acres are not a unique seasonal total.
+PASS | coverage_flood_depth | Coverage checked independently by crop and period; repeated row acres are not a unique seasonal total.
+PASS | coverage_hail | Coverage checked independently by crop and period; repeated row acres are not a unique seasonal total.
+PASS | coverage_heat | Coverage checked independently by crop and period; repeated row acres are not a unique seasonal total.
+PASS | raster_coverage_crops | Actual valid pixel footprints intersected with AOI/crops. Unknown crop area in unobserved land is not assumed zero.
+PASS | prepared_artifact_integrity_draft_dfirm_depth | Prepared raster must still match Agent 1 approved artifact hash.
+PASS | prepared_artifact_integrity_hail | Prepared raster must still match Agent 1 approved artifact hash.
+PASS | prepared_artifact_integrity_hail | Prepared raster must still match Agent 1 approved artifact hash.
+NOT CHECKED | soil_covariate_coverage | No AOI-matched soil handoff configured.
+PASS | risk_acres_reconcile_upstream | Audit retains every exposure record even when main report condenses N/A.
+PASS | county_boundary_coverage | Check county coverage against known crop footprints, not county labels.
+PASS | geographic_benchmarks_and_value_reconciliation | Verified actual geography portions, year/product/practice/period, matching units, valued/unvalued acres and partial-total labels.
+PASS | totals_and_no_detail_double_count | Totals checked against main detail only, never added to geographic detail or repeated event/threshold groups.
+PASS | internal_gis_spot_recalculation | Same software/source lineage; not independent GIS evidence.
+NOT CHECKED | independent_gis_spot_check | No matching independent GIS export with AOI geometry, run IDs, crop/scenario identifiers, method and acreage. Older Insurance verification is not a matching independent result.

@@ -1,0 +1,26 @@
+{
+  "flood_indicator_depth_cutoffs_ft": [
+    0,
+    1,
+    2,
+    3,
+    6
+  ],
+  "flood_indicator_depth_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T195246Z_873b9a\\small\\outputs\\01_data_prep\\20261122T195255Z_a26548\\handoff.json",
+  "flood_indicator_soil_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T195246Z_873b9a\\small\\outputs\\01_data_prep\\20261122T195258Z_761bd5\\handoff.json",
+  "flood_indicator_exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T195246Z_873b9a\\small\\outputs\\02_exposure\\20261122T195259Z_49e755\\handoff.json",
+  "drought_soil_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T195246Z_873b9a\\small\\outputs\\01_data_prep\\20261122T195258Z_761bd5\\handoff.json",
+  "drought_exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T195246Z_873b9a\\small\\outputs\\02_exposure\\20261122T195259Z_49e755\\handoff.json",
+  "drought_storage_field": "aws0100wta",
+  "heat_exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T195246Z_873b9a\\small\\outputs\\02_exposure\\20261122T195259Z_49e755\\handoff.json",
+  "heat_soil_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T195246Z_873b9a\\wide\\outputs\\01_data_prep\\20261122T195250Z_ab8889\\handoff.json",
+  "heat_storage_field": "aws0100wta",
+  "heat_tmax_threshold_f": 95,
+  "hail_prep_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T195246Z_873b9a\\small\\outputs\\01_data_prep\\20261122T195255Z_a26548\\handoff.json",
+  "hail_exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T195246Z_873b9a\\small\\outputs\\02_exposure\\20261122T195259Z_49e755\\handoff.json",
+  "hail_band_cutoffs_inches": [
+    0,
+    1,
+    2
+  ]
+}

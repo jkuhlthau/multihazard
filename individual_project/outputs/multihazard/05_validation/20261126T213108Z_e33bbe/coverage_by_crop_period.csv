@@ -1,0 +1,33 @@
+crop_code,crop_year,hazard,period,threshold,exposed_acres,evaluated_acres,unknown_acres,unknown_hazard_coverage_acres,unvalued_acres,synthetic_data,assessment_status
+1,2025,FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,143.68749869451813,0.0,143.68749869451813,1.749024632526987e-11,143.68749869451813,True,simulated
+4,2025,FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,0.08620684505731055,0.0,0.08620684505731055,0.0,0.08620684505731055,True,simulated
+5,2025,FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,206.078001012221,0.0,206.078001012221,0.0,0.0,True,simulated
+6,2025,FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,0.0,0.0,0.0,0.0,0.0,True,simulated
+12,2025,FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,0.18409124864169746,0.0,0.18409124864169746,2.0037910700568738e-12,0.18409124864169746,True,simulated
+24,2025,FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,0.0,0.0,0.0,0.0,0.0,True,simulated
+27,2025,FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,0.06438516688564212,0.0,0.06438516688564212,0.0,0.06438516688564212,True,simulated
+28,2025,FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,0.0,0.0,0.0,0.0,0.0,True,simulated
+36,2025,FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,1.1360567307882685,0.0,1.1360567307882685,2.200664216913067e-12,1.1360567307882685,True,simulated
+37,2025,FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,7.09200586857369,0.0,7.09200586857369,0.0,7.09200586857369,True,simulated
+42,2025,FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,0.02388769728830728,0.0,0.02388769728830728,0.0,0.02388769728830728,True,simulated
+58,2025,FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,0.0,0.0,0.0,0.0,0.0,True,simulated
+59,2025,FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,0.024710538146716532,0.0,0.024710538146716532,0.0,0.024710538146716532,True,simulated
+60,2025,FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,0.0,0.0,0.0,0.0,0.0,True,simulated
+68,2025,FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,0.05003940584213471,0.0,0.05003940584213471,0.0,0.05003940584213471,True,simulated
+205,2025,FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,0.01743950123414786,0.0,0.01743950123414786,0.0,0.01743950123414786,True,simulated
+1,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",Depth >0 m,96.827165561881,96.82716556188102,0.0,6017.818529371653,96.827165561881,True,simulated
+4,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",Depth >0 m,0.10680247625661399,0.10680247625661397,1.4046314701497825e-17,2.413672414708472,0.10680247625661399,True,simulated
+5,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",Depth >0 m,119.73185262793022,119.73185262793021,1.4383426254333772e-14,5635.424625931805,0.0,True,simulated
+6,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",Depth >0 m,0.0,0.0,0.0,0.024710538146716532,0.0,True,simulated
+12,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",Depth >0 m,0.0,0.0,0.0,6.405307965871692,0.0,True,simulated
+24,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",Depth >0 m,0.0,0.0,0.0,0.1482632288802992,0.0,True,simulated
+27,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",Depth >0 m,0.0,0.0,0.0,0.49421076293433064,0.0,True,simulated
+28,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",Depth >0 m,0.0,0.0,0.0,102.01120459746414,0.0,True,simulated
+36,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",Depth >0 m,0.4720447522628012,0.4720447522628011,5.61852588059913e-17,86.10505172025333,0.4720447522628012,True,simulated
+37,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",Depth >0 m,2.723194217827851,2.7231942178278525,0.0,26.590424370351933,2.723194217827851,True,simulated
+42,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",Depth >0 m,0.0,0.0,0.0,0.09884215258686613,0.0,True,simulated
+58,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",Depth >0 m,0.0,0.0,0.0,0.024710538146716532,0.0,True,simulated
+59,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",Depth >0 m,0.024636217146463944,0.024636217146463947,0.0,2.569970288258772,0.024636217146463944,True,simulated
+60,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",Depth >0 m,0.0,0.0,0.0,0.3953686103474645,0.0,True,simulated
+68,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",Depth >0 m,0.049421076293433064,0.04942107629343306,7.023157350748912e-18,0.3953686103474645,0.049421076293433064,True,simulated
+205,2025,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",Depth >0 m,0.07998922348446016,0.07998922348446016,0.0,1.8968538282528626,0.07998922348446016,True,simulated

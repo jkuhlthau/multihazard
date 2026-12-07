@@ -1,0 +1,168 @@
+RUNNING SYNTHETIC AOI: wide
+crops: crops.tif
+draft_dfirm_depth: depth.tif
+fema: fema.gpkg
+counties: counties.gpkg
+heat: heat.nc
+drought: Drought_Areas_US_D0.shp
+drought: Drought_Areas_US_D1.shp
+drought: Drought_Areas_US_D2.shp
+drought: Drought_Areas_US_D3.shp
+drought: Drought_Areas_US_D4.shp
+Hail report discovery: local_report_dates_found (2 UTC event dates)
+hail: MRMS_MESH_Max_1440min_00.50_20250702-000000.grib2
+hail: MRMS_MESH_Max_1440min_00.50_20250704-000000.grib2
+Status: partial
+Handoff: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_pipeline\20261123T030639Z_83480a\wide\outputs\01_data_prep\20261123T030639Z_196b6d\handoff.json
+gnatsgo: soil.tif
+Status: partial
+Handoff: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_pipeline\20261123T030639Z_83480a\wide\outputs\01_data_prep\20261123T030641Z_17cde5\handoff.json
+C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\.venv-agentic-geoai\Lib\site-packages\pyogrio\geopandas.py:382: UserWarning: More than one layer found in 'crop_areas.gpkg': 'crop_areas' (default), 'aoi'. Specify layer parameter to avoid this warning.
+  result = read_func(
+Crop classes: 2; crop acres: 59.31; exposure rows: 22
+{
+  "fema": {
+    "status": "computed_with_limitations",
+    "note": "Unmapped acreage is unknown; mapped SFHA is not an observed flood."
+  },
+  "drought": {
+    "status": "computed_with_limitations",
+    "weekly_releases": 1,
+    "note": "Cumulative category overlap only; D0 is abnormally dry. Do not sum thresholds or weekly acreage. Source mapping completeness is not established by empty clips."
+  },
+  "heat": {
+    "status": "computed_with_limitations",
+    "definition": {
+      "tmax_threshold_f": 95,
+      "comparison": ">",
+      "duration": "individual days"
+    },
+    "threshold_c": 35.0,
+    "days": 2,
+    "first_date": "2025-07-01",
+    "last_date": "2025-07-02",
+    "note": "Native grid footprints; no downscaling. Daily crop-location overlap, not field-scale temperature or crop damage. Only supplied dates analyzed; daily acreage must not be summed as unique land area."
+  },
+  "flood_depth": {
+    "status": "computed_with_limitations",
+    "reason": "Consumed Agent 1 canonical physical raster and readiness evidence; no source reinterpretation."
+  },
+  "hail": {
+    "status": "computed_with_limitations",
+    "reason": "Consumed Agent 1 canonical physical raster and readiness evidence; no source reinterpretation."
+  }
+}
+Handoff: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_pipeline\20261123T030639Z_83480a\wide\outputs\02_exposure\20261123T030641Z_e00b28\handoff.json
+Handoff: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_pipeline\20261123T030639Z_83480a\wide\outputs\03_vulnerability\20261123T030642Z_41a4a1\handoff.json
+Crop-band rows: 10
+Handoff: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_pipeline\20261123T030639Z_83480a\wide\outputs\03_vulnerability\20261123T030642Z_fcbe35\handoff.json
+{
+  "crop_count": 2,
+  "weeks": 1,
+  "crop_week_threshold_rows": 10,
+  "overlay_feature_count": 4,
+  "area_reconciliation_tolerance_m2": 0.1,
+  "all_overlay_areas_match_agent2": true,
+  "all_crop_soil_footprints_match": true
+}
+Handoff: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_pipeline\20261123T030639Z_83480a\wide\outputs\03_vulnerability\20261123T030643Z_a82f63\handoff.json
+Crop-day rows: 4
+Maximum crop-cell Tmax F: 96.8
+Handoff: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_pipeline\20261123T030639Z_83480a\wide\outputs\03_vulnerability\20261123T030643Z_180907\handoff.json
+Result: Computed
+SYNTHETIC EXAMPLE ONLY - NO LIVE API REQUESTS
+Exposed crop value — valuation year 2025
+
+Main report rows: 36; upstream rows retained in audit: 36
+Rows with valued acreage: 20
+Mock API credential configured: True
+
+Dollars are exposed crop value, not economic loss.
+Totals are independent per hazard/event/threshold. Do not sum nested thresholds or repeated dates.
+See hazard_value_summary.csv for independent totals; geographic_valuations.csv contains supporting detail and must not be added to the main rows.
+
+Report: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_pipeline\20261123T030639Z_83480a\wide\outputs\04_risk\20261123T030643Z_d05df4\exposed_crop_value.csv
+RUNNING SYNTHETIC AOI: small
+crops: crops.tif
+draft_dfirm_depth: depth.tif
+fema: fema.gpkg
+counties: counties.gpkg
+heat: heat.nc
+drought: Drought_Areas_US_D0.shp
+drought: Drought_Areas_US_D1.shp
+drought: Drought_Areas_US_D2.shp
+drought: Drought_Areas_US_D3.shp
+drought: Drought_Areas_US_D4.shp
+Hail report discovery: local_report_dates_found (1 UTC event dates)
+hail: MRMS_MESH_Max_1440min_00.50_20250702-000000.grib2
+Status: partial
+Handoff: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_pipeline\20261123T030639Z_83480a\small\outputs\01_data_prep\20261123T030643Z_2727f7\handoff.json
+gnatsgo: soil.tif
+Status: partial
+Handoff: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_pipeline\20261123T030639Z_83480a\small\outputs\01_data_prep\20261123T030644Z_fbcc55\handoff.json
+C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\.venv-agentic-geoai\Lib\site-packages\pyogrio\geopandas.py:382: UserWarning: More than one layer found in 'crop_areas.gpkg': 'crop_areas' (default), 'aoi'. Specify layer parameter to avoid this warning.
+  result = read_func(
+Crop classes: 1; crop acres: 29.65; exposure rows: 10
+{
+  "fema": {
+    "status": "computed_with_limitations",
+    "note": "Unmapped acreage is unknown; mapped SFHA is not an observed flood."
+  },
+  "drought": {
+    "status": "computed_with_limitations",
+    "weekly_releases": 1,
+    "note": "Cumulative category overlap only; D0 is abnormally dry. Do not sum thresholds or weekly acreage. Source mapping completeness is not established by empty clips."
+  },
+  "heat": {
+    "status": "computed_with_limitations",
+    "definition": {
+      "tmax_threshold_f": 95,
+      "comparison": ">",
+      "duration": "individual days"
+    },
+    "threshold_c": 35.0,
+    "days": 2,
+    "first_date": "2025-07-01",
+    "last_date": "2025-07-02",
+    "note": "Native grid footprints; no downscaling. Daily crop-location overlap, not field-scale temperature or crop damage. Only supplied dates analyzed; daily acreage must not be summed as unique land area."
+  },
+  "flood_depth": {
+    "status": "computed_with_limitations",
+    "reason": "Consumed Agent 1 canonical physical raster and readiness evidence; no source reinterpretation."
+  },
+  "hail": {
+    "status": "computed_with_limitations",
+    "reason": "Consumed Agent 1 canonical physical raster and readiness evidence; no source reinterpretation."
+  }
+}
+Handoff: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_pipeline\20261123T030639Z_83480a\small\outputs\02_exposure\20261123T030645Z_c5a785\handoff.json
+Handoff: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_pipeline\20261123T030639Z_83480a\small\outputs\03_vulnerability\20261123T030646Z_e0f5e4\handoff.json
+Crop-band rows: 5
+Handoff: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_pipeline\20261123T030639Z_83480a\small\outputs\03_vulnerability\20261123T030646Z_84e324\handoff.json
+{
+  "crop_count": 1,
+  "weeks": 1,
+  "crop_week_threshold_rows": 5,
+  "overlay_feature_count": 2,
+  "area_reconciliation_tolerance_m2": 0.1,
+  "all_overlay_areas_match_agent2": true,
+  "all_crop_soil_footprints_match": true
+}
+Handoff: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_pipeline\20261123T030639Z_83480a\small\outputs\03_vulnerability\20261123T030646Z_768e97\handoff.json
+Crop-day rows: 2
+Maximum crop-cell Tmax F: 96.8
+Handoff: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_pipeline\20261123T030639Z_83480a\small\outputs\03_vulnerability\20261123T030646Z_5641df\handoff.json
+Result: Computed
+SYNTHETIC EXAMPLE ONLY - NO LIVE API REQUESTS
+Exposed crop value — valuation year 2025
+
+Main report rows: 15; upstream rows retained in audit: 15
+Rows with valued acreage: 9
+Mock API credential configured: True
+
+Dollars are exposed crop value, not economic loss.
+Totals are independent per hazard/event/threshold. Do not sum nested thresholds or repeated dates.
+See hazard_value_summary.csv for independent totals; geographic_valuations.csv contains supporting detail and must not be added to the main rows.
+
+Report: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_pipeline\20261123T030639Z_83480a\small\outputs\04_risk\20261123T030647Z_c49b26\exposed_crop_value.csv
+ALL AGENTS / BOTH AOIs PASSED: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_pipeline\20261123T030639Z_83480a\verification.json

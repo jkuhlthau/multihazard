@@ -1,0 +1,25 @@
+{
+  "data": [
+    {
+      "year": "2025",
+      "source_desc": "SURVEY",
+      "sector_desc": "CROPS",
+      "commodity_desc": "WHEAT",
+      "class_desc": "WINTER",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+      "domain_desc": "TOTAL",
+      "domaincat_desc": "NOT SPECIFIED",
+      "freq_desc": "ANNUAL",
+      "state_ansi": "20",
+      "statisticcat_desc": "PRICE RECEIVED",
+      "unit_desc": "$ / BU",
+      "reference_period_desc": "MARKETING YEAR",
+      "agg_level_desc": "STATE",
+      "short_desc": "SYNTHETIC EXAMPLE ONLY",
+      "Value": "10"
+    }
+  ],
+  "error": null,
+  "retrieved_at_utc": "2026-11-26T03:04:21.800292+00:00"
+}

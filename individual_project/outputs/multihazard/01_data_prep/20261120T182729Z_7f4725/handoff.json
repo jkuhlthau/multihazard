@@ -1,0 +1,371 @@
+{
+  "agent": "data_prep",
+  "execution": "Sequential; no downstream agents executed",
+  "crop_year": 2025,
+  "config": {
+    "crop_year": 2025,
+    "input_root": "../Data",
+    "aoi": "AreaofInterest/area_of_interest.shp",
+    "output_root": "../outputs/multihazard",
+    "execution_order": [
+      "data_prep",
+      "exposure",
+      "vulnerability",
+      "risk",
+      "validation"
+    ],
+    "datasets": [
+      {
+        "id": "crops",
+        "kind": "raster",
+        "pattern": "2025_10m_cdls/2025_10m_cdls.tif",
+        "date_label": "2025 crop year",
+        "units_label": "categorical crop codes",
+        "metadata": "2025_10m_cdls/metadata_CDL25_ISO_19115-3.xml"
+      },
+      {
+        "id": "flood_depth",
+        "kind": "raster",
+        "pattern": "Flood Depth 2025/*.jp2",
+        "date_label": "modeled scenario, not observed 2025 flooding",
+        "review": "Depth units, background values and scenario definitions require source documentation."
+      },
+      {
+        "id": "fema",
+        "kind": "vector",
+        "pattern": "IAFloodLayer/*.gdb",
+        "layer": "S_FLD_HAZ_AR",
+        "date_label": "NFHL snapshot filename dated 2026-09-27",
+        "review": "2026 mapping applied to 2025 crops; document temporal limitation."
+      },
+      {
+        "id": "counties",
+        "kind": "vector",
+        "pattern": "US_County_Boundaries.geojson",
+        "review": "Boundary vintage not verified; context only."
+      },
+      {
+        "id": "heat",
+        "kind": "netcdf",
+        "pattern": "ncdd-2025*-grd-scaled.nc",
+        "review": "June-August coverage only; confirm the intended heat analysis period."
+      },
+      {
+        "id": "drought",
+        "kind": "vector",
+        "pattern": "2025_USDM/USDM_2025*/*.shp",
+        "date_label": "weekly release date from parent folder; not a daily observation"
+      },
+      {
+        "id": "hail",
+        "kind": "raster",
+        "pattern": "MRMS*/*.grib2",
+        "review": "Resolve negative/background codes before exposure; March crop presence is a later vulnerability question."
+      },
+      {
+        "id": "storms",
+        "kind": "points",
+        "pattern": "StormsInIA2025.csv",
+        "review": "Report coordinates interpreted as longitude/latitude; datum and MAG units require export documentation."
+      },
+      {
+        "id": "spei",
+        "kind": "raster",
+        "pattern": "NCLIMGRID_DAILY-speih-90d.tif",
+        "review": "Observation date and index definition require source documentation."
+      }
+    ]
+  },
+  "aoi": {
+    "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\AreaofInterest\\area_of_interest.shp",
+    "crs": "EPSG:4326",
+    "repaired_geometries": 0,
+    "area_km2": 60.36220420034018,
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261120T182729Z_7f4725\\aoi.gpkg"
+  },
+  "methods": {
+    "raster": "Native grids; all_touched=True; edge footprints require later exact AOI trimming",
+    "vector": "Source CRS retained; exact geometry intersection; invalid geometry repaired",
+    "readiness": "Preparation checks only, not independent validation"
+  },
+  "records": [
+    {
+      "dataset": "heat",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\ncdd-202506-grd-scaled.nc",
+      "issues": [
+        "June-August coverage only; confirm the intended heat analysis period."
+      ],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "file_bytes": 56872702,
+      "source_date_tokens": [],
+      "status": "failed",
+      "error": "ValueError: Irregular coordinate spacing"
+    },
+    {
+      "dataset": "heat",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\ncdd-202507-grd-scaled.nc",
+      "issues": [
+        "June-August coverage only; confirm the intended heat analysis period."
+      ],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "file_bytes": 57962790,
+      "source_date_tokens": [],
+      "status": "failed",
+      "error": "ValueError: Irregular coordinate spacing"
+    },
+    {
+      "dataset": "heat",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\ncdd-202508-grd-scaled.nc",
+      "issues": [
+        "June-August coverage only; confirm the intended heat analysis period."
+      ],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "file_bytes": 57051268,
+      "source_date_tokens": [],
+      "status": "failed",
+      "error": "ValueError: Irregular coordinate spacing"
+    },
+    {
+      "dataset": "hail",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\MRMS_MESH_Max_1440min_00.50_20250315-000000.grib2\\MRMS_MESH_Max_1440min_00.50_20250315-000000.grib2",
+      "issues": [
+        "Resolve negative/background codes before exposure; March crop presence is a later vulnerability question."
+      ],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "file_bytes": 361706,
+      "source_date_tokens": [
+        "20250315",
+        "20250315"
+      ],
+      "crs": "GEOGCS[\"Coordinate System imported from GRIB file\",DATUM[\"unnamed\",SPHEROID[\"Spheroid imported from GRIB file\",6378160,298.253916296469]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST]]",
+      "crs_axis_units": [
+        "degree",
+        "degree"
+      ],
+      "resolution": [
+        0.009999999714244895,
+        0.009999999714204058
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        -129.99999999985712,
+        20.000001000142902,
+        -60.00000200014286,
+        54.9999999998571
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        "500[m] GPML=\"Specific altitude above mean sea level\""
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {
+          "GRIB_UNIT": "[mm]",
+          "GRIB_COMMENT": "MESH Hail Swath 1440-min [mm]",
+          "GRIB_ELEMENT": "MESHMax1440min",
+          "GRIB_SHORT_NAME": "500-GPML",
+          "GRIB_REF_TIME": "1741996800",
+          "GRIB_VALID_TIME": "1741996800",
+          "GRIB_FORECAST_SECONDS": "0",
+          "GRIB_DISCIPLINE": "209",
+          "GRIB_IDS": "CENTER=161(US-OAR) SUBCENTER=0 MASTER_TABLE=255 LOCAL_TABLE=1 SIGNF_REF_TIME=3(Observation_time) REF_TIME=2025-03-15T00:00:00Z PROD_STATUS=2(Research) TYPE=7(Processed_radar_observations)",
+          "GRIB_PDS_PDTN": "0",
+          "GRIB_PDS_TEMPLATE_NUMBERS": "3 34 8 0 97 0 0 0 0 0 0 0 0 102 0 0 0 1 244 255 1 0 0 0 0",
+          "GRIB_PDS_TEMPLATE_ASSEMBLED_VALUES": "3 34 8 0 97 0 0 0 0 102 0 500 255 1 0"
+        }
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 81,
+          "valid_cells": 81,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 0,
+          "negative_values": 35,
+          "zero_values": 0,
+          "minimum": -1.0,
+          "maximum": 17.399999618530273
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261120T182729Z_7f4725\\hail\\000_MRMS_MESH_Max_1440min_00.50_20250315-000000.tif",
+      "status": "needs_review"
+    },
+    {
+      "dataset": "hail",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\MRMS_MESH_Max_1440min_00.50_20250320-000000.grib2\\MRMS_MESH_Max_1440min_00.50_20250320-000000.grib2",
+      "issues": [
+        "Resolve negative/background codes before exposure; March crop presence is a later vulnerability question."
+      ],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "file_bytes": 239165,
+      "source_date_tokens": [
+        "20250320",
+        "20250320"
+      ],
+      "crs": "GEOGCS[\"Coordinate System imported from GRIB file\",DATUM[\"unnamed\",SPHEROID[\"Spheroid imported from GRIB file\",6378160,298.253916296469]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST]]",
+      "crs_axis_units": [
+        "degree",
+        "degree"
+      ],
+      "resolution": [
+        0.009999999714244895,
+        0.009999999714204058
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        -129.99999999985712,
+        20.000001000142902,
+        -60.00000200014286,
+        54.9999999998571
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        "500[m] GPML=\"Specific altitude above mean sea level\""
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {
+          "GRIB_UNIT": "[mm]",
+          "GRIB_COMMENT": "MESH Hail Swath 1440-min [mm]",
+          "GRIB_ELEMENT": "MESHMax1440min",
+          "GRIB_SHORT_NAME": "500-GPML",
+          "GRIB_REF_TIME": "1742428800",
+          "GRIB_VALID_TIME": "1742428800",
+          "GRIB_FORECAST_SECONDS": "0",
+          "GRIB_DISCIPLINE": "209",
+          "GRIB_IDS": "CENTER=161(US-OAR) SUBCENTER=0 MASTER_TABLE=255 LOCAL_TABLE=1 SIGNF_REF_TIME=3(Observation_time) REF_TIME=2025-03-20T00:00:00Z PROD_STATUS=2(Research) TYPE=7(Processed_radar_observations)",
+          "GRIB_PDS_PDTN": "0",
+          "GRIB_PDS_TEMPLATE_NUMBERS": "3 34 8 0 97 0 0 0 0 0 0 0 0 102 0 0 0 1 244 255 1 0 0 0 0",
+          "GRIB_PDS_TEMPLATE_ASSEMBLED_VALUES": "3 34 8 0 97 0 0 0 0 102 0 500 255 1 0"
+        }
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 81,
+          "valid_cells": 81,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 0,
+          "negative_values": 7,
+          "zero_values": 0,
+          "minimum": -1.0,
+          "maximum": 10.600000381469727
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261120T182729Z_7f4725\\hail\\001_MRMS_MESH_Max_1440min_00.50_20250320-000000.tif",
+      "status": "needs_review"
+    },
+    {
+      "dataset": "storms",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\StormsInIA2025.csv",
+      "issues": [
+        "Report coordinates interpreted as longitude/latitude; datum and MAG units require export documentation."
+      ],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "file_bytes": 206361,
+      "source_date_tokens": [],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261120T182729Z_7f4725\\storms\\000_StormsInIA2025.gpkg",
+      "source_rows": 1403,
+      "invalid_coordinates": 0,
+      "invalid_dates": 0,
+      "dates": {
+        "start": "2025-01-02 07:56:00+00:00",
+        "end": "2025-12-29 16:00:00+00:00"
+      },
+      "aoi_reports": 0,
+      "aoi_event_types": {},
+      "coverage_interpretation": "Reported points only; no inferred hail footprint or absence.",
+      "status": "needs_review"
+    },
+    {
+      "dataset": "spei",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\NCLIMGRID_DAILY-speih-90d.tif",
+      "issues": [
+        "Observation date and index definition require source documentation.",
+        "Value units absent from raster metadata"
+      ],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "file_bytes": 6199326,
+      "source_date_tokens": [],
+      "crs": "EPSG:4326",
+      "crs_axis_units": [
+        "degree",
+        "degree"
+      ],
+      "resolution": [
+        0.0416666648291439,
+        0.04166666880375197
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        -124.70833333241457,
+        24.541666665598125,
+        -67.00000254405026,
+        49.3750012726343
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        "speih"
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 9,
+          "valid_cells": 9,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 0,
+          "negative_values": 0,
+          "zero_values": 0,
+          "minimum": 1.6671888773156547,
+          "maximum": 1.7303643089271352
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261120T182729Z_7f4725\\spei\\000_NCLIMGRID_DAILY-speih-90d.tif",
+      "status": "needs_review"
+    }
+  ],
+  "status": "partial",
+  "partial_selection": [
+    "hail",
+    "heat",
+    "spei",
+    "storms"
+  ],
+  "next_stage_authorized": false,
+  "completed_at_utc": "2026-11-20T18:27:32.673364+00:00"
+}

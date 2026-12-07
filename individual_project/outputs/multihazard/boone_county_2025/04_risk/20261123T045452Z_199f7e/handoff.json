@@ -1,0 +1,97 @@
+{
+  "agent": "risk",
+  "report": "exposed_crop_value",
+  "valuation_year": 2025,
+  "status": "partial_or_unavailable_benchmarks",
+  "example_only": false,
+  "aoi": {
+    "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\US_County_Boundaries.geojson",
+    "crs": "EPSG:4326",
+    "geometry_sha256": "7389eb0948cb627133071f9d1ea6c932e436cd8e05b898d5cdd6b2088e5b5f71",
+    "selection": {
+      "layer": null,
+      "field": "GEOID",
+      "value": "19015"
+    },
+    "repaired_geometries": 0,
+    "geodesic_area_km2": 1485.6956365908275,
+    "analysis_crs": "EPSG:5070",
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\boone_county_2025\\01_data_prep\\20261123T032604Z_cc0824\\aoi.gpkg"
+  },
+  "exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\boone_county_2025\\02_exposure\\20261123T034359Z_40dc03\\handoff.json",
+  "exposure_handoff_sha256": "151e8a1086f7a7cdb205dc50ab19490e019d4849b7bc9a511554574d1acbcf96",
+  "valuation_basis": "exposure",
+  "vulnerability_handoffs": {},
+  "valuation_source": "local_csv",
+  "offline": true,
+  "county_boundaries": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\boone_county_2025\\01_data_prep\\20261123T032604Z_cc0824\\counties\\000_US_County_Boundaries.gpkg",
+  "county_boundary_note": "Use full coverage for new AOIs; existing pilot county boundary vintage remains unverified.",
+  "yield_geography_policy": "County yields for each spatial county portion, with explicitly labeled same-year state yield fallback",
+  "multi_county_state_policy_applied": false,
+  "input_row_count": 7788,
+  "output_row_count": 7788,
+  "audit_row_count": 7788,
+  "acreage_check": "Every upstream acreage row retained exactly in exposed_crop_value_audit.csv; main report condenses wholly nonapplicable heat to one N/A row",
+  "units_check": "production units/acre * USD/production unit = USD/acre; multiplied only after exact product/practice/unit matching",
+  "unavailable_upstream_hazards": {
+    "flood_depth": {
+      "status": "blocked",
+      "reason": "Agent 1 has not approved units/encoding/event readiness",
+      "exposed_acres": null
+    }
+  },
+  "source_documentation": "https://quickstats.nass.usda.gov/api",
+  "nass_audit": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\boone_county_2025\\04_risk\\20261123T045452Z_199f7e\\nass_audit.json",
+  "limitations": [
+    "County or state marketing-year prices are benchmarks, not farm receipts.",
+    "No crop substitutions or unreviewed product assumptions.",
+    "No economic loss, damage fractions, annual expected loss or combined multi-hazard total calculated."
+  ],
+  "config": {
+    "valuation_basis": "exposure",
+    "valuation_year": 2025,
+    "county_boundaries": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\boone_county_2025\\01_data_prep\\20261123T032604Z_cc0824\\counties\\000_US_County_Boundaries.gpkg",
+    "crop_products": {
+      "5": {
+        "crop_label": "Soybeans",
+        "commodity_desc": "SOYBEANS",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+        "production_unit": "BU",
+        "match_evidence": "CDL crop code 5 names soybeans; no production practice specified. Require exact NASS soybean series, not soybean seed or another product."
+      },
+      "24": {
+        "crop_label": "Winter Wheat",
+        "commodity_desc": "WHEAT",
+        "class_desc": "WINTER",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+        "production_unit": "BU",
+        "match_evidence": "CDL code 24 specifically winter wheat; do not substitute all wheat."
+      },
+      "28": {
+        "crop_label": "Oats",
+        "commodity_desc": "OATS",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+        "production_unit": "BU",
+        "match_evidence": "CDL code 28 is oats, practice unspecified; exact grain yield and matching bushel price only."
+      }
+    },
+    "crop_year": 2025,
+    "exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\boone_county_2025\\02_exposure\\20261123T034359Z_40dc03\\handoff.json",
+    "vulnerability_handoffs": {},
+    "economic_inputs_reviewed": false,
+    "yield_input": null,
+    "price_input": null,
+    "loss_response_input": null,
+    "target": "exposed_crop_value_usd",
+    "valuation_source": "local_csv",
+    "quickstats_csv_folder": "../../Data/USDA_QuickStats",
+    "price_geography_policy": "state",
+    "yield_geography_policy": "county_portions"
+  },
+  "next_agent_started": false
+}

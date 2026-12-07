@@ -1,0 +1,151 @@
+{
+  "agent": "data_prep",
+  "execution": "Sequential; no downstream agents executed",
+  "tool_sha256": "58247f5f2ce62602b522941d3a8f5d4164f082f85024f89b81e756e9effa7a74",
+  "package_versions": {
+    "rasterio": "1.5.1",
+    "geopandas": "1.1.4",
+    "pyogrio": "0.13.0",
+    "xarray": "2026.9.0",
+    "rioxarray": "0.23.0"
+  },
+  "crop_year": 2025,
+  "config": {
+    "crop_year": 2025,
+    "input_root": "../../Data",
+    "aoi": "AreaofInterest/area_of_interest.shp",
+    "analysis_crs": "EPSG:5070",
+    "hail_reports": {
+      "patterns": [
+        "Storms*.csv",
+        "lsr*.csv"
+      ],
+      "timezone": "UTC"
+    },
+    "output_root": "../../outputs/multihazard",
+    "execution_order": [
+      "data_prep",
+      "exposure",
+      "vulnerability",
+      "risk",
+      "validation"
+    ],
+    "datasets": [
+      {
+        "id": "crops",
+        "kind": "raster",
+        "pattern": "2025_10m_cdls/2025_10m_cdls.tif",
+        "date_label": "2025 crop year",
+        "units_label": "categorical crop codes",
+        "metadata": "2025_10m_cdls/metadata_CDL25_ISO_19115-3.xml"
+      },
+      {
+        "id": "flood_depth",
+        "kind": "raster",
+        "pattern": "Flood Depth 2025/*.jp2",
+        "date_label": "modeled scenario, not observed 2025 flooding",
+        "review": "Depth units, background values and scenario definitions require source documentation."
+      },
+      {
+        "id": "fema",
+        "kind": "vector",
+        "pattern": "IAFloodLayer/*.gdb",
+        "layer": "S_FLD_HAZ_AR",
+        "date_label": "NFHL snapshot filename dated 2026-09-27",
+        "review": "2026 mapping applied to 2025 crops; document temporal limitation."
+      },
+      {
+        "id": "counties",
+        "kind": "vector",
+        "pattern": "US_County_Boundaries.geojson",
+        "review": "Boundary vintage not verified; context only."
+      },
+      {
+        "id": "heat",
+        "kind": "netcdf",
+        "pattern": "ncdd-2025*-grd-scaled.nc",
+        "review": "June-August coverage only; confirm the intended heat analysis period."
+      },
+      {
+        "id": "drought",
+        "kind": "vector",
+        "pattern": "2025_USDM/USDM_2025*/*.shp",
+        "date_label": "weekly release date from parent folder; not a daily observation"
+      },
+      {
+        "id": "hail",
+        "kind": "raster",
+        "pattern": "MRMS*/*.grib2",
+        "review": "Resolve negative/background codes before exposure; March crop presence is a later vulnerability question."
+      },
+      {
+        "id": "storms",
+        "kind": "points",
+        "pattern": "StormsInIA2025.csv",
+        "review": "Report coordinates interpreted as longitude/latitude; datum and MAG units require export documentation."
+      },
+      {
+        "id": "spei",
+        "kind": "raster",
+        "pattern": "NCLIMGRID_DAILY-speih-90d.tif",
+        "review": "Observation date and index definition require source documentation."
+      }
+    ]
+  },
+  "aoi": {
+    "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\AreaofInterest\\area_of_interest.shp",
+    "crs": "EPSG:4326",
+    "geometry_sha256": "68d67acc9646098af05cc06ea1a688a58dceafb2d8a4755742ade631dc6b27e1",
+    "selection": {
+      "layer": null,
+      "field": null,
+      "value": null
+    },
+    "repaired_geometries": 0,
+    "geodesic_area_km2": 60.36220807079315,
+    "analysis_crs": "EPSG:5070",
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261120T185658Z_91ddc3\\aoi.gpkg"
+  },
+  "methods": {
+    "raster": "Native grids; all_touched=True; edge footprints require later exact AOI trimming",
+    "vector": "Source CRS recorded; EPSG:5070 exact geometry intersection; invalid geometry repaired",
+    "readiness": "Preparation checks only, not independent validation"
+  },
+  "records": [
+    {
+      "dataset": "hail",
+      "status": "needs_review",
+      "issues": [
+        "no_local_hail_reports_in_aoi",
+        "No verified matching MESH input; no hail exposure inferred"
+      ]
+    }
+  ],
+  "hail_discovery": {
+    "event_date_source": "Local downloaded report contents only",
+    "time_zone": "UTC",
+    "time_zone_basis": "Configured report interpretation; not inferred from filenames",
+    "files": [
+      {
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\StormsInIA2025.csv",
+        "sha256": "ffb6564c7530ee3354606aa4f8be84ccf97175e6d194f0e70e68fd7ce0deeccb",
+        "hail_rows": 165,
+        "invalid_hail_coordinates": 0,
+        "invalid_hail_dates": 0,
+        "aoi_hail_rows": 0
+      }
+    ],
+    "events": [],
+    "issues": [],
+    "status": "no_local_hail_reports_in_aoi",
+    "retrieved_at_utc": "2026-11-20T18:56:58.479102+00:00",
+    "retrievals": []
+  },
+  "status": "partial",
+  "partial_selection": [
+    "hail"
+  ],
+  "dataset_summaries": {},
+  "next_stage_authorized": false,
+  "completed_at_utc": "2026-11-20T18:56:58.479102+00:00"
+}

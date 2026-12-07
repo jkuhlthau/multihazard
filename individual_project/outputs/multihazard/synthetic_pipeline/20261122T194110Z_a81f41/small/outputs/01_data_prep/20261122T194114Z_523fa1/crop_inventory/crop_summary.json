@@ -1,0 +1,44 @@
+{
+  "status": "computed_from_mapped_crop_footprints",
+  "crop_types": [
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "area_m2": 120000.0,
+      "area_ha": 12.0,
+      "area_acres": 29.65264577605984,
+      "pct_aoi": 100.0,
+      "pct_mapped_crop_area": 100.0,
+      "raster_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194110Z_a81f41\\small\\outputs\\01_data_prep\\20261122T194114Z_523fa1\\crops\\000_crops.tif",
+      "classification_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194110Z_a81f41\\inputs\\metadata.xml"
+    }
+  ],
+  "crop_type_count": 1,
+  "total_crop_area_m2": 120000.0,
+  "total_crop_acres": 29.65264577605984,
+  "aoi_area_m2": 120000.0,
+  "valid_raster_footprint_m2": 120000.0,
+  "outside_valid_raster_footprint_m2": 0,
+  "unknown_or_unclassified_codes": [],
+  "unknown_or_unclassified_m2": 0.0,
+  "landcover_area_m2_by_code": {
+    "5": 120000.0
+  },
+  "measurement_crs": "EPSG:5070",
+  "m2_per_acre": 4046.8564224,
+  "crop_selection": "Planted crops, hay, seed crops, orchards and double crops; excludes fallow, pasture, background and non-crop land",
+  "method": "Native valid CDL pixel polygons; exact AOI intersection. Pixel footprints are not surveyed field boundaries.",
+  "sources": {
+    "prepared_raster": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194110Z_a81f41\\small\\outputs\\01_data_prep\\20261122T194114Z_523fa1\\crops\\000_crops.tif",
+    "classification_metadata": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194110Z_a81f41\\inputs\\metadata.xml",
+    "raster_sha256": "51caeb3ca514b2908e6fb09625942f16b1ab5e5ac3b396b67266d77ebbbf2727",
+    "metadata_sha256": "0719ab0801796c7e9c9cb13f62dde17531f302a2cb05dd86254de5ca03000ff2",
+    "retrieval_note": "Existing local files reused; no new download. Original download URL/time unavailable unless recorded in parent handoff.",
+    "original_raster": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194110Z_a81f41\\inputs\\crops.tif"
+  },
+  "outputs": {
+    "table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194110Z_a81f41\\small\\outputs\\01_data_prep\\20261122T194114Z_523fa1\\crop_inventory\\crop_summary.csv",
+    "spatial": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194110Z_a81f41\\small\\outputs\\01_data_prep\\20261122T194114Z_523fa1\\crop_inventory\\crop_areas.gpkg"
+  }
+}

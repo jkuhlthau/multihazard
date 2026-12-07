@@ -1,0 +1,64 @@
+{
+  "crop_year": 2025,
+  "input_root": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\inputs",
+  "aoi": "small.gpkg",
+  "analysis_crs": "EPSG:5070",
+  "hail_reports": {
+    "patterns": [
+      "Storms_example.csv"
+    ],
+    "timezone": "UTC"
+  },
+  "output_root": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\small\\outputs",
+  "datasets": [
+    {
+      "id": "crops",
+      "kind": "raster",
+      "pattern": "crops.tif",
+      "metadata": "metadata.xml"
+    },
+    {
+      "id": "draft_dfirm_depth",
+      "kind": "raster",
+      "pattern": "depth.tif",
+      "depth_unit_metadata": {
+        "units": "ft",
+        "basis": "SYNTHETIC fixture depths in feet; known identity encoding",
+        "encoding_status": "SYNTHETIC identity scale verified",
+        "source_url": "SYNTHETIC EXAMPLE ONLY"
+      }
+    },
+    {
+      "id": "fema",
+      "kind": "vector",
+      "pattern": "fema.gpkg"
+    },
+    {
+      "id": "counties",
+      "kind": "vector",
+      "pattern": "counties.gpkg"
+    },
+    {
+      "id": "heat",
+      "kind": "netcdf",
+      "pattern": "heat.nc"
+    },
+    {
+      "id": "drought",
+      "kind": "vector",
+      "pattern": "USDM_*/*.shp"
+    },
+    {
+      "id": "hail",
+      "kind": "raster",
+      "pattern": "*.grib2"
+    },
+    {
+      "id": "gnatsgo",
+      "kind": "soil_mapunits",
+      "pattern": "soil.tif",
+      "attribute_database": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\inputs\\soil.sqlite",
+      "crop_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\small\\outputs\\01_data_prep\\20261122T194027Z_624fc5\\handoff.json"
+    }
+  ]
+}

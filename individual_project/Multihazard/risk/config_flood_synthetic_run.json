@@ -1,0 +1,5 @@
+{
+    "exposed_value_handoff":  "../../outputs/multihazard/04_risk/20261126T182513Z_3b9646/handoff.json",
+    "vulnerability_handoff":  "../../outputs/multihazard/03_vulnerability/20261126T191000Z_0297ea/handoff.json",
+    "vulnerability_mode":  "synthetic"
+}

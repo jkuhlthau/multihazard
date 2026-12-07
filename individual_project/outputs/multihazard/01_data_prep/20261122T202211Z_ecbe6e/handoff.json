@@ -1,0 +1,233 @@
+{
+  "agent": "data_prep",
+  "execution": "Sequential; no downstream agents executed",
+  "tool_sha256": "f20bde508de7c0165a7068823a3c806563d424b2d55423bf344391d96a3dc0c2",
+  "package_versions": {
+    "rasterio": "1.5.1",
+    "geopandas": "1.1.4",
+    "pyogrio": "0.13.0",
+    "xarray": "2026.9.0",
+    "rioxarray": "0.23.0"
+  },
+  "crop_year": 2025,
+  "config": {
+    "crop_year": 2025,
+    "input_root": "../../Data",
+    "aoi": "AreaofInterest/area_of_interest.shp",
+    "analysis_crs": "EPSG:5070",
+    "hail_reports": {
+      "patterns": [
+        "StormEvents_details*.csv/StormEvents_details*.csv",
+        "StormEvents_details*.csv"
+      ],
+      "timezone": "from_CZ_TIMEZONE"
+    },
+    "output_root": "../../outputs/multihazard",
+    "execution_order": [
+      "data_prep",
+      "exposure",
+      "vulnerability",
+      "risk",
+      "validation"
+    ],
+    "datasets": [
+      {
+        "id": "draft_dfirm_depth",
+        "kind": "raster",
+        "pattern": "DRAFT_DFIRM_Depth_01pct.tif",
+        "date_label": "Draft 1-percent scenario label; model vintage not verified; not observed 2025 flooding",
+        "source_citation": {
+          "local_file": "DRAFT_DFIRM_Depth_01pct.tif",
+          "user_supplied_origin_page": "https://idnr.engage.stantec.com/#/map-component",
+          "direct_download_url": null,
+          "retrieval_date": null
+        },
+        "review": "Physical depth unit documented as feet at product level; verify exact-file encoding/scaling, zero/NoData meaning and model vintage before quantitative vulnerability.",
+        "depth_unit_metadata": {
+          "units": "ft",
+          "source_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+          "metadata_api_url": "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+          "documentation_retrieved_at_utc": "2026-11-21T19:35:59.233982+00:00",
+          "basis": "Iowa DNR depth product description explicitly specifies feet; TIFF origin identified by user as the Iowa viewer. Exact-file encoding not independently verified.",
+          "encoding_status": "No numerical conversion; stored scale=1 and offset=0 retained. Additional encoding/scaling verification remains open.",
+          "physical_feet_to_metres_factor": 0.3048
+        }
+      },
+      {
+        "id": "crops",
+        "kind": "raster",
+        "pattern": "2025_10m_cdls/2025_10m_cdls.tif",
+        "date_label": "2025 crop year",
+        "units_label": "categorical crop codes",
+        "metadata": "2025_10m_cdls/metadata_CDL25_ISO_19115-3.xml"
+      },
+      {
+        "id": "flood_depth",
+        "kind": "raster",
+        "pattern": "Flood Depth 2025/*.jp2",
+        "date_label": "modeled scenario, not observed 2025 flooding",
+        "review": "Physical product units documented as feet. JP2 raw-value scaling, zero/background interpretation and detailed scenario definitions remain unresolved; no quantitative vulnerability conversion authorized.",
+        "depth_unit_metadata": {
+          "units": "ft",
+          "source_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+          "metadata_api_url": "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+          "documentation_retrieved_at_utc": "2026-11-21T19:35:59.233982+00:00",
+          "basis": "Iowa DNR compressed-depth download page explicitly documents feet; official watershed ZIP directory matches all eight local JP2 filenames and file sizes. Raw pixel encoding/scaling is not established by that statement.",
+          "encoding_status": "Unverified JP2 raw-value scaling; preserve stored values, scale and offset. Do not treat the unit label alone as a verified raw-value-to-depth conversion.",
+          "physical_feet_to_metres_factor": 0.3048
+        },
+        "source_citation": {
+          "provider": "Iowa DNR / Iowa Geodata",
+          "download_url": "https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080105.zip",
+          "original_retrieval_date": null,
+          "documentation_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true"
+        }
+      },
+      {
+        "id": "fema",
+        "kind": "vector",
+        "pattern": "IAFloodLayer/*.gdb",
+        "layer": "S_FLD_HAZ_AR",
+        "date_label": "NFHL snapshot filename dated 2026-09-27",
+        "review": "2026 mapping applied to 2025 crops; document temporal limitation."
+      },
+      {
+        "id": "counties",
+        "kind": "vector",
+        "pattern": "US_County_Boundaries.geojson",
+        "review": "Boundary vintage not verified; context only."
+      },
+      {
+        "id": "heat",
+        "kind": "netcdf",
+        "pattern": "ncdd-2025*-grd-scaled.nc",
+        "review": "June-August coverage only; confirm the intended heat analysis period."
+      },
+      {
+        "id": "drought",
+        "kind": "vector",
+        "pattern": "2025_USDM/USDM_2025*/*.shp",
+        "date_label": "weekly release date from parent folder; not a daily observation"
+      },
+      {
+        "id": "hail",
+        "kind": "raster",
+        "pattern": "MRMS*/*.grib2",
+        "review": "Resolve negative/background codes before exposure; March crop presence is a later vulnerability question."
+      },
+      {
+        "id": "spei",
+        "kind": "raster",
+        "pattern": "NCLIMGRID_DAILY-speih-90d.tif",
+        "review": "Observation date and index definition require source documentation."
+      },
+      {
+        "id": "gnatsgo",
+        "kind": "soil_mapunits",
+        "pattern": "gNATSGO_10_01_2026/muraster_30m.tif",
+        "date_label": "Local gNATSGO package dated 2026-10-01; retain survey-specific sacatalog dates; not 2025 measurements",
+        "crop_handoff": "../../outputs/multihazard/01_data_prep/20261120T191249Z_511934/handoff.json",
+        "review": "Use supplied soil property aggregation and verify temporal applicability to 2025 crop year; no automatic damage scores.",
+        "attribute_database": "../../Data/gNATSGO_10_01_2026/gNATSGO_10_01_2026.gpkg"
+      }
+    ]
+  },
+  "aoi": {
+    "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\AreaofInterest\\area_of_interest.shp",
+    "crs": "EPSG:4326",
+    "geometry_sha256": "68d67acc9646098af05cc06ea1a688a58dceafb2d8a4755742ade631dc6b27e1",
+    "selection": {
+      "layer": null,
+      "field": null,
+      "value": null
+    },
+    "repaired_geometries": 0,
+    "geodesic_area_km2": 60.36220807079315,
+    "analysis_crs": "EPSG:5070",
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261122T202211Z_ecbe6e\\aoi.gpkg"
+  },
+  "methods": {
+    "raster": "Native grids; all_touched=True; edge footprints require later exact AOI trimming",
+    "vector": "Source CRS recorded; EPSG:5070 exact geometry intersection; invalid geometry repaired",
+    "readiness": "Preparation checks only, not independent validation"
+  },
+  "records": [
+    {
+      "dataset": "hail",
+      "status": "needs_review",
+      "issues": [
+        "no_local_hail_reports_in_aoi",
+        "No verified matching MESH input; no hail exposure inferred"
+      ]
+    }
+  ],
+  "hail_discovery": {
+    "event_date_source": "Local downloaded report contents only",
+    "time_zone": "from_CZ_TIMEZONE",
+    "time_zone_basis": "Configured report interpretation; not inferred from filenames",
+    "files": [
+      {
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv",
+        "sha256": "72681edccc83578c993b821066d8ef4ad2fe21cdc4e2118581806b7ec7cc46db",
+        "schema": "NCEI StormEvents details",
+        "date_fields": [
+          "BEGIN_DATE_TIME",
+          "END_DATE_TIME"
+        ],
+        "coordinate_fields": [
+          "BEGIN_LAT",
+          "BEGIN_LON"
+        ],
+        "time_zone_basis": "CZ_TIMEZONE fixed UTC offset; no daylight-saving inference",
+        "metadata_source": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/Storm-Data-Bulk-csv-Format.pdf",
+        "spatial_rule": "Event beginning point intersects AOI; county labels and inferred tracks are not used",
+        "hail_rows": 9238,
+        "invalid_hail_coordinates": 0,
+        "invalid_hail_dates": 0,
+        "aoi_hail_rows": 0
+      }
+    ],
+    "events": [],
+    "issues": [],
+    "status": "no_local_hail_reports_in_aoi",
+    "retrieved_at_utc": "2026-11-22T20:22:18.917637+00:00",
+    "retrievals": []
+  },
+  "hazard_readiness": {
+    "hail": {
+      "owner": "data_prep",
+      "status": "no_local_hail_reports_in_aoi",
+      "events": [],
+      "local_report_files": [
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv\\StormEvents_details-ftp_v1.0_d2025_c20261119.csv",
+          "sha256": "72681edccc83578c993b821066d8ef4ad2fe21cdc4e2118581806b7ec7cc46db",
+          "schema": "NCEI StormEvents details",
+          "date_fields": [
+            "BEGIN_DATE_TIME",
+            "END_DATE_TIME"
+          ],
+          "coordinate_fields": [
+            "BEGIN_LAT",
+            "BEGIN_LON"
+          ],
+          "time_zone_basis": "CZ_TIMEZONE fixed UTC offset; no daylight-saving inference",
+          "metadata_source": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/Storm-Data-Bulk-csv-Format.pdf",
+          "spatial_rule": "Event beginning point intersects AOI; county labels and inferred tracks are not used",
+          "hail_rows": 9238,
+          "invalid_hail_coordinates": 0,
+          "invalid_hail_dates": 0,
+          "aoi_hail_rows": 0
+        }
+      ],
+      "interpretation": "No local reports is not proof of no hail. Event dates come exclusively from local report contents."
+    }
+  },
+  "status": "partial",
+  "partial_selection": [
+    "hail"
+  ],
+  "dataset_summaries": {},
+  "next_stage_authorized": false,
+  "completed_at_utc": "2026-11-22T20:22:18.917637+00:00"
+}

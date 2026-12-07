@@ -1,0 +1,57 @@
+{
+  "source_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\04_risk\\20261128T173209Z_5b1164\\exposed_crop_value_by_intensity.handoff.json",
+  "source_handoff_sha256": "1bb5b306a49895b2a8dd9588643fa2fbf9b0ae00dddc5acf17a17251c732f558",
+  "source_table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\04_risk\\20261128T173209Z_5b1164\\exposed_crop_value_by_intensity.csv",
+  "source_table_sha256": "5cd0f8054a7ed4aa0d9e3e479f78618df2ba0408490e7774fd304f8fb018841f",
+  "exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\02_exposure\\20261128T040219Z_6d35aa\\handoff.json",
+  "exposure_sha256": "bdd1509d55aecc791ec2cf939aba766449abf8ac51bc5a5b03bb79ec7673e3d9",
+  "reference_original": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\vulnerability\\vulnerability_reference.csv",
+  "reference_snapshot": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261205T002838Z_numerical_311b80\\vulnerability_reference.csv",
+  "reference_sha256": "8b22e18016dddb2511d8620422d88e436a6a47a9ce4c7d4160b440f1ffd739c5",
+  "created_at_utc": "2026-12-05T00:28:38.192359+00:00",
+  "assessment": "user_provided_numerical_vulnerability",
+  "run_id": "20261205T002838Z_numerical_311b80",
+  "row_count": 709,
+  "aoi": {
+    "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\US_County_Boundaries.geojson",
+    "crs": "EPSG:4326",
+    "geometry_sha256": "c161c9fb61397ab1a571a856dec90c1e072a5dc31f3e5b0e96d02ce8dd6b82c5",
+    "selection": {
+      "layer": null,
+      "field": "GEOID",
+      "value": "19169"
+    },
+    "repaired_geometries": 0,
+    "geodesic_area_km2": 1485.7454029092785,
+    "analysis_crs": "EPSG:5070",
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261128T034627Z_3ffed3\\aoi.gpkg"
+  },
+  "tool_sha256": {
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\numerical_workflow.py": "dd3870b7bc5302ea1babf842a7a5e9f476ba78ef7293c90dc42c4f854f6153de",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\vulnerability\\reference.py": "447c020e14fafb4e087eeba281509c98f3b736dd686e72aa08eae12737e2720b",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\risk\\numerical_loss.py": "d6185e0a3e691826d6f4a211bbac987c33bfc66fe5d297cce482902b61ebe1a8",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\validation\\numerical.py": "378810f14bdfa98b1a020410f33551335cf48a6eee8955f9171be7bd02209c9c"
+  },
+  "limitations": [
+    "No aggregate of repeated dates, nested thresholds or overlapping hazards.",
+    "Coverage qualifiers and original valuation fields are retained.",
+    "Internal parameter/arithmetic audit is not independent GIS or scientific validation."
+  ],
+  "agent": "final_results",
+  "risk_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\04_risk\\20261205T002838Z_numerical_311b80\\handoff.json",
+  "risk_sha256": "8f396766fffb9775084f5a795ba9e3e145684d742b86bc4a8044d1f9f77b759c",
+  "validation_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\05_validation\\20261205T002838Z_numerical_311b80\\handoff.json",
+  "validation_sha256": "97cb8b468a586510a06ad9df0f085ec648e663a548542e681a871648f1d3906f",
+  "validation_status": "INCOMPLETE",
+  "table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T002838Z_numerical_311b80\\final_results.csv",
+  "table_sha256": "834ebcaf788c8a074bd37b00d4205a27da470b6715f77a86df5f3fb944cac218",
+  "county_year_drought": {
+    "table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T002838Z_numerical_311b80\\drought_county_year_results.csv",
+    "table_sha256": "c2b0be0001c0dcec2f4981dd29b7899ca3d1c2aeb5e935c6b2d7cd8f627eebe2",
+    "risk_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\04_risk\\20261205T002838Z_numerical_311b80\\drought_county_year_risk.handoff.json",
+    "risk_sha256": "f4e232a190aed15811a624a066a421a983fc78d3110b6f62db0dbbc09da99e39",
+    "validation": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\05_validation\\20261205T002838Z_numerical_311b80\\drought_yield_validation.json",
+    "validation_sha256": "684c46e38fc0a3f0fde62c53256d7e97a82bdadcd1155be7b7010032de7bd3a5",
+    "status": "INCOMPLETE"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "agent": "risk",
+  "report": "exposed_crop_value",
+  "valuation_year": 2025,
+  "status": "partial_or_unavailable_benchmarks",
+  "example_only": false,
+  "aoi": {
+    "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\AreaofInterest\\area_of_interest.shp",
+    "crs": "EPSG:4326",
+    "geometry_sha256": "68d67acc9646098af05cc06ea1a688a58dceafb2d8a4755742ade631dc6b27e1",
+    "selection": {
+      "layer": null,
+      "field": null,
+      "value": null
+    },
+    "repaired_geometries": 0,
+    "geodesic_area_km2": 60.36220807079315,
+    "analysis_crs": "EPSG:5070",
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T215130Z_5a2621\\aoi.gpkg"
+  },
+  "exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\02_exposure\\20261126T215237Z_293772\\handoff.json",
+  "exposure_handoff_sha256": "889d3d6e68c23add2d9f400119dffec02380b8798d29f2817269d864b19513f8",
+  "valuation_basis": "exposure",
+  "vulnerability_handoffs": {},
+  "valuation_source": "api",
+  "offline": false,
+  "county_boundaries": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T215130Z_5a2621\\counties\\000_US_County_Boundaries.gpkg",
+  "county_boundary_note": "Use full coverage for new AOIs; existing pilot county boundary vintage remains unverified.",
+  "yield_geography_policy": "County yields for each spatial county portion, with explicitly labeled same-year state yield fallback",
+  "multi_county_state_policy_applied": false,
+  "input_row_count": 32,
+  "output_row_count": 32,
+  "audit_row_count": 32,
+  "acreage_check": "Every upstream acreage row retained exactly in exposed_crop_value_audit.csv; main report condenses wholly nonapplicable heat to one N/A row",
+  "units_check": "production units/acre * USD/production unit = USD/acre; multiplied only after exact product/practice/unit matching",
+  "unavailable_upstream_hazards": {
+    "drought": {
+      "status": "blocked_or_incomplete",
+      "reason": "No weekly USDM inputs in handoff",
+      "exposed_acres": null
+    },
+    "heat": {
+      "status": "blocked_or_incomplete",
+      "reason": "Prepared temperature inputs missing",
+      "exposed_acres": null
+    },
+    "hail": {
+      "status": "blocked",
+      "reason": "Agent 1 hail event readiness required",
+      "exposed_acres": null
+    }
+  },
+  "source_documentation": "https://quickstats.nass.usda.gov/api",
+  "nass_audit": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\04_risk\\20261127T023407Z_9caeb7\\nass_audit.json",
+  "nass_public_fallback_audit": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\04_risk\\20261127T023407Z_9caeb7\\nass_public_fallback_audit.json",
+  "limitations": [
+    "County or state marketing-year prices are benchmarks, not farm receipts.",
+    "No crop substitutions or unreviewed product assumptions.",
+    "No economic loss, damage fractions, annual expected loss or combined multi-hazard total calculated."
+  ],
+  "config": {
+    "valuation_basis": "exposure",
+    "valuation_year": 2025,
+    "county_boundaries": "../../outputs/multihazard/01_data_prep/20261126T215130Z_5a2621/counties/000_US_County_Boundaries.gpkg",
+    "crop_products": {
+      "5": {
+        "crop_label": "Soybeans",
+        "commodity_desc": "SOYBEANS",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "production_unit": "BU",
+        "match_evidence": "CDL crop code 5 names soybeans. Require the exact NASS soybean series."
+      },
+      "24": {
+        "crop_label": "Winter Wheat",
+        "commodity_desc": "WHEAT",
+        "class_desc": "WINTER",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "production_unit": "BU",
+        "match_evidence": "CDL code 24 specifically winter wheat; do not substitute all wheat."
+      },
+      "28": {
+        "crop_label": "Oats",
+        "commodity_desc": "OATS",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "production_unit": "BU",
+        "match_evidence": "CDL code 28 identifies oats. Use grain yield and the matching bushel price."
+      },
+      "12": {
+        "crop_label": "Sweet Corn",
+        "commodity_desc": "SWEET CORN",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "production_unit": "CWT",
+        "match_evidence": "CDL class 12 Sweet Corn. Use the combined sweet corn product only; fresh-market and processing series are separate. CDL metadata: https://www.nass.usda.gov/research-and-science/cropland/metadata/metadata-cdl25-fgdc-std-001-1998"
+      },
+      "27": {
+        "crop_label": "Rye",
+        "commodity_desc": "RYE",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "production_unit": "BU",
+        "match_evidence": "CDL class 27 Rye. Use the aggregate rye grain series. CDL metadata: https://www.nass.usda.gov/research-and-science/cropland/metadata/metadata-cdl25-fgdc-std-001-1998"
+      },
+      "37": {
+        "crop_label": "Other Hay/Non Alfalfa",
+        "commodity_desc": "HAY",
+        "class_desc": "(EXCL ALFALFA)",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "production_unit": "TON",
+        "match_evidence": "CDL class 37 Other Hay/Non Alfalfa. Use USDA other hay excluding alfalfa. Haylage is a separate product. CDL metadata: https://www.nass.usda.gov/research-and-science/cropland/metadata/metadata-cdl25-fgdc-std-001-1998"
+      },
+      "68": {
+        "crop_label": "Apples",
+        "commodity_desc": "APPLES",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "production_unit": "LB",
+        "match_evidence": "CDL class 68 Apples. Use the combined commercial apple crop, covering fresh and processing markets. CDL metadata: https://www.nass.usda.gov/research-and-science/cropland/metadata/metadata-cdl25-fgdc-std-001-1998"
+      }
+    },
+    "crop_year": 2025,
+    "exposure_handoff": "../../outputs/multihazard/02_exposure/20261126T215237Z_293772/handoff.json",
+    "vulnerability_handoffs": {},
+    "economic_inputs_reviewed": false,
+    "yield_input": null,
+    "price_input": null,
+    "loss_response_input": null,
+    "target": "exposed_crop_value_usd",
+    "valuation_source": "auto",
+    "quickstats_csv_folder": "../../Data/USDA_QuickStats",
+    "price_geography_policy": "state",
+    "yield_geography_policy": "county_portions",
+    "allow_same_year_national_fallback": true
+  },
+  "next_agent_started": false
+}

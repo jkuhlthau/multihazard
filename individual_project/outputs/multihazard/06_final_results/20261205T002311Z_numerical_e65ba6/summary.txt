@@ -1,0 +1,9 @@
+Numerical vulnerability preparation: INCOMPLETE
+709 original valuation rows preserved.
+{"missing_parameters": 694, "available": 15}
+{"damage_fraction_unavailable": 694, "calculated": 15}
+Blank loss means unavailable, never zero. No combined loss total.
+Original results and production latest pointers preserved.
+County-year drought results: drought_county_year_results.csv
+{"incomplete_drought_inputs": 2, "no_matching_published_coefficient": 20}
+Annual drought fractions are separate from weekly exposure rows; no double weighting.

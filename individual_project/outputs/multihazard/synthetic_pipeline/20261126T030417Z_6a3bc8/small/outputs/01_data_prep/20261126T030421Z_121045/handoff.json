@@ -1,0 +1,969 @@
+{
+  "agent": "data_prep",
+  "execution": "Sequential; no downstream agents executed",
+  "tool_sha256": "07b908b3fce988518126b315e3000078ea4fddfe0dbbe88bc78bf2e8e1502f85",
+  "package_versions": {
+    "rasterio": "1.5.1",
+    "geopandas": "1.1.4",
+    "pyogrio": "0.13.0",
+    "xarray": "2026.9.0",
+    "rioxarray": "0.23.0"
+  },
+  "crop_year": 2025,
+  "config": {
+    "crop_year": 2025,
+    "input_root": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs",
+    "aoi": "small.gpkg",
+    "analysis_crs": "EPSG:5070",
+    "hail_reports": {
+      "patterns": [
+        "StormEvents_details_example.csv"
+      ],
+      "timezone": "from_CZ_TIMEZONE"
+    },
+    "output_root": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\small\\outputs",
+    "datasets": [
+      {
+        "id": "crops",
+        "kind": "raster",
+        "pattern": "crops.tif",
+        "metadata": "metadata.xml"
+      },
+      {
+        "id": "flood_depth",
+        "kind": "raster",
+        "pattern": "depth.tif",
+        "depth_unit_metadata": {
+          "units": "ft",
+          "basis": "SYNTHETIC fixture depths in feet; known identity encoding",
+          "encoding_status": "SYNTHETIC identity scale verified",
+          "source_url": "SYNTHETIC EXAMPLE ONLY"
+        },
+        "depth_encoding": {
+          "reviewed": true,
+          "source_sha256": "bb2946e47cac4ce6f29f98a2b12d58cf6a91c5d3f217a1df86a3cc1c7d340020",
+          "raw_scale": 1,
+          "raw_offset": 0,
+          "physical_units": "ft",
+          "evidence": "SYNTHETIC fixture creation: explicitly written physical feet",
+          "background_definition": "Zero means zero modeled depth; source mask means unknown",
+          "scenario": "SYNTHETIC 1pct flood scenario",
+          "zero_is_valid": true,
+          "missing_raw_values": []
+        }
+      },
+      {
+        "id": "fema",
+        "kind": "vector",
+        "pattern": "fema.gpkg"
+      },
+      {
+        "id": "counties",
+        "kind": "vector",
+        "pattern": "counties.gpkg"
+      },
+      {
+        "id": "heat",
+        "kind": "netcdf",
+        "pattern": "heat.nc"
+      },
+      {
+        "id": "drought",
+        "kind": "vector",
+        "pattern": "USDM_*/*.shp"
+      },
+      {
+        "id": "hail",
+        "kind": "raster",
+        "pattern": "*.grib2"
+      },
+      {
+        "id": "gnatsgo",
+        "kind": "soil_mapunits",
+        "pattern": "soil.tif",
+        "attribute_database": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\soil.sqlite"
+      }
+    ]
+  },
+  "aoi": {
+    "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\small.gpkg",
+    "crs": "EPSG:5070",
+    "geometry_sha256": "bcb1dd78e441fd3fb737975fbefaf7c7fc49037767355e32cace1f25eecbe55a",
+    "selection": {
+      "layer": null,
+      "field": null,
+      "value": null
+    },
+    "repaired_geometries": 0,
+    "geodesic_area_km2": 0.12000000002083182,
+    "analysis_crs": "EPSG:5070",
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\small\\outputs\\01_data_prep\\20261126T030421Z_121045\\aoi.gpkg"
+  },
+  "methods": {
+    "raster": "Native grids; all_touched=True; edge footprints require later exact AOI trimming",
+    "vector": "Source CRS recorded; EPSG:5070 exact geometry intersection; invalid geometry repaired",
+    "readiness": "Preparation checks only, not independent validation"
+  },
+  "records": [
+    {
+      "dataset": "crops",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\crops.tif",
+      "issues": [],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 382,
+      "metadata_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\metadata.xml",
+      "metadata_checks": {
+        "mentions_crop_year": true,
+        "mentions_EPSG_5070": false
+      },
+      "source_date_tokens": [],
+      "crs": "EPSG:5070",
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "resolution": [
+        100.0,
+        100.0
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        -343106.175954501,
+        1782131.944307074,
+        -342506.175954501,
+        1782531.944307074
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 12,
+          "source_mask_valid_cells": 12,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 0,
+          "negative_values": 0,
+          "zero_values": 0,
+          "minimum": 5.0,
+          "maximum": 5.0
+        }
+      ],
+      "crop_code_pixel_counts": {
+        "5": 12
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\small\\outputs\\01_data_prep\\20261126T030421Z_121045\\crops\\000_crops.tif",
+      "status": "prepared"
+    },
+    {
+      "dataset": "flood_depth",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\depth.tif",
+      "issues": [
+        "Value units absent from raster metadata",
+        "Physical unit documented at product level. Agent 1 preparation_readiness separately determines exact-file encoding/background readiness; unit annotation alone is not approval."
+      ],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": {
+        "units": "ft",
+        "basis": "SYNTHETIC fixture depths in feet; known identity encoding",
+        "encoding_status": "SYNTHETIC identity scale verified",
+        "source_url": "SYNTHETIC EXAMPLE ONLY"
+      },
+      "source_citation": null,
+      "file_bytes": 454,
+      "source_date_tokens": [],
+      "crs": "EPSG:5070",
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "resolution": [
+        100.0,
+        100.0
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        -343106.175954501,
+        1782131.944307074,
+        -342506.175954501,
+        1782531.944307074
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 12,
+          "source_mask_valid_cells": 12,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 0,
+          "negative_values": 0,
+          "zero_values": 0,
+          "minimum": 0.5,
+          "maximum": 2.5
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\small\\outputs\\01_data_prep\\20261126T030421Z_121045\\flood_depth\\ready_depth_ea937d8a.tif",
+      "prepared_units": [
+        "ft"
+      ],
+      "status": "needs_review",
+      "raw_prepared_output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\small\\outputs\\01_data_prep\\20261126T030421Z_121045\\flood_depth\\000_depth.tif",
+      "preparation_readiness": {
+        "owner": "data_prep",
+        "status": "ready",
+        "encoding_verified": true,
+        "canonical_units": "m",
+        "canonical_scale": 1,
+        "canonical_offset": 0,
+        "declaration": {
+          "reviewed": true,
+          "source_sha256": "bb2946e47cac4ce6f29f98a2b12d58cf6a91c5d3f217a1df86a3cc1c7d340020",
+          "raw_scale": 1,
+          "raw_offset": 0,
+          "physical_units": "ft",
+          "evidence": "SYNTHETIC fixture creation: explicitly written physical feet",
+          "background_definition": "Zero means zero modeled depth; source mask means unknown",
+          "scenario": "SYNTHETIC 1pct flood scenario",
+          "zero_is_valid": true,
+          "missing_raw_values": []
+        },
+        "output_sha256": "6ab053d9e4e8c3b8cc5ac52e14017ba27f9c00849a8fd8b15bd8ae5e2abc1570",
+        "raw_scale_to_meters": 0.3048,
+        "raw_offset_meters": 0.0,
+        "scenario": "SYNTHETIC 1pct flood scenario",
+        "source_sha256": "bb2946e47cac4ce6f29f98a2b12d58cf6a91c5d3f217a1df86a3cc1c7d340020"
+      }
+    },
+    {
+      "dataset": "fema",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\fema.gpkg",
+      "issues": [],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 98304,
+      "source_date_tokens": [],
+      "crs": "EPSG:5070",
+      "source_feature_count": 1,
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "source_extent_covers_aoi": true,
+      "bbox_feature_count": 1,
+      "source_bounds": [
+        -343106.175954501,
+        1782131.944307074,
+        -342506.175954501,
+        1782531.944307074
+      ],
+      "null_or_empty_geometry_count": 0,
+      "invalid_geometry_count": 0,
+      "attribute_missing_counts": {
+        "SFHA_TF": 0
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\small\\outputs\\01_data_prep\\20261126T030421Z_121045\\fema\\000_fema.gpkg",
+      "clipped_features": 1,
+      "prepared_crs": "EPSG:5070",
+      "coverage_interpretation": "Feature intersections only; empty clip is not proof of complete mapping or absence of hazard.",
+      "status": "prepared"
+    },
+    {
+      "dataset": "counties",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\counties.gpkg",
+      "issues": [],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 98304,
+      "source_date_tokens": [],
+      "crs": "EPSG:5070",
+      "source_feature_count": 2,
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "source_extent_covers_aoi": true,
+      "bbox_feature_count": 2,
+      "source_bounds": [
+        -343106.175954501,
+        1782131.944307074,
+        -342506.175954501,
+        1782531.944307074
+      ],
+      "null_or_empty_geometry_count": 0,
+      "invalid_geometry_count": 0,
+      "attribute_missing_counts": {
+        "STATEFP": 0,
+        "COUNTYFP": 0
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\small\\outputs\\01_data_prep\\20261126T030421Z_121045\\counties\\000_counties.gpkg",
+      "clipped_features": 2,
+      "prepared_crs": "EPSG:5070",
+      "coverage_interpretation": "Feature intersections only; empty clip is not proof of complete mapping or absence of hazard.",
+      "status": "prepared"
+    },
+    {
+      "dataset": "heat",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\heat.nc",
+      "issues": [],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 13847,
+      "source_date_tokens": [],
+      "crs": "EPSG:4326 (latitude/longitude coordinate units)",
+      "resolution_degrees": [
+        0.0049999999999954525,
+        0.005000000000002558
+      ],
+      "source_extent_covers_aoi": true,
+      "dates": {
+        "start": "2025-07-01 00:00:00",
+        "end": "2025-07-02 00:00:00",
+        "days": 2,
+        "duplicates": 0,
+        "missing_daily_dates": 0
+      },
+      "variables": {
+        "tmax": {
+          "units": "degree_Celsius",
+          "source_fill_value": null,
+          "source_fill_value_representation": "nan",
+          "missing_or_nonfinite_in_selected_cells": 0
+        },
+        "tmin": {
+          "units": "degree_Celsius",
+          "source_fill_value": null,
+          "source_fill_value_representation": "nan",
+          "missing_or_nonfinite_in_selected_cells": 0
+        },
+        "tavg": {
+          "units": "degree_Celsius",
+          "source_fill_value": null,
+          "source_fill_value_representation": "nan",
+          "missing_or_nonfinite_in_selected_cells": 0
+        },
+        "prcp": {
+          "units": "millimeter",
+          "source_fill_value": null,
+          "source_fill_value_representation": "nan",
+          "missing_or_nonfinite_in_selected_cells": 0
+        }
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\small\\outputs\\01_data_prep\\20261126T030421Z_121045\\heat\\000_heat.nc",
+      "status": "prepared"
+    },
+    {
+      "dataset": "drought",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\USDM_20250701\\Drought_Areas_US_D0.shp",
+      "issues": [],
+      "date_label": "USDM_20250701",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 100,
+      "source_date_tokens": [],
+      "crs": "EPSG:5070",
+      "source_feature_count": 0,
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "source_extent_covers_aoi": false,
+      "bbox_feature_count": 0,
+      "source_bounds": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_or_empty_geometry_count": 0,
+      "invalid_geometry_count": 0,
+      "attribute_missing_counts": {
+        "DM": 0
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\small\\outputs\\01_data_prep\\20261126T030421Z_121045\\drought\\000_Drought_Areas_US_D0.gpkg",
+      "clipped_features": 0,
+      "prepared_crs": "EPSG:5070",
+      "coverage_interpretation": "Feature intersections only; empty clip is not proof of complete mapping or absence of hazard.",
+      "status": "prepared"
+    },
+    {
+      "dataset": "drought",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\USDM_20250701\\Drought_Areas_US_D1.shp",
+      "issues": [],
+      "date_label": "USDM_20250701",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 236,
+      "source_date_tokens": [],
+      "crs": "EPSG:5070",
+      "source_feature_count": 1,
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "source_extent_covers_aoi": true,
+      "bbox_feature_count": 1,
+      "source_bounds": [
+        -343106.175954501,
+        1782131.944307074,
+        -342506.175954501,
+        1782531.944307074
+      ],
+      "null_or_empty_geometry_count": 0,
+      "invalid_geometry_count": 0,
+      "attribute_missing_counts": {
+        "DM": 0
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\small\\outputs\\01_data_prep\\20261126T030421Z_121045\\drought\\001_Drought_Areas_US_D1.gpkg",
+      "clipped_features": 1,
+      "prepared_crs": "EPSG:5070",
+      "coverage_interpretation": "Feature intersections only; empty clip is not proof of complete mapping or absence of hazard.",
+      "status": "prepared"
+    },
+    {
+      "dataset": "drought",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\USDM_20250701\\Drought_Areas_US_D2.shp",
+      "issues": [],
+      "date_label": "USDM_20250701",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 100,
+      "source_date_tokens": [],
+      "crs": "EPSG:5070",
+      "source_feature_count": 0,
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "source_extent_covers_aoi": false,
+      "bbox_feature_count": 0,
+      "source_bounds": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_or_empty_geometry_count": 0,
+      "invalid_geometry_count": 0,
+      "attribute_missing_counts": {
+        "DM": 0
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\small\\outputs\\01_data_prep\\20261126T030421Z_121045\\drought\\002_Drought_Areas_US_D2.gpkg",
+      "clipped_features": 0,
+      "prepared_crs": "EPSG:5070",
+      "coverage_interpretation": "Feature intersections only; empty clip is not proof of complete mapping or absence of hazard.",
+      "status": "prepared"
+    },
+    {
+      "dataset": "drought",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\USDM_20250701\\Drought_Areas_US_D3.shp",
+      "issues": [],
+      "date_label": "USDM_20250701",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 100,
+      "source_date_tokens": [],
+      "crs": "EPSG:5070",
+      "source_feature_count": 0,
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "source_extent_covers_aoi": false,
+      "bbox_feature_count": 0,
+      "source_bounds": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_or_empty_geometry_count": 0,
+      "invalid_geometry_count": 0,
+      "attribute_missing_counts": {
+        "DM": 0
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\small\\outputs\\01_data_prep\\20261126T030421Z_121045\\drought\\003_Drought_Areas_US_D3.gpkg",
+      "clipped_features": 0,
+      "prepared_crs": "EPSG:5070",
+      "coverage_interpretation": "Feature intersections only; empty clip is not proof of complete mapping or absence of hazard.",
+      "status": "prepared"
+    },
+    {
+      "dataset": "drought",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\USDM_20250701\\Drought_Areas_US_D4.shp",
+      "issues": [],
+      "date_label": "USDM_20250701",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 100,
+      "source_date_tokens": [],
+      "crs": "EPSG:5070",
+      "source_feature_count": 0,
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "source_extent_covers_aoi": false,
+      "bbox_feature_count": 0,
+      "source_bounds": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_or_empty_geometry_count": 0,
+      "invalid_geometry_count": 0,
+      "attribute_missing_counts": {
+        "DM": 0
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\small\\outputs\\01_data_prep\\20261126T030421Z_121045\\drought\\004_Drought_Areas_US_D4.gpkg",
+      "clipped_features": 0,
+      "prepared_crs": "EPSG:5070",
+      "coverage_interpretation": "Feature intersections only; empty clip is not proof of complete mapping or absence of hazard.",
+      "status": "prepared"
+    },
+    {
+      "dataset": "hail",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\MRMS_MESH_Max_1440min_00.50_20250702-000000.grib2",
+      "issues": [],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 1017,
+      "source_date_tokens": [
+        "20250702"
+      ],
+      "crs": "EPSG:5070",
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "resolution": [
+        100.0,
+        100.0
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        -343106.175954501,
+        1782131.944307074,
+        -342506.175954501,
+        1782531.944307074
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {
+          "GRIB_ELEMENT": "MESHMax1440min",
+          "GRIB_UNIT": "[mm]",
+          "GRIB_VALID_TIME": "1751414400"
+        }
+      ],
+      "dates": {
+        "valid_time_utc": "2025-07-02T00:00:00+00:00",
+        "evidence": "GRIB_VALID_TIME",
+        "window_start_utc": "2025-07-01T00:00:00+00:00"
+      },
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 12,
+          "source_mask_valid_cells": 12,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 0,
+          "negative_values": 0,
+          "zero_values": 0,
+          "minimum": 12.699999809265137,
+          "maximum": 50.79999923706055
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\small\\outputs\\01_data_prep\\20261126T030421Z_121045\\hail\\ready_mesh_20250701.tif",
+      "status": "prepared",
+      "raw_prepared_output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\small\\outputs\\01_data_prep\\20261126T030421Z_121045\\hail\\000_MRMS_MESH_Max_1440min_00.50_20250702-000000.tif",
+      "preparation_readiness": {
+        "owner": "data_prep",
+        "status": "ready",
+        "canonical_units": "mm",
+        "canonical_scale": 1,
+        "canonical_offset": 0,
+        "event_utc_date": "2025-07-01",
+        "window_end_utc": "2025-07-02T00:00:00+00:00",
+        "product": "MESHMax1440min",
+        "event_reports": [
+          {
+            "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\StormEvents_details_example.csv",
+            "csv_row": 2,
+            "report_time_utc": "2025-07-01T12:00:00+00:00",
+            "report_end_time_utc": "2025-07-01T12:05:00+00:00",
+            "latitude": 39.0018391251906,
+            "longitude": -99.9983513752248,
+            "event_id": "1",
+            "begin_date_time_local": "07/01/2025 12:00",
+            "cz_timezone": "UTC+0",
+            "coordinate_basis": "BEGIN_LAT/BEGIN_LON"
+          }
+        ],
+        "flag_definitions": {
+          "-1": "missing",
+          "-3": "no coverage",
+          "0": "no positive estimated size"
+        },
+        "flag_source": "https://www.nssl.noaa.gov/projects/mrms/operational/tables.php",
+        "source_sha256": "7accea47d70b7820b906687726435ab87565d5e51c07b6407e83d29d6989efe9",
+        "output_sha256": "653a51935787ddf4e209fc23485e1a3b4f5e064816b717002b8bd5deca85a5f2"
+      }
+    }
+  ],
+  "status": "partial",
+  "hail_discovery": {
+    "event_date_source": "Local downloaded report contents only",
+    "time_zone": "from_CZ_TIMEZONE",
+    "time_zone_basis": "Configured report interpretation; not inferred from filenames",
+    "files": [
+      {
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\StormEvents_details_example.csv",
+        "sha256": "99ac01eed4392b3c712d4b24bc54314ba239b112bb1fbeaa7f7b440a6104581d",
+        "schema": "NCEI StormEvents details",
+        "date_fields": [
+          "BEGIN_DATE_TIME",
+          "END_DATE_TIME"
+        ],
+        "coordinate_fields": [
+          "BEGIN_LAT",
+          "BEGIN_LON"
+        ],
+        "time_zone_basis": "CZ_TIMEZONE fixed UTC offset; no daylight-saving inference",
+        "metadata_source": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/Storm-Data-Bulk-csv-Format.pdf",
+        "spatial_rule": "Event beginning point intersects AOI; county labels and inferred tracks are not used",
+        "hail_rows": 2,
+        "invalid_hail_coordinates": 0,
+        "invalid_hail_dates": 0,
+        "aoi_hail_rows": 1
+      }
+    ],
+    "events": [
+      {
+        "event_utc_date": "2025-07-01",
+        "reports": [
+          {
+            "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\StormEvents_details_example.csv",
+            "csv_row": 2,
+            "report_time_utc": "2025-07-01T12:00:00+00:00",
+            "report_end_time_utc": "2025-07-01T12:05:00+00:00",
+            "latitude": 39.0018391251906,
+            "longitude": -99.9983513752248,
+            "event_id": "1",
+            "begin_date_time_local": "07/01/2025 12:00",
+            "cz_timezone": "UTC+0",
+            "coordinate_basis": "BEGIN_LAT/BEGIN_LON"
+          }
+        ],
+        "mesh_window_end_utc": "2025-07-02T00:00:00+00:00",
+        "expected_filename": "MRMS_MESH_Max_1440min_00.50_20250702-000000.grib2.gz",
+        "s3_key": "CONUS/MESH_Max_1440min_00.50/20250702/MRMS_MESH_Max_1440min_00.50_20250702-000000.grib2.gz"
+      }
+    ],
+    "issues": [],
+    "status": "local_report_dates_found",
+    "retrieved_at_utc": "2026-11-26T03:04:22.897048+00:00",
+    "retrievals": [
+      {
+        "event_utc_date": "2025-07-01",
+        "s3_key": "CONUS/MESH_Max_1440min_00.50/20250702/MRMS_MESH_Max_1440min_00.50_20250702-000000.grib2.gz",
+        "url": "https://noaa-mrms-pds.s3.amazonaws.com/CONUS/MESH_Max_1440min_00.50/20250702/MRMS_MESH_Max_1440min_00.50_20250702-000000.grib2.gz",
+        "status": "verified_existing_local_mesh",
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\MRMS_MESH_Max_1440min_00.50_20250702-000000.grib2"
+      }
+    ]
+  },
+  "crop_inventory": {
+    "status": "computed_from_mapped_crop_footprints",
+    "crop_types": [
+      {
+        "crop_code": 5,
+        "crop_name": "Soybeans",
+        "crop_year": 2025,
+        "area_m2": 120000.0,
+        "area_ha": 12.0,
+        "area_acres": 29.65264577605984,
+        "pct_aoi": 100.0,
+        "pct_mapped_crop_area": 100.0,
+        "raster_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\small\\outputs\\01_data_prep\\20261126T030421Z_121045\\crops\\000_crops.tif",
+        "classification_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\metadata.xml"
+      }
+    ],
+    "crop_type_count": 1,
+    "total_crop_area_m2": 120000.0,
+    "total_crop_acres": 29.65264577605984,
+    "aoi_area_m2": 120000.0,
+    "valid_raster_footprint_m2": 120000.0,
+    "outside_valid_raster_footprint_m2": 0,
+    "unknown_or_unclassified_codes": [],
+    "unknown_or_unclassified_m2": 0.0,
+    "landcover_area_m2_by_code": {
+      "5": 120000.0
+    },
+    "measurement_crs": "EPSG:5070",
+    "m2_per_acre": 4046.8564224,
+    "crop_selection": "Planted crops, hay, seed crops, orchards and double crops; excludes fallow, pasture, background and non-crop land",
+    "method": "Native valid CDL pixel polygons; exact AOI intersection. Pixel footprints are not surveyed field boundaries.",
+    "sources": {
+      "prepared_raster": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\small\\outputs\\01_data_prep\\20261126T030421Z_121045\\crops\\000_crops.tif",
+      "classification_metadata": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\metadata.xml",
+      "raster_sha256": "ebb4f74f9c53b379bc1215ab4a4348149cc690e921fe32ded654c67b6abb249b",
+      "metadata_sha256": "0719ab0801796c7e9c9cb13f62dde17531f302a2cb05dd86254de5ca03000ff2",
+      "retrieval_note": "Existing local files reused; no new download. Original download URL/time unavailable unless recorded in parent handoff.",
+      "original_raster": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\crops.tif"
+    },
+    "outputs": {
+      "table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\small\\outputs\\01_data_prep\\20261126T030421Z_121045\\crop_inventory\\crop_summary.csv",
+      "spatial": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\small\\outputs\\01_data_prep\\20261126T030421Z_121045\\crop_inventory\\crop_areas.gpkg"
+    }
+  },
+  "hazard_readiness": {
+    "flood_depth": [
+      {
+        "owner": "data_prep",
+        "status": "ready",
+        "encoding_verified": true,
+        "canonical_units": "m",
+        "canonical_scale": 1,
+        "canonical_offset": 0,
+        "declaration": {
+          "reviewed": true,
+          "source_sha256": "bb2946e47cac4ce6f29f98a2b12d58cf6a91c5d3f217a1df86a3cc1c7d340020",
+          "raw_scale": 1,
+          "raw_offset": 0,
+          "physical_units": "ft",
+          "evidence": "SYNTHETIC fixture creation: explicitly written physical feet",
+          "background_definition": "Zero means zero modeled depth; source mask means unknown",
+          "scenario": "SYNTHETIC 1pct flood scenario",
+          "zero_is_valid": true,
+          "missing_raw_values": []
+        },
+        "output_sha256": "6ab053d9e4e8c3b8cc5ac52e14017ba27f9c00849a8fd8b15bd8ae5e2abc1570",
+        "raw_scale_to_meters": 0.3048,
+        "raw_offset_meters": 0.0,
+        "scenario": "SYNTHETIC 1pct flood scenario",
+        "source_sha256": "bb2946e47cac4ce6f29f98a2b12d58cf6a91c5d3f217a1df86a3cc1c7d340020"
+      }
+    ],
+    "hail": {
+      "owner": "data_prep",
+      "status": "ready",
+      "events": [
+        {
+          "owner": "data_prep",
+          "status": "ready",
+          "canonical_units": "mm",
+          "canonical_scale": 1,
+          "canonical_offset": 0,
+          "event_utc_date": "2025-07-01",
+          "window_end_utc": "2025-07-02T00:00:00+00:00",
+          "product": "MESHMax1440min",
+          "event_reports": [
+            {
+              "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\StormEvents_details_example.csv",
+              "csv_row": 2,
+              "report_time_utc": "2025-07-01T12:00:00+00:00",
+              "report_end_time_utc": "2025-07-01T12:05:00+00:00",
+              "latitude": 39.0018391251906,
+              "longitude": -99.9983513752248,
+              "event_id": "1",
+              "begin_date_time_local": "07/01/2025 12:00",
+              "cz_timezone": "UTC+0",
+              "coordinate_basis": "BEGIN_LAT/BEGIN_LON"
+            }
+          ],
+          "flag_definitions": {
+            "-1": "missing",
+            "-3": "no coverage",
+            "0": "no positive estimated size"
+          },
+          "flag_source": "https://www.nssl.noaa.gov/projects/mrms/operational/tables.php",
+          "source_sha256": "7accea47d70b7820b906687726435ab87565d5e51c07b6407e83d29d6989efe9",
+          "output_sha256": "653a51935787ddf4e209fc23485e1a3b4f5e064816b717002b8bd5deca85a5f2"
+        }
+      ],
+      "local_report_files": [
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T030417Z_6a3bc8\\inputs\\StormEvents_details_example.csv",
+          "sha256": "99ac01eed4392b3c712d4b24bc54314ba239b112bb1fbeaa7f7b440a6104581d",
+          "schema": "NCEI StormEvents details",
+          "date_fields": [
+            "BEGIN_DATE_TIME",
+            "END_DATE_TIME"
+          ],
+          "coordinate_fields": [
+            "BEGIN_LAT",
+            "BEGIN_LON"
+          ],
+          "time_zone_basis": "CZ_TIMEZONE fixed UTC offset; no daylight-saving inference",
+          "metadata_source": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/Storm-Data-Bulk-csv-Format.pdf",
+          "spatial_rule": "Event beginning point intersects AOI; county labels and inferred tracks are not used",
+          "hail_rows": 2,
+          "invalid_hail_coordinates": 0,
+          "invalid_hail_dates": 0,
+          "aoi_hail_rows": 1
+        }
+      ],
+      "interpretation": "No local reports is not proof of no hail. Event dates come exclusively from local report contents."
+    }
+  },
+  "partial_selection": [
+    "counties",
+    "crops",
+    "drought",
+    "fema",
+    "flood_depth",
+    "hail",
+    "heat"
+  ],
+  "dataset_summaries": {
+    "drought": {
+      "weekly_releases": 1,
+      "missing_week_labels": [
+        "USDM_20250107",
+        "USDM_20250114",
+        "USDM_20250121",
+        "USDM_20250128",
+        "USDM_20250204",
+        "USDM_20250211",
+        "USDM_20250218",
+        "USDM_20250225",
+        "USDM_20250304",
+        "USDM_20250311",
+        "USDM_20250318",
+        "USDM_20250325",
+        "USDM_20250401",
+        "USDM_20250408",
+        "USDM_20250415",
+        "USDM_20250422",
+        "USDM_20250429",
+        "USDM_20250506",
+        "USDM_20250513",
+        "USDM_20250520",
+        "USDM_20250527",
+        "USDM_20250603",
+        "USDM_20250610",
+        "USDM_20250617",
+        "USDM_20250624",
+        "USDM_20250708",
+        "USDM_20250715",
+        "USDM_20250722",
+        "USDM_20250729",
+        "USDM_20250805",
+        "USDM_20250812",
+        "USDM_20250819",
+        "USDM_20250826",
+        "USDM_20250902",
+        "USDM_20250909",
+        "USDM_20250916",
+        "USDM_20250923",
+        "USDM_20250930",
+        "USDM_20251007",
+        "USDM_20251014",
+        "USDM_20251021",
+        "USDM_20251028",
+        "USDM_20251104",
+        "USDM_20251111",
+        "USDM_20251118",
+        "USDM_20251125",
+        "USDM_20251202",
+        "USDM_20251209",
+        "USDM_20251216",
+        "USDM_20251223",
+        "USDM_20251230"
+      ],
+      "interpretation": "Folder dates, not independent confirmation of publication dates"
+    }
+  },
+  "next_stage_authorized": false,
+  "completed_at_utc": "2026-11-26T03:04:23.000814+00:00"
+}

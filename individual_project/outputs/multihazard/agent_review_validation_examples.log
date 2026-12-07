@@ -1,0 +1,28 @@
+SYNTHETIC EXAMPLE ONLY - NO LIVE API REQUESTS
+Exposed crop value — valuation year 2025
+
+Main report rows: 22; upstream rows retained in audit: 22
+Rows with valued acreage: 14
+Valuation source: offline Quick Stats CSV exports (1 files); no API key or network required.
+
+Dollars are exposed crop value, not economic loss.
+Totals are independent per hazard/event/threshold. Do not sum nested thresholds or repeated dates.
+See hazard_value_summary.csv for independent totals; geographic_valuations.csv contains supporting detail and must not be added to the main rows.
+
+Report: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\validation_examples\20261123T030716Z_ffb2ad\outputs\04_risk\20261123T030716Z_593e8d\exposed_crop_value.csv
+Validation: INCOMPLETE C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\validation_examples\20261123T030716Z_ffb2ad\outputs\05_validation\20261123T030716Z_6db609\summary.txt
+Validation: FAIL C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\validation_examples\20261123T030716Z_ffb2ad\mismatched_aoi\05_validation\20261123T030716Z_7772d9\summary.txt
+SYNTHETIC EXAMPLE ONLY - NO LIVE API REQUESTS
+Exposed crop value — valuation year 2025
+
+Main report rows: 10; upstream rows retained in audit: 10
+Rows with valued acreage: 6
+Valuation source: offline Quick Stats CSV exports (1 files); no API key or network required.
+
+Dollars are exposed crop value, not economic loss.
+Totals are independent per hazard/event/threshold. Do not sum nested thresholds or repeated dates.
+See hazard_value_summary.csv for independent totals; geographic_valuations.csv contains supporting detail and must not be added to the main rows.
+
+Report: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\validation_examples\20261123T030716Z_ffb2ad\small\outputs\04_risk\20261123T030716Z_79abc9\exposed_crop_value.csv
+Validation: INCOMPLETE C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\validation_examples\20261123T030716Z_ffb2ad\small\outputs\05_validation\20261123T030716Z_c0654a\summary.txt
+CROSS-STATE EXAMPLE PASSED: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\validation_examples\20261123T030716Z_ffb2ad\verification.json

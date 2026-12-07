@@ -1,0 +1,80 @@
+{
+  "agent": "risk",
+  "report": "exposed_crop_value",
+  "valuation_year": 2025,
+  "status": "completed",
+  "example_only": true,
+  "aoi": {
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193354Z_bc1ab2\\aoi.gpkg"
+  },
+  "exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193354Z_bc1ab2\\exposure.json",
+  "exposure_handoff_sha256": "20327a07861f483b4aad0f6362a0e56e91ac6e51190eff4d62e54010d7ffbc6b",
+  "valuation_basis": "vulnerability",
+  "vulnerability_handoffs": {
+    "flood": {
+      "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193354Z_bc1ab2\\flood\\handoff.json",
+      "sha256": "76a155d5bc52f9f2b250813047a7e59ad832c50d67b1b1cced6417ce59fba52c",
+      "status": "not_applicable_synthetic_fixture",
+      "limitations": []
+    },
+    "drought": {
+      "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193354Z_bc1ab2\\drought\\handoff.json",
+      "sha256": "7714e149f8e25e070f354c1fff1a53fc8316de4ca56faf5cc98b74d8d4b88b9a",
+      "status": "not_applicable_synthetic_fixture",
+      "limitations": []
+    },
+    "heat": {
+      "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193354Z_bc1ab2\\heat\\handoff.json",
+      "sha256": "4cc26cc69d14cd71974ee0251c34548740ddd28fb2928737f7f7e23a03b0cf5b",
+      "status": "computed_with_limitations",
+      "limitations": []
+    },
+    "hail": {
+      "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193354Z_bc1ab2\\hail\\handoff.json",
+      "sha256": "682f5663d365cf4dc8f4d465ab97fd2f12e47dacb3fc023da11de9bf7c313992",
+      "status": "computed_with_limitations",
+      "limitations": []
+    }
+  },
+  "county_boundaries": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193354Z_bc1ab2\\counties.gpkg",
+  "county_boundary_note": "Use full coverage for new AOIs; existing pilot county boundary vintage remains unverified.",
+  "yield_geography_policy": "STATE yields for each state portion when AOI spans multiple counties; otherwise county yield with same-year state fallback",
+  "multi_county_state_policy_applied": true,
+  "input_row_count": 7,
+  "output_row_count": 7,
+  "acreage_check": "Every detail row preserves the selected upstream acreage field exactly; Agent 3 criterion acres when valuation_basis is vulnerability",
+  "units_check": "production units/acre * USD/production unit = USD/acre; multiplied only after exact product/practice/unit matching",
+  "unavailable_upstream_hazards": {},
+  "source_documentation": "https://quickstats.nass.usda.gov/api",
+  "nass_audit": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193354Z_bc1ab2\\multi_state\\04_risk\\20261122T193354Z_3a5cfe\\nass_audit.json",
+  "limitations": [
+    "County or state marketing-year prices are benchmarks, not farm receipts.",
+    "No crop substitutions or unreviewed product assumptions.",
+    "No economic loss, damage fractions, annual expected loss or combined multi-hazard total calculated."
+  ],
+  "config": {
+    "valuation_year": 2025,
+    "crop_year": 2025,
+    "valuation_basis": "vulnerability",
+    "exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193354Z_bc1ab2\\exposure.json",
+    "county_boundaries": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193354Z_bc1ab2\\counties.gpkg",
+    "vulnerability_handoffs": {
+      "flood": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193354Z_bc1ab2\\flood\\handoff.json",
+      "drought": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193354Z_bc1ab2\\drought\\handoff.json",
+      "heat": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193354Z_bc1ab2\\heat\\handoff.json",
+      "hail": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193354Z_bc1ab2\\hail\\handoff.json"
+    },
+    "crop_products": {
+      "5": {
+        "crop_label": "Soybeans",
+        "commodity_desc": "SOYBEANS",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+        "production_unit": "BU",
+        "match_evidence": "SYNTHETIC EXAMPLE mapping"
+      }
+    }
+  },
+  "next_agent_started": false
+}

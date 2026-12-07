@@ -1,0 +1,307 @@
+{
+  "agent": "data_prep",
+  "execution": "Sequential; no downstream agents executed",
+  "tool_sha256": "a421fd30e67f572bbbb375dc806053b732b4c0d5669151a8d6763a56c2f4b598",
+  "package_versions": {
+    "rasterio": "1.5.1",
+    "geopandas": "1.1.4",
+    "pyogrio": "0.13.0",
+    "xarray": "2026.9.0",
+    "rioxarray": "0.23.0"
+  },
+  "crop_year": 2025,
+  "config": {
+    "crop_year": 2025,
+    "input_root": "../../Data",
+    "aoi": "AreaofInterest/area_of_interest.shp",
+    "analysis_crs": "EPSG:5070",
+    "hail_reports": {
+      "patterns": [
+        "Storms*.csv",
+        "lsr*.csv"
+      ],
+      "timezone": "UTC"
+    },
+    "output_root": "../../outputs/multihazard",
+    "execution_order": [
+      "data_prep",
+      "exposure",
+      "vulnerability",
+      "risk",
+      "validation"
+    ],
+    "datasets": [
+      {
+        "id": "draft_dfirm_depth",
+        "kind": "raster",
+        "pattern": "DRAFT_DFIRM_Depth_01pct.tif",
+        "date_label": "Draft 1-percent scenario label; model vintage not verified; not observed 2025 flooding",
+        "source_citation": {
+          "local_file": "DRAFT_DFIRM_Depth_01pct.tif",
+          "user_supplied_origin_page": "https://idnr.engage.stantec.com/#/map-component",
+          "direct_download_url": null,
+          "retrieval_date": null
+        },
+        "review": "Physical depth unit documented as feet at product level; verify exact-file encoding/scaling, zero/NoData meaning and model vintage before quantitative vulnerability.",
+        "depth_unit_metadata": {
+          "units": "ft",
+          "source_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+          "metadata_api_url": "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+          "documentation_retrieved_at_utc": "2026-11-21T19:35:59.233982+00:00",
+          "basis": "Iowa DNR depth product description explicitly specifies feet; TIFF origin identified by user as the Iowa viewer. Exact-file encoding not independently verified.",
+          "encoding_status": "No numerical conversion; stored scale=1 and offset=0 retained. Additional encoding/scaling verification remains open.",
+          "physical_feet_to_metres_factor": 0.3048
+        }
+      },
+      {
+        "id": "crops",
+        "kind": "raster",
+        "pattern": "2025_10m_cdls/2025_10m_cdls.tif",
+        "date_label": "2025 crop year",
+        "units_label": "categorical crop codes",
+        "metadata": "2025_10m_cdls/metadata_CDL25_ISO_19115-3.xml"
+      },
+      {
+        "id": "flood_depth",
+        "kind": "raster",
+        "pattern": "Flood Depth 2025/*.jp2",
+        "date_label": "modeled scenario, not observed 2025 flooding",
+        "review": "Physical product units documented as feet. JP2 raw-value scaling, zero/background interpretation and detailed scenario definitions remain unresolved; no quantitative vulnerability conversion authorized.",
+        "depth_unit_metadata": {
+          "units": "ft",
+          "source_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+          "metadata_api_url": "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+          "documentation_retrieved_at_utc": "2026-11-21T19:35:59.233982+00:00",
+          "basis": "Iowa DNR compressed-depth download page explicitly documents feet; official watershed ZIP directory matches all eight local JP2 filenames and file sizes. Raw pixel encoding/scaling is not established by that statement.",
+          "encoding_status": "Unverified JP2 raw-value scaling; preserve stored values, scale and offset. Do not treat the unit label alone as a verified raw-value-to-depth conversion.",
+          "physical_feet_to_metres_factor": 0.3048
+        },
+        "source_citation": {
+          "provider": "Iowa DNR / Iowa Geodata",
+          "download_url": "https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080105.zip",
+          "original_retrieval_date": null,
+          "documentation_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true"
+        }
+      },
+      {
+        "id": "fema",
+        "kind": "vector",
+        "pattern": "IAFloodLayer/*.gdb",
+        "layer": "S_FLD_HAZ_AR",
+        "date_label": "NFHL snapshot filename dated 2026-09-27",
+        "review": "2026 mapping applied to 2025 crops; document temporal limitation."
+      },
+      {
+        "id": "counties",
+        "kind": "vector",
+        "pattern": "US_County_Boundaries.geojson",
+        "review": "Boundary vintage not verified; context only."
+      },
+      {
+        "id": "heat",
+        "kind": "netcdf",
+        "pattern": "ncdd-2025*-grd-scaled.nc",
+        "review": "June-August coverage only; confirm the intended heat analysis period."
+      },
+      {
+        "id": "drought",
+        "kind": "vector",
+        "pattern": "2025_USDM/USDM_2025*/*.shp",
+        "date_label": "weekly release date from parent folder; not a daily observation"
+      },
+      {
+        "id": "hail",
+        "kind": "raster",
+        "pattern": "MRMS*/*.grib2",
+        "review": "Resolve negative/background codes before exposure; March crop presence is a later vulnerability question."
+      },
+      {
+        "id": "storms",
+        "kind": "points",
+        "pattern": "StormsInIA2025.csv",
+        "review": "Report coordinates interpreted as longitude/latitude; datum and MAG units require export documentation."
+      },
+      {
+        "id": "spei",
+        "kind": "raster",
+        "pattern": "NCLIMGRID_DAILY-speih-90d.tif",
+        "review": "Observation date and index definition require source documentation."
+      },
+      {
+        "id": "gnatsgo",
+        "kind": "soil_mapunits",
+        "pattern": "gNATSGO_10_01_2026/muraster_30m.tif",
+        "date_label": "Local gNATSGO package dated 2026-10-01; retain survey-specific sacatalog dates; not 2025 measurements",
+        "crop_handoff": "../../outputs/multihazard/01_data_prep/20261120T191249Z_511934/handoff.json",
+        "review": "Use supplied soil property aggregation and verify temporal applicability to 2025 crop year; no automatic damage scores.",
+        "attribute_database": "../../Data/gNATSGO_10_01_2026/gNATSGO_10_01_2026.gpkg"
+      }
+    ]
+  },
+  "aoi": {
+    "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\AreaofInterest\\area_of_interest.shp",
+    "crs": "EPSG:4326",
+    "geometry_sha256": "68d67acc9646098af05cc06ea1a688a58dceafb2d8a4755742ade631dc6b27e1",
+    "selection": {
+      "layer": null,
+      "field": null,
+      "value": null
+    },
+    "repaired_geometries": 0,
+    "geodesic_area_km2": 60.36220807079315,
+    "analysis_crs": "EPSG:5070",
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261122T023057Z_475c00\\aoi.gpkg"
+  },
+  "methods": {
+    "raster": "Native grids; all_touched=True; edge footprints require later exact AOI trimming",
+    "vector": "Source CRS recorded; EPSG:5070 exact geometry intersection; invalid geometry repaired",
+    "readiness": "Preparation checks only, not independent validation"
+  },
+  "records": [
+    {
+      "dataset": "gnatsgo",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\gNATSGO_10_01_2026\\muraster_30m.tif",
+      "issues": [
+        "Use supplied soil property aggregation and verify temporal applicability to 2025 crop year; no automatic damage scores.",
+        "Soil covariates require temporal applicability review and a sourced vulnerability model."
+      ],
+      "date_label": "Local gNATSGO package dated 2026-10-01; retain survey-specific sacatalog dates; not 2025 measurements",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 1767782768,
+      "source_date_tokens": [],
+      "value_semantics": "categorical_identifier",
+      "value_units": "Soil map-unit identifier; not a physical soil property or vulnerability score",
+      "crs": "EPSG:5070",
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "resolution": [
+        30.0,
+        30.0
+      ],
+      "source_nodata": 0.0,
+      "source_bounds": [
+        -2356125.0,
+        260985.0,
+        2263755.0,
+        3172575.0
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 67607,
+          "source_mask_valid_cells": 67607,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 3541,
+          "negative_values": 0,
+          "zero_values": 0,
+          "minimum": 2550233.0,
+          "maximum": 2922007.0
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261122T023057Z_475c00\\gnatsgo\\000_muraster_30m.tif",
+      "soil_readiness": {
+        "status": "soil_covariates_prepared_vulnerability_model_still_required",
+        "mapunit_count": 36,
+        "missing_lookup_values": [],
+        "mapunit_lookup": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261122T023057Z_475c00\\gnatsgo\\mapunit_lookup.csv",
+        "mapunit_polygons": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261122T023057Z_475c00\\gnatsgo\\soil_mapunits.gpkg",
+        "mapunit_area_m2": 60362204.20034007,
+        "aoi_area_m2": 60362204.20034018,
+        "source_release_label": "gNATSGO_10_01_2026",
+        "release_date_statement": "10/01/2026",
+        "crop_year": 2025,
+        "temporal_status": "Soil-data release differs from crop year; historical applicability requires review",
+        "soil_property_status": "AOI subset joined from local muaggatt; source aggregation retained",
+        "required_for_vulnerability": [
+          "Assess temporal applicability of 2026 soil snapshot to 2025 crops",
+          "Select a sourced crop-response model before converting soil covariates to damage adjustments"
+        ],
+        "citations": {
+          "raster": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\gNATSGO_10_01_2026\\muraster_30m.tif",
+          "raster_attribute_table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\gNATSGO_10_01_2026\\muraster_30m.tif.vat.dbf",
+          "readme": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\gNATSGO_10_01_2026\\_ReadMe.txt",
+          "readme_sha256": "1fdfba65909a434a2ae020a01f3ec53943ed3c4462daa50fef412ad57d9a1309",
+          "documentation_url": "https://www.nrcs.usda.gov/resources/data-and-reports/gridded-national-soil-survey-geographic-database-gnatsgo",
+          "retrieval_note": "Local supplied files reused; original download URL/time not supplied. Documentation URL is not a claimed data download.",
+          "soil_database": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\gNATSGO_10_01_2026\\gNATSGO_10_01_2026.gpkg",
+          "attribute_fields": "muaggatt; definitions from mdstattabcols; survey dates from sacatalog joined through mapunit/legend"
+        },
+        "limitations": [
+          "Map units can contain multiple soil components; a raster key is not a field measurement.",
+          "Native 30 m soil information is not downscaled to the 10 m CDL grid."
+        ],
+        "crop_coverage": {
+          "crop_area_m2": 48978424.303119764,
+          "soil_overlap_m2": 48978424.303119436,
+          "outside_soil_footprints_m2": 3.2782554626464844e-07,
+          "missing_mukey_overlap_m2": 0.0
+        },
+        "crop_reference": {
+          "handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261120T191249Z_511934\\handoff.json",
+          "crop_layer": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261120T191249Z_511934\\crop_inventory\\crop_areas.gpkg"
+        },
+        "property_join": {
+          "database": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\gNATSGO_10_01_2026\\gNATSGO_10_01_2026.gpkg",
+          "database_bytes": 58879863808,
+          "table": "muaggatt",
+          "join_key": "MUKEY",
+          "matched_mapunits": 36,
+          "missing_mapunits": [],
+          "field_missing_counts": {
+            "muname": 0,
+            "drclassdcd": 4,
+            "drclasswettest": 4,
+            "hydgrpdcd": 4,
+            "aws025wta": 4,
+            "aws050wta": 4,
+            "aws0100wta": 4,
+            "aws0150wta": 4,
+            "wtdepannmin": 15
+          },
+          "survey_dates": [
+            {
+              "areasymbol": "IA015",
+              "areaname": "Boone County, Iowa",
+              "saverest": "09/08/2026 18:01:24",
+              "saversion": 34
+            }
+          ],
+          "aggregation": "Use the supplied muaggatt dominant-condition, wettest and weighted-average values; no custom component weighting.",
+          "categorical_warning": "Drainage/hydrologic classes are not numeric damage scores. Dual hydrologic groups retained literally.",
+          "water_storage_units": "See exact muaggatt field definitions: centimetres of water over the stated soil depth interval.",
+          "component_table": "soil_components.csv preserves component percentages and drainage/hydrologic classes for auditing mixtures."
+        }
+      },
+      "status": "needs_review"
+    }
+  ],
+  "status": "partial",
+  "partial_selection": [
+    "gnatsgo"
+  ],
+  "dataset_summaries": {},
+  "next_stage_authorized": false,
+  "completed_at_utc": "2026-11-22T02:31:03.531932+00:00"
+}

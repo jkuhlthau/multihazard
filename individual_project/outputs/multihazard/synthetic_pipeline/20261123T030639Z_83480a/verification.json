@@ -1,0 +1,60 @@
+{
+  "example_only": true,
+  "status": "passed",
+  "runs": {
+    "wide": {
+      "prep": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T030639Z_83480a\\wide\\outputs\\01_data_prep\\20261123T030639Z_196b6d\\handoff.json",
+      "soil": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T030639Z_83480a\\wide\\outputs\\01_data_prep\\20261123T030641Z_17cde5\\handoff.json",
+      "exposure": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T030639Z_83480a\\wide\\outputs\\02_exposure\\20261123T030641Z_e00b28\\handoff.json",
+      "vulnerability": {
+        "flood": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T030639Z_83480a\\wide\\outputs\\03_vulnerability\\20261123T030642Z_41a4a1\\handoff.json",
+        "drought": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T030639Z_83480a\\wide\\outputs\\03_vulnerability\\20261123T030642Z_fcbe35\\handoff.json",
+        "heat": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T030639Z_83480a\\wide\\outputs\\03_vulnerability\\20261123T030643Z_a82f63\\handoff.json",
+        "hail": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T030639Z_83480a\\wide\\outputs\\03_vulnerability\\20261123T030643Z_180907\\handoff.json"
+      },
+      "risk": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T030639Z_83480a\\wide\\outputs\\04_risk\\20261123T030643Z_d05df4",
+      "crop_area_m2": 240000.0,
+      "hail_event_count": 2,
+      "positive_rows_per_hazard": {
+        "drought": 2,
+        "flood": 5,
+        "hail": 12,
+        "heat": 1
+      },
+      "state_policy": true,
+      "mock_api_requests": 4
+    },
+    "small": {
+      "prep": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T030639Z_83480a\\small\\outputs\\01_data_prep\\20261123T030643Z_2727f7\\handoff.json",
+      "soil": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T030639Z_83480a\\small\\outputs\\01_data_prep\\20261123T030644Z_fbcc55\\handoff.json",
+      "exposure": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T030639Z_83480a\\small\\outputs\\02_exposure\\20261123T030645Z_c5a785\\handoff.json",
+      "vulnerability": {
+        "flood": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T030639Z_83480a\\small\\outputs\\03_vulnerability\\20261123T030646Z_e0f5e4\\handoff.json",
+        "drought": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T030639Z_83480a\\small\\outputs\\03_vulnerability\\20261123T030646Z_84e324\\handoff.json",
+        "heat": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T030639Z_83480a\\small\\outputs\\03_vulnerability\\20261123T030646Z_768e97\\handoff.json",
+        "hail": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T030639Z_83480a\\small\\outputs\\03_vulnerability\\20261123T030646Z_5641df\\handoff.json"
+      },
+      "risk": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261123T030639Z_83480a\\small\\outputs\\04_risk\\20261123T030647Z_c49b26",
+      "crop_area_m2": 120000.0,
+      "hail_event_count": 1,
+      "positive_rows_per_hazard": {
+        "drought": 2,
+        "flood": 3,
+        "hail": 3,
+        "heat": 1
+      },
+      "state_policy": false,
+      "mock_api_requests": 2
+    }
+  },
+  "aoi_mismatch_rejected": true,
+  "pilot_latest_pointers_unchanged": true,
+  "analytic_acreage_checks": "Passed for every flood band, drought threshold, heat date, hail event/size band; known fixture dimensions used as independent ground truth.",
+  "risk_aoi_mismatch_rejected": true,
+  "notes": [
+    "Actual Agent 1 preparation, Agent 2 exposure, all Agent 3 hazard indicators, and Agent 4 valuation executed sequentially.",
+    "Agent 1 approved depth conversion and exact local-report MESH matches; Agent 2 computed exposure for all hazards from those canonical rasters.",
+    "Expected benchmark = 50 BU/acre x $10/BU = $500/acre; all positive hazard valuation rows reconciled.",
+    "MESH source fixtures emulate GRIB metadata on TIFF rasters; live GRIB codec and live API not validated by this synthetic run."
+  ]
+}

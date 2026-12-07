@@ -1,0 +1,191 @@
+{
+  "agent": "data_prep",
+  "execution": "Sequential; no downstream agents executed",
+  "tool_sha256": "fe2538c25a4028d571b0ab3f488d484696ba6462449f1215e881e702a7103145",
+  "package_versions": {
+    "rasterio": "1.5.1",
+    "geopandas": "1.1.4",
+    "pyogrio": "0.13.0",
+    "xarray": "2026.9.0",
+    "rioxarray": "0.23.0"
+  },
+  "crop_year": 2025,
+  "config": {
+    "crop_year": 2025,
+    "input_root": "../../Data",
+    "aoi": "AreaofInterest/area_of_interest.shp",
+    "analysis_crs": "EPSG:5070",
+    "hail_reports": {
+      "patterns": [
+        "Storms*.csv",
+        "lsr*.csv"
+      ],
+      "timezone": "UTC"
+    },
+    "output_root": "../../outputs/multihazard",
+    "execution_order": [
+      "data_prep",
+      "exposure",
+      "vulnerability",
+      "risk",
+      "validation"
+    ],
+    "datasets": [
+      {
+        "id": "vulnerability_flood_depth",
+        "kind": "raster",
+        "pattern": "IAID36_N50_W100_RP100_depth.tif",
+        "date_label": "RP100 filename label; scenario/baseline not independently verified",
+        "review": "New vulnerability depth candidate: source URL, depth units and NoData/dry-cell meaning require confirmation; do not infer observed 2025 flooding."
+      },
+      {
+        "id": "crops",
+        "kind": "raster",
+        "pattern": "2025_10m_cdls/2025_10m_cdls.tif",
+        "date_label": "2025 crop year",
+        "units_label": "categorical crop codes",
+        "metadata": "2025_10m_cdls/metadata_CDL25_ISO_19115-3.xml"
+      },
+      {
+        "id": "flood_depth",
+        "kind": "raster",
+        "pattern": "Flood Depth 2025/*.jp2",
+        "date_label": "modeled scenario, not observed 2025 flooding",
+        "review": "Depth units, background values and scenario definitions require source documentation."
+      },
+      {
+        "id": "fema",
+        "kind": "vector",
+        "pattern": "IAFloodLayer/*.gdb",
+        "layer": "S_FLD_HAZ_AR",
+        "date_label": "NFHL snapshot filename dated 2026-09-27",
+        "review": "2026 mapping applied to 2025 crops; document temporal limitation."
+      },
+      {
+        "id": "counties",
+        "kind": "vector",
+        "pattern": "US_County_Boundaries.geojson",
+        "review": "Boundary vintage not verified; context only."
+      },
+      {
+        "id": "heat",
+        "kind": "netcdf",
+        "pattern": "ncdd-2025*-grd-scaled.nc",
+        "review": "June-August coverage only; confirm the intended heat analysis period."
+      },
+      {
+        "id": "drought",
+        "kind": "vector",
+        "pattern": "2025_USDM/USDM_2025*/*.shp",
+        "date_label": "weekly release date from parent folder; not a daily observation"
+      },
+      {
+        "id": "hail",
+        "kind": "raster",
+        "pattern": "MRMS*/*.grib2",
+        "review": "Resolve negative/background codes before exposure; March crop presence is a later vulnerability question."
+      },
+      {
+        "id": "storms",
+        "kind": "points",
+        "pattern": "StormsInIA2025.csv",
+        "review": "Report coordinates interpreted as longitude/latitude; datum and MAG units require export documentation."
+      },
+      {
+        "id": "spei",
+        "kind": "raster",
+        "pattern": "NCLIMGRID_DAILY-speih-90d.tif",
+        "review": "Observation date and index definition require source documentation."
+      }
+    ]
+  },
+  "aoi": {
+    "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\AreaofInterest\\area_of_interest.shp",
+    "crs": "EPSG:4326",
+    "geometry_sha256": "68d67acc9646098af05cc06ea1a688a58dceafb2d8a4755742ade631dc6b27e1",
+    "selection": {
+      "layer": null,
+      "field": null,
+      "value": null
+    },
+    "repaired_geometries": 0,
+    "geodesic_area_km2": 60.36220807079315,
+    "analysis_crs": "EPSG:5070",
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261121T181643Z_303b33\\aoi.gpkg"
+  },
+  "methods": {
+    "raster": "Native grids; all_touched=True; edge footprints require later exact AOI trimming",
+    "vector": "Source CRS recorded; EPSG:5070 exact geometry intersection; invalid geometry repaired",
+    "readiness": "Preparation checks only, not independent validation"
+  },
+  "records": [
+    {
+      "dataset": "vulnerability_flood_depth",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\IAID36_N50_W100_RP100_depth.tif",
+      "issues": [
+        "New vulnerability depth candidate: source URL, depth units and NoData/dry-cell meaning require confirmation; do not infer observed 2025 flooding.",
+        "Band 1: missing/nonfinite cells in AOI",
+        "Value units absent from raster metadata"
+      ],
+      "date_label": "RP100 filename label; scenario/baseline not independently verified",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "file_bytes": 24682655,
+      "source_date_tokens": [],
+      "crs": "EPSG:4326",
+      "crs_axis_units": [
+        "degree",
+        "degree"
+      ],
+      "resolution": [
+        0.0008333333356347339,
+        0.0008333333333325754
+      ],
+      "source_nodata": -9999.0,
+      "source_bounds": [
+        -100.00708234446296,
+        40.00456666667576,
+        -90.00791565018179,
+        50.00373333333333
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 9604,
+          "source_mask_valid_cells": 2,
+          "source_missing_or_nonfinite_inside_aoi": 9602,
+          "outside_aoi_cells": 0,
+          "negative_values": 0,
+          "zero_values": 0,
+          "minimum": 1.0,
+          "maximum": 1.0
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261121T181643Z_303b33\\vulnerability_flood_depth\\000_IAID36_N50_W100_RP100_depth.tif",
+      "status": "needs_review"
+    }
+  ],
+  "status": "partial",
+  "partial_selection": [
+    "vulnerability_flood_depth"
+  ],
+  "dataset_summaries": {},
+  "next_stage_authorized": false,
+  "completed_at_utc": "2026-11-21T18:16:43.532389+00:00"
+}

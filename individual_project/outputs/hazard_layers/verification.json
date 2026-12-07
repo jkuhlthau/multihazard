@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "checks": [
+    "Exact AOI/SFHA footprint intersection; dissolved hazards; overlap <= crop area",
+    "Complete county partition reconciles; all positive-overlap crop classes retained",
+    "Native crop grid 10 m EPSG:5070 with all-touched mask; exact polygon trimming",
+    "LANID native 30 m classes; unresolved zero/NoData preserved; irrigation areas reconcile",
+    "Fresh county Quick Stats lookup evidence; exact local matching; unavailable lookups distinguished from no records",
+    "JSON strict nulls; CSV/JSON acreage agrees; every JSON record and summary appears in Markdown",
+    "Re-read GPKGs valid EPSG:5070 geometry within AOI"
+  ],
+  "summary": {
+    "sfha_acres": 358.44330460535895,
+    "unvalued_crop_count": 11,
+    "unvalued_sfha_acres": 358.44330460535895,
+    "exposed_gross_crop_revenue_subtotal_usd": null,
+    "subtotal_status": "Unavailable: no exposed crops have calculable revenue"
+  }
+}

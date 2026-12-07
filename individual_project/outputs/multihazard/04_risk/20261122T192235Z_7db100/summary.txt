@@ -1,0 +1,10 @@
+VALUATION BASIS: Agent 3 vulnerability-criterion acres, not all hazard-exposed acres.
+Exposed crop value — valuation year 2025
+
+Exposure rows preserved: 4242
+Rows with valued acreage: 0
+Quick Stats key available: False
+
+Dollars are exposed crop value, not economic loss.
+Totals are independent per hazard/event/threshold. Do not sum nested thresholds or repeated dates.
+See hazard_value_summary.csv for independent totals; geographic_valuations.csv contains supporting detail and must not be added to the main rows.

@@ -1,0 +1,6 @@
+hazard,period,threshold,total_crop_acres,exposed_acres,pct_total_crop_area_exposed,unmapped_acres,status
+FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,12102.83222108309,358.444322709197,2.9616565458520387,0.0,mapped_overlap_only
+flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",Depth >0 ft,12102.83222108309,220.01510615308283,1.8178811548739584,11882.817114930007,mapped_overlap_only
+drought,,,12102.83222108309,,,,blocked_or_incomplete
+heat,,,12102.83222108309,,,,blocked_or_incomplete
+hail,,,12102.83222108309,,,,blocked

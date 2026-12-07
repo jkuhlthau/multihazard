@@ -1,0 +1,65 @@
+<PAMDataset>
+  <Metadata domain="Esri"><MDI key="PyramidResamplingType">NEAREST</MDI></Metadata><PAMRasterBand band="1">
+    <Histograms>
+      <HistItem>
+        <HistMin>14193</HistMin>
+        <HistMax>20281</HistMax>
+        <BucketCount>256</BucketCount>
+        <IncludeOutOfRange>0</IncludeOutOfRange>
+        <Approximate>0</Approximate>
+        <HistCounts>7134690|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|10466045</HistCounts>
+      </HistItem>
+    </Histograms>
+    <GDALRasterAttributeTable tableType="thematic">
+      <FieldDefn index="0">
+        <Name>Value</Name>
+        <Type typeAsString="Integer">0</Type>
+        <Usage usageAsString="MinMax">5</Usage>
+      </FieldDefn>
+      <FieldDefn index="1">
+        <Name>Count</Name>
+        <Type typeAsString="Real">1</Type>
+        <Usage usageAsString="PixelCount">1</Usage>
+      </FieldDefn>
+      <Row index="0">
+        <F>14193</F>
+        <F>797905</F>
+      </Row>
+      <Row index="1">
+        <F>14194</F>
+        <F>1709769</F>
+      </Row>
+      <Row index="2">
+        <F>14195</F>
+        <F>430757</F>
+      </Row>
+      <Row index="3">
+        <F>14196</F>
+        <F>2221902</F>
+      </Row>
+      <Row index="4">
+        <F>14197</F>
+        <F>1838881</F>
+      </Row>
+      <Row index="5">
+        <F>14202</F>
+        <F>135476</F>
+      </Row>
+      <Row index="6">
+        <F>20280</F>
+        <F>10466045</F>
+      </Row>
+      <Row index="7">
+        <F>20281</F>
+        <F>1739633</F>
+      </Row>
+    </GDALRasterAttributeTable>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">14193</MDI>
+      <MDI key="STATISTICS_MAXIMUM">20281</MDI>
+      <MDI key="STATISTICS_MEAN">18035.507723533</MDI>
+      <MDI key="STATISTICS_STDDEV">2935.8855394338</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">8.598</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

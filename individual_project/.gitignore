@@ -1,0 +1,19 @@
+# Upload excludes national/oversized datasets; see UPLOAD_MANIFEST.csv.
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+*.lock
+*.lck
+*-wal
+*-shm
+.env
+Insurance/
+insurance/
+GGS662*
+GGS_662*
+GGS 662*
+Space Weather*
+manuscript_example.*
+
+node_modules/

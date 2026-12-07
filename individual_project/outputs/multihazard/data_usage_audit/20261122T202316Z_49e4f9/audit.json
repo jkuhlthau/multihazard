@@ -1,0 +1,56 @@
+{
+  "scope": "Current MultiHazard configs and explicitly selected saved-run lineage, versus other real MultiHazard runs. Synthetic examples excluded.",
+  "created_at_utc": "2026-11-22T20:23:17.575387+00:00",
+  "data_root": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data",
+  "file_count": 3733,
+  "family_count": 16,
+  "total_bytes": 92352025211,
+  "selected_handoffs": [
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261122T202243Z_748db2\\handoff.json",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\02_exposure\\20261120T191635Z_0f4fb9\\handoff.json",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261120T183024Z_3d8897\\handoff.json",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261120T182835Z_9b13bc\\handoff.json",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261120T183738Z_62741a\\handoff.json",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261122T202211Z_ecbe6e\\handoff.json",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261122T032846Z_b4be0b\\handoff.json",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261122T023057Z_475c00\\handoff.json",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261120T191249Z_511934\\handoff.json",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261122T030744Z_5ed03e\\handoff.json",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261122T025557Z_1ec371\\handoff.json",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261121T193751Z_60b3bc\\handoff.json"
+  ],
+  "other_handoffs_inspected": 25,
+  "missing_configured_handoffs": [],
+  "archive": {
+    "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data.zip",
+    "exists": true,
+    "status": "Archive, not read by current MultiHazard runtime; not verified as duplicate.",
+    "bytes": 17476317095,
+    "entries": 3656
+  },
+  "configured_primary_match_counts": {
+    "draft_dfirm_depth": 1,
+    "crops": 1,
+    "flood_depth": 8,
+    "fema": 1,
+    "counties": 1,
+    "heat": 3,
+    "drought": 416,
+    "hail": 2,
+    "spei": 1,
+    "gnatsgo": 1
+  },
+  "economic_inputs": "NASS yield/price data are not present as downloaded source datasets in this Data inventory; live API availability was not checked by this filesystem audit.",
+  "important": [
+    "Configured does not mean used in a quantitative calculation.",
+    "Referenced by a handoff does not prove a hazard was computed.",
+    "Older selected Agent 3 handoffs predate the new Agent 1 readiness contract. New runs must regenerate Agent 1 readiness; old reports remain historical/provisional.",
+    "No files deleted, moved, normalized or hashed for duplicate detection. Companions and metadata must not be discarded based on lack of direct code references."
+  ],
+  "configs": [
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\data_prep\\config.json",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\exposure\\config.json",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\vulnerability\\config.json",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\risk\\config.json"
+  ]
+}

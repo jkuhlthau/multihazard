@@ -1,0 +1,9 @@
+hazard,crop,exposed_acres,county_geoid,crop_year,event_date,scope,source_file
+Flood,Corn,7272.840044894186,19169,2025,,1% annual-chance flood-depth scenario,Story_County_2025_Risk.csv
+Flood,Soybeans,5133.432719413702,19169,2025,,1% annual-chance flood-depth scenario,Story_County_2025_Risk.csv
+Extreme heat,Corn,8056.482590058293,19169,2025,2025-06-22,Daily maximum temperature >95 F,Story_County_2025_Risk.csv
+Extreme heat,Soybeans,6105.081197345364,19169,2025,2025-06-22,Daily maximum temperature >95 F,Story_County_2025_Risk.csv
+Drought,Corn,160889.1435177702,19169,2025,2025-02-25,Peak saved drought week; D1 footprint,Story_County_2025_Risk.csv
+Drought,Soybeans,106188.25329665485,19169,2025,2025-02-25,Peak saved drought week; D1 footprint,Story_County_2025_Risk.csv
+Hail,Corn,149802.65052575956,19169,2025,2025-06-20,Largest mapped corn/soybean hail event; all disjoint size bands,Story_County_2025_Risk.csv
+Hail,Soybeans,101351.45104719812,19169,2025,2025-06-20,Largest mapped corn/soybean hail event; all disjoint size bands,Story_County_2025_Risk.csv

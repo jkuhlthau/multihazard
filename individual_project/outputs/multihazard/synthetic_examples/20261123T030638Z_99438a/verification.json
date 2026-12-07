@@ -1,0 +1,31 @@
+{
+  "example_only": true,
+  "offline_local_csv": true,
+  "status": "passed",
+  "checks": [
+    {
+      "scenario": "multi_state",
+      "status": "passed",
+      "mock_api_requests": 4,
+      "report": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261123T030638Z_99438a\\multi_state\\04_risk\\20261123T030638Z_c53090\\exposed_crop_value.csv"
+    },
+    {
+      "scenario": "partial_price",
+      "status": "passed",
+      "mock_api_requests": 4,
+      "report": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261123T030638Z_99438a\\partial_price\\04_risk\\20261123T030638Z_d1bacb\\exposed_crop_value.csv"
+    },
+    {
+      "scenario": "single_county_fallback",
+      "status": "passed",
+      "mock_api_requests": 3,
+      "report": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261123T030638Z_99438a\\single_county_fallback\\04_risk\\20261123T030638Z_d9493c\\exposed_crop_value.csv"
+    },
+    {
+      "scenario": "missing_all_prices",
+      "status": "passed",
+      "mock_api_requests": 3,
+      "report": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261123T030638Z_99438a\\missing_all_prices\\04_risk\\20261123T030638Z_ba7364\\exposed_crop_value.csv"
+    }
+  ]
+}

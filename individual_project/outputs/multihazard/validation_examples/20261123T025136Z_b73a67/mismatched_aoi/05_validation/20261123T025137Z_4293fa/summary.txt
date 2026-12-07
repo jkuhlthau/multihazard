@@ -1,0 +1,24 @@
+AGENT 5 VALIDATION: FAIL
+Example only: True
+AOI: C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_pipeline\20261122T202248Z_7f7fc5\inputs\small.gpkg
+Risk run: 20261123T025137Z_8daa5c
+
+FAIL | risk_aoi_matches_configuration | Actual geometry comparison, not AOI name
+FAIL | exposure_aoi_matches_configuration | Actual geometry comparison, not AOI name
+PASS | risk_to_exposure_hash | Explicit Agent 4 lineage and content hash
+FAIL | preparation_aoi_matches_configuration | Actual geometry comparison, not AOI name
+PASS | exposure_to_preparation_hash | Explicit Agent 2 lineage
+FAIL | crop_geometries_inside_aoi | Known crop footprints must stay in configured AOI
+PASS | exposure_percentage_denominators | Checked both stated AOI crop-type and all-crop denominators
+PASS | coverage_FEMA_SFHA | Coverage checked independently by crop and period; repeated row acres are not a unique seasonal total.
+WARNING | coverage_USDM | Coverage checked independently by crop and period; repeated row acres are not a unique seasonal total.
+PASS | coverage_flood_depth | Coverage checked independently by crop and period; repeated row acres are not a unique seasonal total.
+PASS | coverage_hail | Coverage checked independently by crop and period; repeated row acres are not a unique seasonal total.
+PASS | coverage_heat | Coverage checked independently by crop and period; repeated row acres are not a unique seasonal total.
+WARNING | source_dataset_coverage_limits | Some prepared sources lack resolved quantitative coverage/readiness. Listed separately in dataset_coverage.csv; no zero-coverage inference.
+NOT CHECKED | soil_covariate_coverage | No AOI-matched soil handoff configured.
+PASS | risk_acres_reconcile_upstream | Audit retains every exposure record even when main report condenses N/A.
+PASS | geographic_benchmarks_and_value_reconciliation | Verified actual geography portions, year/product/practice/period, matching units, valued/unvalued acres and partial-total labels.
+PASS | totals_and_no_detail_double_count | Totals checked against main detail only, never added to geographic detail or repeated event/threshold groups.
+PASS | internal_gis_spot_recalculation | Same software/source lineage; not independent GIS evidence.
+NOT CHECKED | independent_gis_spot_check | No matching independent GIS export with AOI geometry, run IDs, crop/scenario identifiers, method and acreage. Older Insurance verification is not a matching independent result.

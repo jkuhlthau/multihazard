@@ -1,0 +1,21 @@
+check,status,detail
+exposure_handoff_integrity,PASS,Recorded input/output SHA256
+table_integrity,PASS,Recorded input/output SHA256
+weekly_table_integrity,PASS,Recorded input/output SHA256
+model_snapshot_integrity,PASS,Recorded input/output SHA256
+exposure_table_integrity,PASS,Recorded input/output SHA256
+inventory_artifact_handoff.json,PASS,AOI/county/crop/preparation artifact SHA256
+inventory_artifact_crop_areas.gpkg,PASS,AOI/county/crop/preparation artifact SHA256
+inventory_artifact_US_County_Boundaries.geojson,PASS,AOI/county/crop/preparation artifact SHA256
+inventory_artifact_aoi.gpkg,PASS,AOI/county/crop/preparation artifact SHA256
+table_matches_handoff,PASS,Every county-year row matches the reported values
+shared_denominator_matches_original_inventory,PASS,Reconcile all crop acreages to original exposure inventory; same all-crop denominator for corn and soybeans
+weekly_table_recomputes,PASS,"Recompute exclusive agricultural acreage, no-drought versus unknown, shares and required weekly dates"
+recompute_from_exposure,PASS,Sum all agricultural crop classes with one denominator; reconcile weekly inputs
+all_requested_crops,PASS,All 22 requested crop classes retained
+unique_county_crop_year,PASS,One fraction per county/crop/year
+fractions_and_unsupported_classes,PASS,Independent exponential calculation; unknown is not zero; Sweet Corn unsupported
+user_half_week_check,PASS,Corn 0.5 weighted D1 weeks: 0.001588736620
+countywide_baseline_loss,PASS,Countywide baseline value times county-year fraction exactly once; no weekly/exposed-value multiplication
+window_and_coverage,NOT CHECKED,Incomplete weeks/coverage withhold supported fractions
+scientific_and_independent_GIS_validation,NOT CHECKED,User-supplied model selection; paper not independently retrieved; audit is internal

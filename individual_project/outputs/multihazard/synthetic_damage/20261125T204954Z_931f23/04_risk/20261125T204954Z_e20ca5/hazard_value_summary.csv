@@ -1,0 +1,11 @@
+row_type,hazard,event_or_scenario,intensity_band_or_threshold,vulnerability_type,exposed_acres,valued_acres,unvalued_acres,exposed_crop_value_usd,valuation_status,data_label
+total_separate_file,drought,SYNTHETIC event,SYNTHETIC intensity stratum,hazard_exposure,0.9884215258686613,0.9884215258686613,0,494.21076293433066,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,flood,SYNTHETIC event,SYNTHETIC intensity stratum,hazard_exposure,0.9884215258686613,0.9884215258686613,0,494.21076293433066,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,hail,SYNTHETIC event,SYNTHETIC intensity stratum,hazard_exposure,0.9884215258686613,0.9884215258686613,0,494.21076293433066,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,hail,missing,SYNTHETIC intensity stratum,hazard_exposure,0.9884215258686613,0.9884215258686613,0,494.21076293433066,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,hail,partial,SYNTHETIC intensity stratum,hazard_exposure,0.9884215258686613,0.9884215258686613,0,494.21076293433066,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,hail,unavailable,SYNTHETIC intensity stratum,hazard_exposure,,0,0,,unavailable,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,hail,wrong_units,SYNTHETIC intensity stratum,hazard_exposure,0.9884215258686613,0.9884215258686613,0,494.21076293433066,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,hail,zero,SYNTHETIC intensity stratum,hazard_exposure,0,0.0,0,,unavailable,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,heat,SYNTHETIC event,SYNTHETIC intensity stratum,hazard_exposure,0.9884215258686613,0.9884215258686613,0,494.21076293433066,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,hurricane,SYNTHETIC event,SYNTHETIC intensity stratum,hazard_exposure,0.9884215258686613,0.9884215258686613,0,494.21076293433066,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA

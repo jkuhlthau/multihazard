@@ -1,0 +1,11 @@
+{
+  "measurement_crs": "EPSG:5070",
+  "heat_definition": {
+    "tmax_threshold_f": 95,
+    "comparison": ">",
+    "duration": "individual days"
+  },
+  "limitations": [
+    "SYNTHETIC EXAMPLE ONLY"
+  ]
+}

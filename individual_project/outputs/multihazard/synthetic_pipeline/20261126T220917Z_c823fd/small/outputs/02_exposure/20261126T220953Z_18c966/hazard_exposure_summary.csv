@@ -1,0 +1,11 @@
+hazard,period,threshold,total_crop_acres,exposed_acres,pct_total_crop_area_exposed,unmapped_acres,status
+FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,29.65264577605984,29.65264577605984,100.0,0.0,mapped_overlap_only
+USDM,USDM_20250701,D0+,29.65264577605984,29.65264577605984,100.0,,mapped_overlap_only
+USDM,USDM_20250701,D1+,29.65264577605984,29.65264577605984,100.0,,mapped_overlap_only
+USDM,USDM_20250701,D2+,29.65264577605984,0.0,0.0,,mapped_overlap_only
+USDM,USDM_20250701,D3+,29.65264577605984,0.0,0.0,,mapped_overlap_only
+USDM,USDM_20250701,D4+,29.65264577605984,0.0,0.0,,mapped_overlap_only
+heat,2025-07-01,Tmax > 95 F (35 C),29.65264577605984,29.65264577605984,100.0,0.0,mapped_overlap_only
+heat,2025-07-02,Tmax > 95 F (35 C),29.65264577605984,0.0,0.0,0.0,mapped_overlap_only
+flood_depth,SYNTHETIC 1pct flood scenario,Depth >0 ft,29.65264577605984,29.65264577605984,100.0,0.0,mapped_overlap_only
+hail,2025-07-01,MESH >0 mm,29.65264577605984,29.65264577605984,100.0,0.0,mapped_overlap_only

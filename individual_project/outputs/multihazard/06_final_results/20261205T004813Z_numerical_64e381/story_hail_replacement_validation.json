@@ -1,0 +1,53 @@
+{
+  "operation": "Replace spatial hail detail rows with corrected Story County five-band results",
+  "created_at_utc": "2026-12-05T01:25:35.875871+00:00",
+  "county_geoid": "19169",
+  "source_csv": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261205T011653Z_d343dc\\hail_vulnerability.csv",
+  "source_csv_sha256": "832745532917a7c8e94b96764e768f76ddadd649151fd6b57ac1a5f7d59de2e5",
+  "source_audit_csv": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261205T011653Z_d343dc\\hail_vulnerability_audit.csv",
+  "source_audit_sha256": "69de091caf4302be60e9ffa72548c798f80508ac8eaee07395fc7f99dc52a789",
+  "source_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261205T011653Z_d343dc\\handoff.json",
+  "source_handoff_sha256": "580f7b91c9a55b4b6ec8243ec11a639941b7436796cb56e96ec9b2ce68a8a582",
+  "original_table_backup": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T004813Z_numerical_64e381\\final_results.before_story_hail_5bands.csv",
+  "original_table_sha256": "33c68f286e89fbdb837841af563745ee6880421a0c8add15c7ea1bf2789e0ccd",
+  "updated_table_sha256": "9d8970b5873ffd9a5d8b29d89efea39a09d7f4184600c7317a731b735802ce26",
+  "removed_spatial_hail_rows": 135,
+  "inserted_spatial_hail_rows": 505,
+  "preserved_rows": 596,
+  "preserved_non_hail_rows": 574,
+  "preserved_county_year_hail_rows": 22,
+  "final_row_count": 1101,
+  "events": [
+    "2025-03-14",
+    "2025-03-19",
+    "2025-04-23",
+    "2025-05-19",
+    "2025-06-20"
+  ],
+  "bands": [
+    ">0 to <0.5 in",
+    "0.5 to <1 in",
+    "1 to <1.5 in",
+    "1.5 to <2 in",
+    ">=2 in"
+  ],
+  "valuation": "Recalculated corrected exposed acres times unchanged matching crop/year yield and price benchmarks from original final results; missing benchmarks remain blank.",
+  "loss_scope": "No county-year hail fraction applied to spatial rows. Existing annual hail model rows and all non-hail results are unchanged.",
+  "validation_status": "PASS",
+  "checks": [
+    "Same Story County GEOID and AOI geometry",
+    "Unique crop/event/band keys and exact source matching",
+    "Five bands per included crop/event",
+    "Band totals match parent exposure",
+    "Known coverage plus unknown coverage equals crop acreage",
+    "Exposure percentages verified",
+    "Compatible yield and price units",
+    "All non-replaced rows retain every original field value",
+    "Spatial loss remains blank without compatible spatial damage fractions"
+  ],
+  "spatial_valuation_status_counts": {
+    "valued": 290,
+    "benchmark_unavailable": 215
+  },
+  "upstream_validation_note": "Existing validation_handoff validates the original upstream numerical run. This audit validates only the final CSV hail replacement; overall INCOMPLETE status is retained."
+}

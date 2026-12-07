@@ -1,0 +1,1165 @@
+{
+  "agent": "exposure",
+  "status": "partial",
+  "input_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\wide\\outputs\\01_data_prep\\20261122T194024Z_da5491\\handoff.json",
+  "input_handoff_sha256": "9c44ab622cb034c2ca933eded7c952f6dc32b9f231d423a4ce97db703d10e54c",
+  "created_at_utc": "2026-11-22T19:40:26.336607+00:00",
+  "aoi": {
+    "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\inputs\\wide.gpkg",
+    "crs": "EPSG:5070",
+    "geometry_sha256": "0febce43a1624816c78bf6c98d8ecc079fe736c20adb2cf9d769b622ac5f8095",
+    "selection": {
+      "layer": null,
+      "field": null,
+      "value": null
+    },
+    "repaired_geometries": 0,
+    "geodesic_area_km2": 0.24000000018258394,
+    "analysis_crs": "EPSG:5070",
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\wide\\outputs\\01_data_prep\\20261122T194024Z_da5491\\aoi.gpkg"
+  },
+  "measurement_crs": "EPSG:5070",
+  "m2_per_acre": 4046.8564224,
+  "crop_selection": {
+    "metadata": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\inputs\\metadata.xml",
+    "selected_codes": [
+      5,
+      24
+    ],
+    "excluded": "Background, fallow/idle, pasture, water, developed and other non-crop classes",
+    "mask_rule": "Source crop mask retained; native pixel footprints trimmed exactly to AOI"
+  },
+  "config": {
+    "measurement_crs": "EPSG:5070",
+    "heat_definition": {
+      "tmax_threshold_f": 95,
+      "comparison": ">",
+      "duration": "individual days"
+    },
+    "limitations": [
+      "SYNTHETIC EXAMPLE ONLY"
+    ]
+  },
+  "stages": {
+    "fema": {
+      "status": "computed_with_limitations",
+      "note": "Unmapped acreage is unknown; mapped SFHA is not an observed flood."
+    },
+    "drought": {
+      "status": "computed_with_limitations",
+      "weekly_releases": 1,
+      "note": "Cumulative category overlap only; D0 is abnormally dry. Do not sum thresholds or weekly acreage. Source mapping completeness is not established by empty clips."
+    },
+    "heat": {
+      "status": "computed_with_limitations",
+      "definition": {
+        "tmax_threshold_f": 95,
+        "comparison": ">",
+        "duration": "individual days"
+      },
+      "threshold_c": 35.0,
+      "days": 2,
+      "first_date": "2025-07-01",
+      "last_date": "2025-07-02",
+      "note": "Native grid footprints; no downscaling. Daily crop-location overlap, not field-scale temperature or crop damage. Only supplied dates analyzed; daily acreage must not be summed as unique land area."
+    },
+    "flood_depth": {
+      "status": "blocked",
+      "reason": "Depth units, background/scenario definitions and exposure measure unresolved; calculation not enabled.",
+      "exposed_acres": null
+    },
+    "hail": {
+      "status": "blocked",
+      "reason": "Requires AOI-specific local-report discovery, verified event MESH and resolved background/threshold definitions; calculation not enabled.",
+      "exposed_acres": null
+    }
+  },
+  "limitations": [
+    "SYNTHETIC EXAMPLE ONLY"
+  ],
+  "source_provenance": [
+    {
+      "dataset": "crops",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\inputs\\crops.tif",
+      "issues": [],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 382,
+      "metadata_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\inputs\\metadata.xml",
+      "metadata_checks": {
+        "mentions_crop_year": true,
+        "mentions_EPSG_5070": false
+      },
+      "source_date_tokens": [],
+      "crs": "EPSG:5070",
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "resolution": [
+        100.0,
+        100.0
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        -343106.175954501,
+        1782131.944307074,
+        -342506.175954501,
+        1782531.944307074
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 24,
+          "source_mask_valid_cells": 24,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 0,
+          "negative_values": 0,
+          "zero_values": 0,
+          "minimum": 5.0,
+          "maximum": 24.0
+        }
+      ],
+      "crop_code_pixel_counts": {
+        "5": 12,
+        "24": 12
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\wide\\outputs\\01_data_prep\\20261122T194024Z_da5491\\crops\\000_crops.tif",
+      "status": "prepared"
+    },
+    {
+      "dataset": "draft_dfirm_depth",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\inputs\\depth.tif",
+      "issues": [
+        "Value units absent from raster metadata",
+        "Physical unit documented at product level; exact-file encoding, zero/NoData and vintage still require review. No numerical conversion performed."
+      ],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "depth_unit_metadata": {
+        "units": "ft",
+        "basis": "SYNTHETIC fixture depths in feet; known identity encoding",
+        "encoding_status": "SYNTHETIC identity scale verified",
+        "source_url": "SYNTHETIC EXAMPLE ONLY"
+      },
+      "source_citation": null,
+      "file_bytes": 454,
+      "source_date_tokens": [],
+      "crs": "EPSG:5070",
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "resolution": [
+        100.0,
+        100.0
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        -343106.175954501,
+        1782131.944307074,
+        -342506.175954501,
+        1782531.944307074
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 24,
+          "source_mask_valid_cells": 24,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 0,
+          "negative_values": 0,
+          "zero_values": 4,
+          "minimum": 0.0,
+          "maximum": 7.0
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\wide\\outputs\\01_data_prep\\20261122T194024Z_da5491\\draft_dfirm_depth\\000_depth.tif",
+      "prepared_units": [
+        "ft"
+      ],
+      "status": "needs_review"
+    },
+    {
+      "dataset": "fema",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\inputs\\fema.gpkg",
+      "issues": [],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 98304,
+      "source_date_tokens": [],
+      "crs": "EPSG:5070",
+      "source_feature_count": 1,
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "source_extent_covers_aoi": true,
+      "bbox_feature_count": 1,
+      "source_bounds": [
+        -343106.175954501,
+        1782131.944307074,
+        -342506.175954501,
+        1782531.944307074
+      ],
+      "null_or_empty_geometry_count": 0,
+      "invalid_geometry_count": 0,
+      "attribute_missing_counts": {
+        "SFHA_TF": 0
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\wide\\outputs\\01_data_prep\\20261122T194024Z_da5491\\fema\\000_fema.gpkg",
+      "clipped_features": 1,
+      "prepared_crs": "EPSG:5070",
+      "coverage_interpretation": "Feature intersections only; empty clip is not proof of complete mapping or absence of hazard.",
+      "status": "prepared"
+    },
+    {
+      "dataset": "counties",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\inputs\\counties.gpkg",
+      "issues": [],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 98304,
+      "source_date_tokens": [],
+      "crs": "EPSG:5070",
+      "source_feature_count": 2,
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "source_extent_covers_aoi": true,
+      "bbox_feature_count": 2,
+      "source_bounds": [
+        -343106.175954501,
+        1782131.944307074,
+        -342506.175954501,
+        1782531.944307074
+      ],
+      "null_or_empty_geometry_count": 0,
+      "invalid_geometry_count": 0,
+      "attribute_missing_counts": {
+        "STATEFP": 0,
+        "COUNTYFP": 0
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\wide\\outputs\\01_data_prep\\20261122T194024Z_da5491\\counties\\000_counties.gpkg",
+      "clipped_features": 2,
+      "prepared_crs": "EPSG:5070",
+      "coverage_interpretation": "Feature intersections only; empty clip is not proof of complete mapping or absence of hazard.",
+      "status": "prepared"
+    },
+    {
+      "dataset": "heat",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\inputs\\heat.nc",
+      "issues": [],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 13847,
+      "source_date_tokens": [],
+      "crs": "EPSG:4326 (latitude/longitude coordinate units)",
+      "resolution_degrees": [
+        0.0049999999999954525,
+        0.005000000000002558
+      ],
+      "source_extent_covers_aoi": true,
+      "dates": {
+        "start": "2025-07-01 00:00:00",
+        "end": "2025-07-02 00:00:00",
+        "days": 2,
+        "duplicates": 0,
+        "missing_daily_dates": 0
+      },
+      "variables": {
+        "tmax": {
+          "units": "degree_Celsius",
+          "source_fill_value": null,
+          "source_fill_value_representation": "nan",
+          "missing_or_nonfinite_in_selected_cells": 0
+        },
+        "tmin": {
+          "units": "degree_Celsius",
+          "source_fill_value": null,
+          "source_fill_value_representation": "nan",
+          "missing_or_nonfinite_in_selected_cells": 0
+        },
+        "tavg": {
+          "units": "degree_Celsius",
+          "source_fill_value": null,
+          "source_fill_value_representation": "nan",
+          "missing_or_nonfinite_in_selected_cells": 0
+        },
+        "prcp": {
+          "units": "millimeter",
+          "source_fill_value": null,
+          "source_fill_value_representation": "nan",
+          "missing_or_nonfinite_in_selected_cells": 0
+        }
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\wide\\outputs\\01_data_prep\\20261122T194024Z_da5491\\heat\\000_heat.nc",
+      "status": "prepared"
+    },
+    {
+      "dataset": "drought",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\inputs\\USDM_20250701\\Drought_Areas_US_D0.shp",
+      "issues": [],
+      "date_label": "USDM_20250701",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 100,
+      "source_date_tokens": [],
+      "crs": "EPSG:5070",
+      "source_feature_count": 0,
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "source_extent_covers_aoi": false,
+      "bbox_feature_count": 0,
+      "source_bounds": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_or_empty_geometry_count": 0,
+      "invalid_geometry_count": 0,
+      "attribute_missing_counts": {
+        "DM": 0
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\wide\\outputs\\01_data_prep\\20261122T194024Z_da5491\\drought\\000_Drought_Areas_US_D0.gpkg",
+      "clipped_features": 0,
+      "prepared_crs": "EPSG:5070",
+      "coverage_interpretation": "Feature intersections only; empty clip is not proof of complete mapping or absence of hazard.",
+      "status": "prepared"
+    },
+    {
+      "dataset": "drought",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\inputs\\USDM_20250701\\Drought_Areas_US_D1.shp",
+      "issues": [],
+      "date_label": "USDM_20250701",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 236,
+      "source_date_tokens": [],
+      "crs": "EPSG:5070",
+      "source_feature_count": 1,
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "source_extent_covers_aoi": true,
+      "bbox_feature_count": 1,
+      "source_bounds": [
+        -343106.175954501,
+        1782131.944307074,
+        -342506.175954501,
+        1782531.944307074
+      ],
+      "null_or_empty_geometry_count": 0,
+      "invalid_geometry_count": 0,
+      "attribute_missing_counts": {
+        "DM": 0
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\wide\\outputs\\01_data_prep\\20261122T194024Z_da5491\\drought\\001_Drought_Areas_US_D1.gpkg",
+      "clipped_features": 1,
+      "prepared_crs": "EPSG:5070",
+      "coverage_interpretation": "Feature intersections only; empty clip is not proof of complete mapping or absence of hazard.",
+      "status": "prepared"
+    },
+    {
+      "dataset": "drought",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\inputs\\USDM_20250701\\Drought_Areas_US_D2.shp",
+      "issues": [],
+      "date_label": "USDM_20250701",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 100,
+      "source_date_tokens": [],
+      "crs": "EPSG:5070",
+      "source_feature_count": 0,
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "source_extent_covers_aoi": false,
+      "bbox_feature_count": 0,
+      "source_bounds": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_or_empty_geometry_count": 0,
+      "invalid_geometry_count": 0,
+      "attribute_missing_counts": {
+        "DM": 0
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\wide\\outputs\\01_data_prep\\20261122T194024Z_da5491\\drought\\002_Drought_Areas_US_D2.gpkg",
+      "clipped_features": 0,
+      "prepared_crs": "EPSG:5070",
+      "coverage_interpretation": "Feature intersections only; empty clip is not proof of complete mapping or absence of hazard.",
+      "status": "prepared"
+    },
+    {
+      "dataset": "drought",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\inputs\\USDM_20250701\\Drought_Areas_US_D3.shp",
+      "issues": [],
+      "date_label": "USDM_20250701",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 100,
+      "source_date_tokens": [],
+      "crs": "EPSG:5070",
+      "source_feature_count": 0,
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "source_extent_covers_aoi": false,
+      "bbox_feature_count": 0,
+      "source_bounds": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_or_empty_geometry_count": 0,
+      "invalid_geometry_count": 0,
+      "attribute_missing_counts": {
+        "DM": 0
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\wide\\outputs\\01_data_prep\\20261122T194024Z_da5491\\drought\\003_Drought_Areas_US_D3.gpkg",
+      "clipped_features": 0,
+      "prepared_crs": "EPSG:5070",
+      "coverage_interpretation": "Feature intersections only; empty clip is not proof of complete mapping or absence of hazard.",
+      "status": "prepared"
+    },
+    {
+      "dataset": "drought",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\inputs\\USDM_20250701\\Drought_Areas_US_D4.shp",
+      "issues": [],
+      "date_label": "USDM_20250701",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 100,
+      "source_date_tokens": [],
+      "crs": "EPSG:5070",
+      "source_feature_count": 0,
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "source_extent_covers_aoi": false,
+      "bbox_feature_count": 0,
+      "source_bounds": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_or_empty_geometry_count": 0,
+      "invalid_geometry_count": 0,
+      "attribute_missing_counts": {
+        "DM": 0
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\wide\\outputs\\01_data_prep\\20261122T194024Z_da5491\\drought\\004_Drought_Areas_US_D4.gpkg",
+      "clipped_features": 0,
+      "prepared_crs": "EPSG:5070",
+      "coverage_interpretation": "Feature intersections only; empty clip is not proof of complete mapping or absence of hazard.",
+      "status": "prepared"
+    },
+    {
+      "dataset": "hail",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\inputs\\MRMS_MESH_Max_1440min_00.50_20250702-000000.grib2",
+      "issues": [],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 1017,
+      "source_date_tokens": [
+        "20250702"
+      ],
+      "crs": "EPSG:5070",
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "resolution": [
+        100.0,
+        100.0
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        -343106.175954501,
+        1782131.944307074,
+        -342506.175954501,
+        1782531.944307074
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {
+          "GRIB_ELEMENT": "MESHMax1440min",
+          "GRIB_UNIT": "[mm]",
+          "GRIB_VALID_TIME": "1751414400"
+        }
+      ],
+      "dates": {
+        "valid_time_utc": "2025-07-02T00:00:00+00:00",
+        "evidence": "GRIB_VALID_TIME",
+        "window_start_utc": "2025-07-01T00:00:00+00:00"
+      },
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 24,
+          "source_mask_valid_cells": 24,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 0,
+          "negative_values": 0,
+          "zero_values": 0,
+          "minimum": 12.699999809265137,
+          "maximum": 50.79999923706055
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\wide\\outputs\\01_data_prep\\20261122T194024Z_da5491\\hail\\000_MRMS_MESH_Max_1440min_00.50_20250702-000000.tif",
+      "status": "prepared"
+    },
+    {
+      "dataset": "hail",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\inputs\\MRMS_MESH_Max_1440min_00.50_20250704-000000.grib2",
+      "issues": [],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 1017,
+      "source_date_tokens": [
+        "20250704"
+      ],
+      "crs": "EPSG:5070",
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "resolution": [
+        100.0,
+        100.0
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        -343106.175954501,
+        1782131.944307074,
+        -342506.175954501,
+        1782531.944307074
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {
+          "GRIB_ELEMENT": "MESHMax1440min",
+          "GRIB_UNIT": "[mm]",
+          "GRIB_VALID_TIME": "1751587200"
+        }
+      ],
+      "dates": {
+        "valid_time_utc": "2025-07-04T00:00:00+00:00",
+        "evidence": "GRIB_VALID_TIME",
+        "window_start_utc": "2025-07-03T00:00:00+00:00"
+      },
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 24,
+          "source_mask_valid_cells": 24,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 0,
+          "negative_values": 0,
+          "zero_values": 0,
+          "minimum": 12.699999809265137,
+          "maximum": 50.79999923706055
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194023Z_ef46b1\\wide\\outputs\\01_data_prep\\20261122T194024Z_da5491\\hail\\001_MRMS_MESH_Max_1440min_00.50_20250704-000000.tif",
+      "status": "prepared"
+    }
+  ],
+  "retrieval_note": "Local prepared data reused; no downloads. Exact retrieval URLs/times are only available where recorded in input provenance.",
+  "exposure_rows": [
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "crop_area_m2": 120000.0,
+      "crop_acres": 29.65264577605984,
+      "exposed_m2": 120000.0,
+      "exposed_acres": 29.65264577605984,
+      "exposed_pct": 100.0,
+      "mapped_coverage_m2": 120000.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\fema.gpkg\"]",
+      "pct_crop_type_exposed": 100.0,
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 50.0,
+      "unmapped_m2": 0
+    },
+    {
+      "crop_code": 24,
+      "crop_name": "Winter Wheat",
+      "crop_year": 2025,
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "crop_area_m2": 120000.0,
+      "crop_acres": 29.65264577605984,
+      "exposed_m2": 120000.0,
+      "exposed_acres": 29.65264577605984,
+      "exposed_pct": 100.0,
+      "mapped_coverage_m2": 120000.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\fema.gpkg\"]",
+      "pct_crop_type_exposed": 100.0,
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 50.0,
+      "unmapped_m2": 0
+    },
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "hazard": "USDM",
+      "period": "USDM_20250701",
+      "threshold": "D0+",
+      "crop_area_m2": 120000.0,
+      "crop_acres": 29.65264577605984,
+      "exposed_m2": 120000.0,
+      "exposed_acres": 29.65264577605984,
+      "exposed_pct": 100.0,
+      "mapped_coverage_m2": null,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D0.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D1.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D2.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D3.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D4.shp\"]",
+      "pct_crop_type_exposed": 100.0,
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 50.0,
+      "unmapped_m2": null
+    },
+    {
+      "crop_code": 24,
+      "crop_name": "Winter Wheat",
+      "crop_year": 2025,
+      "hazard": "USDM",
+      "period": "USDM_20250701",
+      "threshold": "D0+",
+      "crop_area_m2": 120000.0,
+      "crop_acres": 29.65264577605984,
+      "exposed_m2": 120000.0,
+      "exposed_acres": 29.65264577605984,
+      "exposed_pct": 100.0,
+      "mapped_coverage_m2": null,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D0.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D1.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D2.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D3.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D4.shp\"]",
+      "pct_crop_type_exposed": 100.0,
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 50.0,
+      "unmapped_m2": null
+    },
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "hazard": "USDM",
+      "period": "USDM_20250701",
+      "threshold": "D1+",
+      "crop_area_m2": 120000.0,
+      "crop_acres": 29.65264577605984,
+      "exposed_m2": 120000.0,
+      "exposed_acres": 29.65264577605984,
+      "exposed_pct": 100.0,
+      "mapped_coverage_m2": null,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D1.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D2.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D3.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D4.shp\"]",
+      "pct_crop_type_exposed": 100.0,
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 50.0,
+      "unmapped_m2": null
+    },
+    {
+      "crop_code": 24,
+      "crop_name": "Winter Wheat",
+      "crop_year": 2025,
+      "hazard": "USDM",
+      "period": "USDM_20250701",
+      "threshold": "D1+",
+      "crop_area_m2": 120000.0,
+      "crop_acres": 29.65264577605984,
+      "exposed_m2": 120000.0,
+      "exposed_acres": 29.65264577605984,
+      "exposed_pct": 100.0,
+      "mapped_coverage_m2": null,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D1.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D2.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D3.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D4.shp\"]",
+      "pct_crop_type_exposed": 100.0,
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 50.0,
+      "unmapped_m2": null
+    },
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "hazard": "USDM",
+      "period": "USDM_20250701",
+      "threshold": "D2+",
+      "crop_area_m2": 120000.0,
+      "crop_acres": 29.65264577605984,
+      "exposed_m2": 0.0,
+      "exposed_acres": 0.0,
+      "exposed_pct": 0.0,
+      "mapped_coverage_m2": null,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D2.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D3.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D4.shp\"]",
+      "pct_crop_type_exposed": 0.0,
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 0.0,
+      "unmapped_m2": null
+    },
+    {
+      "crop_code": 24,
+      "crop_name": "Winter Wheat",
+      "crop_year": 2025,
+      "hazard": "USDM",
+      "period": "USDM_20250701",
+      "threshold": "D2+",
+      "crop_area_m2": 120000.0,
+      "crop_acres": 29.65264577605984,
+      "exposed_m2": 0.0,
+      "exposed_acres": 0.0,
+      "exposed_pct": 0.0,
+      "mapped_coverage_m2": null,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D2.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D3.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D4.shp\"]",
+      "pct_crop_type_exposed": 0.0,
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 0.0,
+      "unmapped_m2": null
+    },
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "hazard": "USDM",
+      "period": "USDM_20250701",
+      "threshold": "D3+",
+      "crop_area_m2": 120000.0,
+      "crop_acres": 29.65264577605984,
+      "exposed_m2": 0.0,
+      "exposed_acres": 0.0,
+      "exposed_pct": 0.0,
+      "mapped_coverage_m2": null,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D3.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D4.shp\"]",
+      "pct_crop_type_exposed": 0.0,
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 0.0,
+      "unmapped_m2": null
+    },
+    {
+      "crop_code": 24,
+      "crop_name": "Winter Wheat",
+      "crop_year": 2025,
+      "hazard": "USDM",
+      "period": "USDM_20250701",
+      "threshold": "D3+",
+      "crop_area_m2": 120000.0,
+      "crop_acres": 29.65264577605984,
+      "exposed_m2": 0.0,
+      "exposed_acres": 0.0,
+      "exposed_pct": 0.0,
+      "mapped_coverage_m2": null,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D3.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D4.shp\"]",
+      "pct_crop_type_exposed": 0.0,
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 0.0,
+      "unmapped_m2": null
+    },
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "hazard": "USDM",
+      "period": "USDM_20250701",
+      "threshold": "D4+",
+      "crop_area_m2": 120000.0,
+      "crop_acres": 29.65264577605984,
+      "exposed_m2": 0.0,
+      "exposed_acres": 0.0,
+      "exposed_pct": 0.0,
+      "mapped_coverage_m2": null,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D4.shp\"]",
+      "pct_crop_type_exposed": 0.0,
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 0.0,
+      "unmapped_m2": null
+    },
+    {
+      "crop_code": 24,
+      "crop_name": "Winter Wheat",
+      "crop_year": 2025,
+      "hazard": "USDM",
+      "period": "USDM_20250701",
+      "threshold": "D4+",
+      "crop_area_m2": 120000.0,
+      "crop_acres": 29.65264577605984,
+      "exposed_m2": 0.0,
+      "exposed_acres": 0.0,
+      "exposed_pct": 0.0,
+      "mapped_coverage_m2": null,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D4.shp\"]",
+      "pct_crop_type_exposed": 0.0,
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 0.0,
+      "unmapped_m2": null
+    },
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "hazard": "heat",
+      "period": "2025-07-01",
+      "threshold": "Tmax > 95 F (35 C)",
+      "crop_area_m2": 120000.0,
+      "crop_acres": 29.65264577605984,
+      "exposed_m2": 120000.0,
+      "exposed_acres": 29.65264577605984,
+      "exposed_pct": 100.0,
+      "mapped_coverage_m2": 120000.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\heat.nc\"]",
+      "pct_crop_type_exposed": 100.0,
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 50.0,
+      "unmapped_m2": 0
+    },
+    {
+      "crop_code": 24,
+      "crop_name": "Winter Wheat",
+      "crop_year": 2025,
+      "hazard": "heat",
+      "period": "2025-07-01",
+      "threshold": "Tmax > 95 F (35 C)",
+      "crop_area_m2": 120000.0,
+      "crop_acres": 29.65264577605984,
+      "exposed_m2": 120000.0,
+      "exposed_acres": 29.65264577605984,
+      "exposed_pct": 100.0,
+      "mapped_coverage_m2": 120000.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\heat.nc\"]",
+      "pct_crop_type_exposed": 100.0,
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 50.0,
+      "unmapped_m2": 0
+    },
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "hazard": "heat",
+      "period": "2025-07-02",
+      "threshold": "Tmax > 95 F (35 C)",
+      "crop_area_m2": 120000.0,
+      "crop_acres": 29.65264577605984,
+      "exposed_m2": 0.0,
+      "exposed_acres": 0.0,
+      "exposed_pct": 0.0,
+      "mapped_coverage_m2": 120000.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\heat.nc\"]",
+      "pct_crop_type_exposed": 0.0,
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 0.0,
+      "unmapped_m2": 0
+    },
+    {
+      "crop_code": 24,
+      "crop_name": "Winter Wheat",
+      "crop_year": 2025,
+      "hazard": "heat",
+      "period": "2025-07-02",
+      "threshold": "Tmax > 95 F (35 C)",
+      "crop_area_m2": 120000.0,
+      "crop_acres": 29.65264577605984,
+      "exposed_m2": 0.0,
+      "exposed_acres": 0.0,
+      "exposed_pct": 0.0,
+      "mapped_coverage_m2": 120000.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\heat.nc\"]",
+      "pct_crop_type_exposed": 0.0,
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 0.0,
+      "unmapped_m2": 0
+    }
+  ],
+  "hazard_summaries": [
+    {
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "exposed_m2": 240000.0,
+      "exposed_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 100.0,
+      "mapped_coverage_m2": 240000.0,
+      "unmapped_m2": 0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\fema.gpkg\"]"
+    },
+    {
+      "hazard": "USDM",
+      "period": "USDM_20250701",
+      "threshold": "D0+",
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "exposed_m2": 240000.0,
+      "exposed_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 100.0,
+      "mapped_coverage_m2": null,
+      "unmapped_m2": null,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D0.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D1.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D2.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D3.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D4.shp\"]"
+    },
+    {
+      "hazard": "USDM",
+      "period": "USDM_20250701",
+      "threshold": "D1+",
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "exposed_m2": 240000.0,
+      "exposed_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 100.0,
+      "mapped_coverage_m2": null,
+      "unmapped_m2": null,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D1.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D2.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D3.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D4.shp\"]"
+    },
+    {
+      "hazard": "USDM",
+      "period": "USDM_20250701",
+      "threshold": "D2+",
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "exposed_m2": 0.0,
+      "exposed_acres": 0.0,
+      "pct_total_crop_area_exposed": 0.0,
+      "mapped_coverage_m2": null,
+      "unmapped_m2": null,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D2.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D3.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D4.shp\"]"
+    },
+    {
+      "hazard": "USDM",
+      "period": "USDM_20250701",
+      "threshold": "D3+",
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "exposed_m2": 0.0,
+      "exposed_acres": 0.0,
+      "pct_total_crop_area_exposed": 0.0,
+      "mapped_coverage_m2": null,
+      "unmapped_m2": null,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D3.shp\", \"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D4.shp\"]"
+    },
+    {
+      "hazard": "USDM",
+      "period": "USDM_20250701",
+      "threshold": "D4+",
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "exposed_m2": 0.0,
+      "exposed_acres": 0.0,
+      "pct_total_crop_area_exposed": 0.0,
+      "mapped_coverage_m2": null,
+      "unmapped_m2": null,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\USDM_20250701\\\\Drought_Areas_US_D4.shp\"]"
+    },
+    {
+      "hazard": "heat",
+      "period": "2025-07-01",
+      "threshold": "Tmax > 95 F (35 C)",
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "exposed_m2": 240000.0,
+      "exposed_acres": 59.30529155211968,
+      "pct_total_crop_area_exposed": 100.0,
+      "mapped_coverage_m2": 240000.0,
+      "unmapped_m2": 0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\heat.nc\"]"
+    },
+    {
+      "hazard": "heat",
+      "period": "2025-07-02",
+      "threshold": "Tmax > 95 F (35 C)",
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "exposed_m2": 0.0,
+      "exposed_acres": 0.0,
+      "pct_total_crop_area_exposed": 0.0,
+      "mapped_coverage_m2": 240000.0,
+      "unmapped_m2": 0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194023Z_ef46b1\\\\inputs\\\\heat.nc\"]"
+    },
+    {
+      "hazard": "flood_depth",
+      "period": null,
+      "threshold": null,
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "exposed_m2": null,
+      "exposed_acres": null,
+      "pct_total_crop_area_exposed": null,
+      "mapped_coverage_m2": null,
+      "unmapped_m2": null,
+      "status": "blocked",
+      "source_reference": "Depth units, background/scenario definitions and exposure measure unresolved; calculation not enabled."
+    },
+    {
+      "hazard": "hail",
+      "period": null,
+      "threshold": null,
+      "total_crop_area_m2": 240000.0,
+      "total_crop_acres": 59.30529155211968,
+      "exposed_m2": null,
+      "exposed_acres": null,
+      "pct_total_crop_area_exposed": null,
+      "mapped_coverage_m2": null,
+      "unmapped_m2": null,
+      "status": "blocked",
+      "source_reference": "Requires AOI-specific local-report discovery, verified event MESH and resolved background/threshold definitions; calculation not enabled."
+    }
+  ],
+  "percentage_definitions": {
+    "pct_total_crop_area_exposed": "100 * crop area inside this hazard / total mapped crop area in AOI",
+    "pct_crop_type_exposed": "100 * this crop type inside hazard / total area of that crop type",
+    "exposed_pct": "Legacy alias for pct_crop_type_exposed"
+  },
+  "next_agent_started": false
+}

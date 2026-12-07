@@ -1,0 +1,748 @@
+{
+  "agent": "validation",
+  "report": "simulated_loss_audit",
+  "status": "INCOMPLETE",
+  "synthetic_data": true,
+  "assessment_status": "simulated",
+  "risk_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T204954Z_931f23\\04_risk\\20261125T204954Z_71e4ef\\handoff.json",
+  "risk_run_id": "20261125T204954Z_71e4ef",
+  "risk_handoff_sha256": "73571b9bae3989486bd60946be6e503196a1a47058c7e80e6b9c5facce394f98",
+  "data_label": "SIMULATED - NOT SCIENTIFICALLY VALIDATED - NO INSURANCE RECOMMENDATIONS",
+  "checks": [
+    {
+      "check": "risk_to_vulnerability_hash",
+      "status": "PASS",
+      "detail": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T204954Z_931f23\\03_vulnerability\\20261125T204954Z_641b1e\\handoff.json"
+    },
+    {
+      "check": "risk_to_value_hash",
+      "status": "PASS",
+      "detail": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T204954Z_931f23\\04_risk\\20261125T204954Z_e20ca5\\handoff.json"
+    },
+    {
+      "check": "risk_to_exposure_hash",
+      "status": "PASS",
+      "detail": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T204954Z_931f23\\02_exposure\\fixture\\handoff.json"
+    },
+    {
+      "check": "agent_contracts",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "shared_exposure_lineage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "exposure_aoi",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "vulnerability_aoi",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "valuation_aoi",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "risk_aoi",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "curve_library_hash",
+      "status": "PASS",
+      "detail": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\vulnerability\\curve_library.json"
+    },
+    {
+      "check": "library_snapshot",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "intensity_input_hash",
+      "status": "PASS",
+      "detail": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T204954Z_931f23\\inputs\\intensity.json"
+    },
+    {
+      "check": "all_input_strata_have_exposure",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "assessments_hash",
+      "status": "PASS",
+      "detail": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T204954Z_931f23\\03_vulnerability\\20261125T204954Z_641b1e\\intensity_assessments.json"
+    },
+    {
+      "check": "stratum_count",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_0_original_measurement",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_0_severity_and_square",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_0_status",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_1_original_measurement",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_1_severity_and_square",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_1_status",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_2_original_measurement",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_2_severity_and_square",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_2_status",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_3_original_measurement",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_3_severity_and_square",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_3_status",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_4_original_measurement",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_4_severity_and_square",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_4_status",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_5_original_measurement",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_5_severity_and_square",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_5_status",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_6_original_measurement",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_6_severity_and_square",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_6_status",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_7_original_measurement",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_7_severity_and_square",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "stratum_7_status",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "valuation_csv_hash",
+      "status": "PASS",
+      "detail": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T204954Z_931f23\\04_risk\\20261125T204954Z_e20ca5\\exposed_crop_value_audit.csv"
+    },
+    {
+      "check": "exposure_unique_rows",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "vulnerability_unique_rows",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "risk_unique_rows",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "valuation_unique_rows",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "row_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strata_exposure_keys",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_crop_and_exposure_preserved",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_acre_units",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_positive_stratum_area",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_area_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_damage_weighting",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_valuation_units",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_benchmark_arithmetic",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_value_and_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_loss",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_risk_intensity_handoff",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_crop_and_exposure_preserved",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_acre_units",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_positive_stratum_area",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_area_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_damage_weighting",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_valuation_units",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_benchmark_arithmetic",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_value_and_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_loss",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_risk_intensity_handoff",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_crop_and_exposure_preserved",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_acre_units",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_positive_stratum_area",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_area_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_damage_weighting",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_valuation_units",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_benchmark_arithmetic",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_value_and_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_loss",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_risk_intensity_handoff",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_crop_and_exposure_preserved",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_acre_units",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_positive_stratum_area",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_area_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_damage_weighting",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_valuation_units",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_benchmark_arithmetic",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_value_and_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_loss",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_risk_intensity_handoff",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_crop_and_exposure_preserved",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_acre_units",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_positive_stratum_area",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_area_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_damage_weighting",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_valuation_units",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_benchmark_arithmetic",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_value_and_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_loss",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_risk_intensity_handoff",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|missing|SYNTHETIC intensity stratum_crop_and_exposure_preserved",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|missing|SYNTHETIC intensity stratum_acre_units",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|missing|SYNTHETIC intensity stratum_positive_stratum_area",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|missing|SYNTHETIC intensity stratum_area_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|missing|SYNTHETIC intensity stratum_damage_weighting",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|missing|SYNTHETIC intensity stratum_valuation_units",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|missing|SYNTHETIC intensity stratum_benchmark_arithmetic",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|missing|SYNTHETIC intensity stratum_value_and_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|missing|SYNTHETIC intensity stratum_loss",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|missing|SYNTHETIC intensity stratum_risk_intensity_handoff",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|wrong_units|SYNTHETIC intensity stratum_crop_and_exposure_preserved",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|wrong_units|SYNTHETIC intensity stratum_acre_units",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|wrong_units|SYNTHETIC intensity stratum_positive_stratum_area",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|wrong_units|SYNTHETIC intensity stratum_area_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|wrong_units|SYNTHETIC intensity stratum_damage_weighting",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|wrong_units|SYNTHETIC intensity stratum_valuation_units",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|wrong_units|SYNTHETIC intensity stratum_benchmark_arithmetic",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|wrong_units|SYNTHETIC intensity stratum_value_and_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|wrong_units|SYNTHETIC intensity stratum_loss",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|wrong_units|SYNTHETIC intensity stratum_risk_intensity_handoff",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|partial|SYNTHETIC intensity stratum_crop_and_exposure_preserved",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|partial|SYNTHETIC intensity stratum_acre_units",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|partial|SYNTHETIC intensity stratum_positive_stratum_area",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|partial|SYNTHETIC intensity stratum_area_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|partial|SYNTHETIC intensity stratum_damage_weighting",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|partial|SYNTHETIC intensity stratum_valuation_units",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|partial|SYNTHETIC intensity stratum_benchmark_arithmetic",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|partial|SYNTHETIC intensity stratum_value_and_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|partial|SYNTHETIC intensity stratum_loss",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|partial|SYNTHETIC intensity stratum_risk_intensity_handoff",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|zero|SYNTHETIC intensity stratum_crop_and_exposure_preserved",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|zero|SYNTHETIC intensity stratum_acre_units",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|zero|SYNTHETIC intensity stratum_area_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|zero|SYNTHETIC intensity stratum_damage_weighting",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|zero|SYNTHETIC intensity stratum_valuation_units",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|zero|SYNTHETIC intensity stratum_benchmark_arithmetic",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|zero|SYNTHETIC intensity stratum_value_and_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|zero|SYNTHETIC intensity stratum_loss",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|zero|SYNTHETIC intensity stratum_risk_intensity_handoff",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|unavailable|SYNTHETIC intensity stratum_crop_and_exposure_preserved",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|unavailable|SYNTHETIC intensity stratum_acre_units",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|unavailable|SYNTHETIC intensity stratum_area_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|unavailable|SYNTHETIC intensity stratum_damage_weighting",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|unavailable|SYNTHETIC intensity stratum_value_and_coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|unavailable|SYNTHETIC intensity stratum_loss",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "5|2025|hail|unavailable|SYNTHETIC intensity stratum_risk_intensity_handoff",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "simulation_labels_and_no_insurance_use",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no_combined_loss",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "scientific_curve_validation",
+      "status": "NOT CHECKED",
+      "detail": "Synthetic assumptions cannot validate crop science or support insurance recommendations."
+    },
+    {
+      "check": "independent_GIS_and_source_coverage",
+      "status": "NOT CHECKED",
+      "detail": "Internal handoff/arithmetic audit only; retain Agent 1/2 coverage limitations and obtain independent spatial verification."
+    }
+  ],
+  "config": {
+    "risk_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T204954Z_931f23\\04_risk\\20261125T204954Z_71e4ef\\handoff.json",
+    "risk_run_id": "20261125T204954Z_71e4ef",
+    "aoi_geometry": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T204954Z_931f23\\inputs\\counties.gpkg"
+  }
+}

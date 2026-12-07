@@ -1,0 +1,1777 @@
+{
+  "agent": "exposure",
+  "status": "partial",
+  "input_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\handoff.json",
+  "input_handoff_sha256": "13f7526898ba7e7b9bd849460a06f84f66cb6e06ba08e8b503ae8e404868149a",
+  "created_at_utc": "2026-11-26T02:39:35.637257+00:00",
+  "aoi": {
+    "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\AreaofInterest\\area_of_interest.shp",
+    "crs": "EPSG:4326",
+    "geometry_sha256": "68d67acc9646098af05cc06ea1a688a58dceafb2d8a4755742ade631dc6b27e1",
+    "selection": {
+      "layer": null,
+      "field": null,
+      "value": null
+    },
+    "repaired_geometries": 0,
+    "geodesic_area_km2": 60.36220807079315,
+    "analysis_crs": "EPSG:5070",
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\aoi.gpkg"
+  },
+  "measurement_crs": "EPSG:5070",
+  "m2_per_acre": 4046.8564224,
+  "crop_selection": {
+    "metadata": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\metadata_CDL25_ISO_19115-3.xml",
+    "selected_codes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10,
+      11,
+      12,
+      13,
+      14,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      74,
+      75,
+      76,
+      77,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      254
+    ],
+    "excluded": "Background, fallow/idle, pasture, water, developed and other non-crop classes",
+    "mask_rule": "Source crop mask retained; native pixel footprints trimmed exactly to AOI"
+  },
+  "config": {
+    "measurement_crs": "EPSG:5070",
+    "heat_definition": {
+      "tmax_threshold_f": 95,
+      "comparison": ">",
+      "duration": "individual days",
+      "decision_source": "User: Tmax anything over 95 degrees; interpreted as Fahrenheit"
+    },
+    "limitations": [
+      "CDL footprints describe crop locations, not surveyed fields or crop presence on every event date.",
+      "FEMA mapping is the supplied 2026 snapshot applied to 2025 crop locations.",
+      "USDM cumulative thresholds and weekly exposures must not be added as unique seasonal acreage.",
+      "Results measure mapped exposure, not vulnerability or economic loss."
+    ]
+  },
+  "stages": {
+    "fema": {
+      "status": "computed_with_limitations",
+      "note": "Unmapped acreage is unknown; mapped SFHA is not an observed flood."
+    },
+    "drought": {
+      "status": "blocked_or_incomplete",
+      "reason": "No weekly USDM inputs in handoff",
+      "exposed_acres": null
+    },
+    "heat": {
+      "status": "blocked_or_incomplete",
+      "reason": "Prepared temperature inputs missing",
+      "exposed_acres": null
+    },
+    "flood_depth": {
+      "status": "blocked",
+      "reason": "Agent 1 has not approved units/encoding/event readiness",
+      "exposed_acres": null
+    },
+    "hail": {
+      "status": "blocked",
+      "reason": "Agent 1 hail event readiness required",
+      "exposed_acres": null
+    }
+  },
+  "limitations": [
+    "CDL footprints describe crop locations, not surveyed fields or crop presence on every event date.",
+    "FEMA mapping is the supplied 2026 snapshot applied to 2025 crop locations.",
+    "USDM cumulative thresholds and weekly exposures must not be added as unique seasonal acreage.",
+    "Results measure mapped exposure, not vulnerability or economic loss."
+  ],
+  "source_provenance": [
+    {
+      "dataset": "draft_dfirm_depth",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\DRAFT_DFIRM_Depth_01pct.tif",
+      "issues": [
+        "Physical depth unit documented as feet at product level; verify exact-file encoding/scaling, zero/NoData meaning and model vintage before quantitative vulnerability.",
+        "Band 1: missing/nonfinite cells in AOI",
+        "Value units absent from raster metadata",
+        "Physical unit documented at product level. Agent 1 preparation_readiness separately determines exact-file encoding/background readiness; unit annotation alone is not approval."
+      ],
+      "date_label": "Draft 1-percent scenario label; model vintage not verified; not observed 2025 flooding",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": {
+        "units": "ft",
+        "source_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+        "metadata_api_url": "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+        "documentation_retrieved_at_utc": "2026-11-21T19:35:59.233982+00:00",
+        "basis": "Iowa DNR depth product description explicitly specifies feet; TIFF origin identified by user as the Iowa viewer. Exact-file encoding not independently verified.",
+        "encoding_status": "No numerical conversion; stored scale=1 and offset=0 retained. Additional encoding/scaling verification remains open.",
+        "physical_feet_to_metres_factor": 0.3048
+      },
+      "source_citation": {
+        "local_file": "DRAFT_DFIRM_Depth_01pct.tif",
+        "user_supplied_origin_page": "https://idnr.engage.stantec.com/#/map-component",
+        "direct_download_url": null,
+        "retrieval_date": null
+      },
+      "file_bytes": 861650938,
+      "source_date_tokens": [],
+      "crs": "EPSG:3417",
+      "crs_axis_units": [
+        "US survey foot",
+        "US survey foot"
+      ],
+      "resolution": [
+        3.280833329999977,
+        3.280833329999999
+      ],
+      "source_nodata": -9999.0,
+      "source_bounds": [
+        4811323.261535659,
+        3160536.608853039,
+        5326748.739345316,
+        3645283.0141938687
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 60379069,
+          "source_mask_valid_cells": 2038016,
+          "source_missing_or_nonfinite_inside_aoi": 58341053,
+          "outside_aoi_cells": 359443,
+          "negative_values": 0,
+          "zero_values": 2837,
+          "minimum": 0.0,
+          "maximum": 12.300000190734863
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\draft_dfirm_depth\\000_DRAFT_DFIRM_Depth_01pct.tif",
+      "prepared_units": [
+        "ft"
+      ],
+      "status": "needs_review",
+      "preparation_readiness": {
+        "owner": "data_prep",
+        "status": "needs_review",
+        "physical_units": [
+          "ft"
+        ],
+        "encoding_verified": false,
+        "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+      }
+    },
+    {
+      "dataset": "crops",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\2025_10m_cdls.tif",
+      "issues": [],
+      "date_label": "2025 crop year",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": "categorical crop codes",
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 14919231017,
+      "metadata_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\metadata_CDL25_ISO_19115-3.xml",
+      "metadata_checks": {
+        "mentions_crop_year": true,
+        "mentions_EPSG_5070": true
+      },
+      "source_date_tokens": [],
+      "raster_sidecar": {
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\2025_10m_cdls.tif.xml",
+        "sha256": "0cd7d502a06b57e337526955c8fd8b491ae7d06be3a4d57e1ae7c920f47c54be",
+        "band_unit_statements": [],
+        "metadata_dates": [],
+        "interpretation": "Sidecar statements retained as evidence; not silently used to convert raw values."
+      },
+      "crs": "EPSG:5070",
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        -2417815.0,
+        158285.0,
+        2387275.0,
+        3321235.0
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        "Layer_1"
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 605230,
+          "source_mask_valid_cells": 605230,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 30717,
+          "negative_values": 0,
+          "zero_values": 0,
+          "minimum": 1.0,
+          "maximum": 205.0
+        }
+      ],
+      "crop_code_pixel_counts": {
+        "1": 248133,
+        "4": 102,
+        "5": 233485,
+        "6": 1,
+        "12": 264,
+        "24": 6,
+        "27": 20,
+        "28": 4144,
+        "36": 3531,
+        "37": 1189,
+        "42": 4,
+        "58": 1,
+        "59": 105,
+        "60": 16,
+        "61": 12,
+        "68": 18,
+        "111": 891,
+        "121": 27564,
+        "122": 16981,
+        "123": 8905,
+        "124": 1907,
+        "131": 1683,
+        "141": 5357,
+        "142": 34,
+        "143": 1253,
+        "152": 81,
+        "176": 47074,
+        "190": 751,
+        "195": 1638,
+        "205": 80
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\crops\\000_2025_10m_cdls.tif",
+      "status": "prepared"
+    },
+    {
+      "dataset": "flood_depth",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\Flood Depth 2025\\07080105_DraftBLE_Depth_01pct.jp2",
+      "issues": [
+        "Physical product units documented as feet. JP2 raw-value scaling, zero/background interpretation and detailed scenario definitions remain unresolved; no quantitative vulnerability conversion authorized.",
+        "Value units absent from raster metadata",
+        "Physical unit documented at product level. Agent 1 preparation_readiness separately determines exact-file encoding/background readiness; unit annotation alone is not approval."
+      ],
+      "date_label": "modeled scenario, not observed 2025 flooding",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": {
+        "units": "ft",
+        "source_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+        "metadata_api_url": "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+        "documentation_retrieved_at_utc": "2026-11-21T19:35:59.233982+00:00",
+        "basis": "Iowa DNR compressed-depth download page explicitly documents feet; official watershed ZIP directory matches all eight local JP2 filenames and file sizes. Raw pixel encoding/scaling is not established by that statement.",
+        "encoding_status": "Unverified JP2 raw-value scaling; preserve stored values, scale and offset. Do not treat the unit label alone as a verified raw-value-to-depth conversion.",
+        "physical_feet_to_metres_factor": 0.3048
+      },
+      "source_citation": {
+        "provider": "Iowa DNR / Iowa Geodata",
+        "download_url": "https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080105.zip",
+        "original_retrieval_date": null,
+        "documentation_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true"
+      },
+      "file_bytes": 336251837,
+      "source_date_tokens": [],
+      "crs": "EPSG:3417",
+      "crs_axis_units": [
+        "US survey foot",
+        "US survey foot"
+      ],
+      "resolution": [
+        3.280833329999977,
+        3.28083332999998
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        4811323.261535659,
+        3160536.608853043,
+        5326748.739345316,
+        3645279.73336054
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 60379069,
+          "source_mask_valid_cells": 60379069,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 359443,
+          "negative_values": 0,
+          "zero_values": 58343890,
+          "minimum": 0.0,
+          "maximum": 1230.0
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\flood_depth\\000_07080105_DraftBLE_Depth_01pct.tif",
+      "prepared_units": [
+        "ft"
+      ],
+      "status": "needs_review",
+      "preparation_readiness": {
+        "owner": "data_prep",
+        "status": "needs_review",
+        "physical_units": [
+          "ft"
+        ],
+        "encoding_verified": false,
+        "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+      }
+    },
+    {
+      "dataset": "flood_depth",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\Flood Depth 2025\\07080105_DraftBLE_Depth_01plus.jp2",
+      "issues": [
+        "Physical product units documented as feet. JP2 raw-value scaling, zero/background interpretation and detailed scenario definitions remain unresolved; no quantitative vulnerability conversion authorized.",
+        "Value units absent from raster metadata",
+        "Physical unit documented at product level. Agent 1 preparation_readiness separately determines exact-file encoding/background readiness; unit annotation alone is not approval."
+      ],
+      "date_label": "modeled scenario, not observed 2025 flooding",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": {
+        "units": "ft",
+        "source_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+        "metadata_api_url": "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+        "documentation_retrieved_at_utc": "2026-11-21T19:35:59.233982+00:00",
+        "basis": "Iowa DNR compressed-depth download page explicitly documents feet; official watershed ZIP directory matches all eight local JP2 filenames and file sizes. Raw pixel encoding/scaling is not established by that statement.",
+        "encoding_status": "Unverified JP2 raw-value scaling; preserve stored values, scale and offset. Do not treat the unit label alone as a verified raw-value-to-depth conversion.",
+        "physical_feet_to_metres_factor": 0.3048
+      },
+      "source_citation": {
+        "provider": "Iowa DNR / Iowa Geodata",
+        "download_url": "https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080105.zip",
+        "original_retrieval_date": null,
+        "documentation_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true"
+      },
+      "file_bytes": 512606547,
+      "source_date_tokens": [],
+      "crs": "EPSG:3417",
+      "crs_axis_units": [
+        "US survey foot",
+        "US survey foot"
+      ],
+      "resolution": [
+        3.280833329999983,
+        3.28083332999998
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        4791467.658222499,
+        3146081.257201065,
+        5337296.618501266,
+        3655896.510016422
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 60379069,
+          "source_mask_valid_cells": 60379069,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 359443,
+          "negative_values": 0,
+          "zero_values": 52764112,
+          "minimum": 0.0,
+          "maximum": 1358.0
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\flood_depth\\001_07080105_DraftBLE_Depth_01plus.tif",
+      "prepared_units": [
+        "ft"
+      ],
+      "status": "needs_review",
+      "preparation_readiness": {
+        "owner": "data_prep",
+        "status": "needs_review",
+        "physical_units": [
+          "ft"
+        ],
+        "encoding_verified": false,
+        "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+      }
+    },
+    {
+      "dataset": "flood_depth",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\Flood Depth 2025\\07080105_DraftBLE_Depth_02pct.jp2",
+      "issues": [
+        "Physical product units documented as feet. JP2 raw-value scaling, zero/background interpretation and detailed scenario definitions remain unresolved; no quantitative vulnerability conversion authorized.",
+        "Value units absent from raster metadata",
+        "Physical unit documented at product level. Agent 1 preparation_readiness separately determines exact-file encoding/background readiness; unit annotation alone is not approval."
+      ],
+      "date_label": "modeled scenario, not observed 2025 flooding",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": {
+        "units": "ft",
+        "source_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+        "metadata_api_url": "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+        "documentation_retrieved_at_utc": "2026-11-21T19:35:59.233982+00:00",
+        "basis": "Iowa DNR compressed-depth download page explicitly documents feet; official watershed ZIP directory matches all eight local JP2 filenames and file sizes. Raw pixel encoding/scaling is not established by that statement.",
+        "encoding_status": "Unverified JP2 raw-value scaling; preserve stored values, scale and offset. Do not treat the unit label alone as a verified raw-value-to-depth conversion.",
+        "physical_feet_to_metres_factor": 0.3048
+      },
+      "source_citation": {
+        "provider": "Iowa DNR / Iowa Geodata",
+        "download_url": "https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080105.zip",
+        "original_retrieval_date": null,
+        "documentation_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true"
+      },
+      "file_bytes": 435831642,
+      "source_date_tokens": [],
+      "crs": "EPSG:3417",
+      "crs_axis_units": [
+        "US survey foot",
+        "US survey foot"
+      ],
+      "resolution": [
+        3.280833329999983,
+        3.2808333299999815
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        4796730.11488382,
+        3146025.4830344534,
+        5337467.221834427,
+        3652294.1550200805
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 60379069,
+          "source_mask_valid_cells": 60379069,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 359443,
+          "negative_values": 0,
+          "zero_values": 55488435,
+          "minimum": 0.0,
+          "maximum": 1234.0
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\flood_depth\\002_07080105_DraftBLE_Depth_02pct.tif",
+      "prepared_units": [
+        "ft"
+      ],
+      "status": "needs_review",
+      "preparation_readiness": {
+        "owner": "data_prep",
+        "status": "needs_review",
+        "physical_units": [
+          "ft"
+        ],
+        "encoding_verified": false,
+        "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+      }
+    },
+    {
+      "dataset": "flood_depth",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\Flood Depth 2025\\07080105_DraftBLE_Depth_04pct.jp2",
+      "issues": [
+        "Physical product units documented as feet. JP2 raw-value scaling, zero/background interpretation and detailed scenario definitions remain unresolved; no quantitative vulnerability conversion authorized.",
+        "Value units absent from raster metadata",
+        "Physical unit documented at product level. Agent 1 preparation_readiness separately determines exact-file encoding/background readiness; unit annotation alone is not approval."
+      ],
+      "date_label": "modeled scenario, not observed 2025 flooding",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": {
+        "units": "ft",
+        "source_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+        "metadata_api_url": "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+        "documentation_retrieved_at_utc": "2026-11-21T19:35:59.233982+00:00",
+        "basis": "Iowa DNR compressed-depth download page explicitly documents feet; official watershed ZIP directory matches all eight local JP2 filenames and file sizes. Raw pixel encoding/scaling is not established by that statement.",
+        "encoding_status": "Unverified JP2 raw-value scaling; preserve stored values, scale and offset. Do not treat the unit label alone as a verified raw-value-to-depth conversion.",
+        "physical_feet_to_metres_factor": 0.3048
+      },
+      "source_citation": {
+        "provider": "Iowa DNR / Iowa Geodata",
+        "download_url": "https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080105.zip",
+        "original_retrieval_date": null,
+        "documentation_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true"
+      },
+      "file_bytes": 398304526,
+      "source_date_tokens": [],
+      "crs": "EPSG:3417",
+      "crs_axis_units": [
+        "US survey foot",
+        "US survey foot"
+      ],
+      "resolution": [
+        3.28083332999998,
+        3.2808333299999806
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        4796730.11488382,
+        3146137.0313676745,
+        5337204.755168026,
+        3652294.1550200814
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 60379069,
+          "source_mask_valid_cells": 60379069,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 359443,
+          "negative_values": 0,
+          "zero_values": 56041004,
+          "minimum": 0.0,
+          "maximum": 1091.0
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\flood_depth\\003_07080105_DraftBLE_Depth_04pct.tif",
+      "prepared_units": [
+        "ft"
+      ],
+      "status": "needs_review",
+      "preparation_readiness": {
+        "owner": "data_prep",
+        "status": "needs_review",
+        "physical_units": [
+          "ft"
+        ],
+        "encoding_verified": false,
+        "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+      }
+    },
+    {
+      "dataset": "flood_depth",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\Flood Depth 2025\\07080105_DraftBLE_Depth_0_2pct.jp2",
+      "issues": [
+        "Physical product units documented as feet. JP2 raw-value scaling, zero/background interpretation and detailed scenario definitions remain unresolved; no quantitative vulnerability conversion authorized.",
+        "Value units absent from raster metadata",
+        "Physical unit documented at product level. Agent 1 preparation_readiness separately determines exact-file encoding/background readiness; unit annotation alone is not approval."
+      ],
+      "date_label": "modeled scenario, not observed 2025 flooding",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": {
+        "units": "ft",
+        "source_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+        "metadata_api_url": "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+        "documentation_retrieved_at_utc": "2026-11-21T19:35:59.233982+00:00",
+        "basis": "Iowa DNR compressed-depth download page explicitly documents feet; official watershed ZIP directory matches all eight local JP2 filenames and file sizes. Raw pixel encoding/scaling is not established by that statement.",
+        "encoding_status": "Unverified JP2 raw-value scaling; preserve stored values, scale and offset. Do not treat the unit label alone as a verified raw-value-to-depth conversion.",
+        "physical_feet_to_metres_factor": 0.3048
+      },
+      "source_citation": {
+        "provider": "Iowa DNR / Iowa Geodata",
+        "download_url": "https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080105.zip",
+        "original_retrieval_date": null,
+        "documentation_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true"
+      },
+      "file_bytes": 635198922,
+      "source_date_tokens": [],
+      "crs": "EPSG:3417",
+      "crs_axis_units": [
+        "US survey foot",
+        "US survey foot"
+      ],
+      "resolution": [
+        3.280833329999983,
+        3.2808333299999806
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        4791464.377389169,
+        3146077.9763677325,
+        5337296.618501266,
+        3655896.5100164195
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 60379069,
+          "source_mask_valid_cells": 60379069,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 359443,
+          "negative_values": 0,
+          "zero_values": 52216016,
+          "minimum": 0.0,
+          "maximum": 1440.0
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\flood_depth\\004_07080105_DraftBLE_Depth_0_2pct.tif",
+      "prepared_units": [
+        "ft"
+      ],
+      "status": "needs_review",
+      "preparation_readiness": {
+        "owner": "data_prep",
+        "status": "needs_review",
+        "physical_units": [
+          "ft"
+        ],
+        "encoding_verified": false,
+        "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+      }
+    },
+    {
+      "dataset": "flood_depth",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\Flood Depth 2025\\07080105_DraftBLE_Depth_10pct.jp2",
+      "issues": [
+        "Physical product units documented as feet. JP2 raw-value scaling, zero/background interpretation and detailed scenario definitions remain unresolved; no quantitative vulnerability conversion authorized.",
+        "Value units absent from raster metadata",
+        "Physical unit documented at product level. Agent 1 preparation_readiness separately determines exact-file encoding/background readiness; unit annotation alone is not approval."
+      ],
+      "date_label": "modeled scenario, not observed 2025 flooding",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": {
+        "units": "ft",
+        "source_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+        "metadata_api_url": "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+        "documentation_retrieved_at_utc": "2026-11-21T19:35:59.233982+00:00",
+        "basis": "Iowa DNR compressed-depth download page explicitly documents feet; official watershed ZIP directory matches all eight local JP2 filenames and file sizes. Raw pixel encoding/scaling is not established by that statement.",
+        "encoding_status": "Unverified JP2 raw-value scaling; preserve stored values, scale and offset. Do not treat the unit label alone as a verified raw-value-to-depth conversion.",
+        "physical_feet_to_metres_factor": 0.3048
+      },
+      "source_citation": {
+        "provider": "Iowa DNR / Iowa Geodata",
+        "download_url": "https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080105.zip",
+        "original_retrieval_date": null,
+        "documentation_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true"
+      },
+      "file_bytes": 368883049,
+      "source_date_tokens": [],
+      "crs": "EPSG:3417",
+      "crs_axis_units": [
+        "US survey foot",
+        "US survey foot"
+      ],
+      "resolution": [
+        3.28083332999998,
+        3.2808333299999806
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        4796730.11488382,
+        3146137.0313676745,
+        5337204.755168026,
+        3652294.1550200814
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 60379069,
+          "source_mask_valid_cells": 60379069,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 359443,
+          "negative_values": 0,
+          "zero_values": 56853546,
+          "minimum": 0.0,
+          "maximum": 963.0
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\flood_depth\\005_07080105_DraftBLE_Depth_10pct.tif",
+      "prepared_units": [
+        "ft"
+      ],
+      "status": "needs_review",
+      "preparation_readiness": {
+        "owner": "data_prep",
+        "status": "needs_review",
+        "physical_units": [
+          "ft"
+        ],
+        "encoding_verified": false,
+        "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+      }
+    },
+    {
+      "dataset": "flood_depth",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\Flood Depth 2025\\07080105_RAW_01pct_StormWaterDepth.jp2",
+      "issues": [
+        "Physical product units documented as feet. JP2 raw-value scaling, zero/background interpretation and detailed scenario definitions remain unresolved; no quantitative vulnerability conversion authorized.",
+        "Value units absent from raster metadata",
+        "Physical unit documented at product level. Agent 1 preparation_readiness separately determines exact-file encoding/background readiness; unit annotation alone is not approval."
+      ],
+      "date_label": "modeled scenario, not observed 2025 flooding",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": {
+        "units": "ft",
+        "source_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+        "metadata_api_url": "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+        "documentation_retrieved_at_utc": "2026-11-21T19:35:59.233982+00:00",
+        "basis": "Iowa DNR compressed-depth download page explicitly documents feet; official watershed ZIP directory matches all eight local JP2 filenames and file sizes. Raw pixel encoding/scaling is not established by that statement.",
+        "encoding_status": "Unverified JP2 raw-value scaling; preserve stored values, scale and offset. Do not treat the unit label alone as a verified raw-value-to-depth conversion.",
+        "physical_feet_to_metres_factor": 0.3048
+      },
+      "source_citation": {
+        "provider": "Iowa DNR / Iowa Geodata",
+        "download_url": "https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080105.zip",
+        "original_retrieval_date": null,
+        "documentation_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true"
+      },
+      "file_bytes": 874501950,
+      "source_date_tokens": [],
+      "crs": "EPSG:3417",
+      "crs_axis_units": [
+        "US survey foot",
+        "US survey foot"
+      ],
+      "resolution": [
+        3.2808333299999783,
+        3.28083332999998
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        4796730.11488382,
+        3145871.283867943,
+        5337614.859334276,
+        3652290.87418675
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 60379069,
+          "source_mask_valid_cells": 60379069,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 359443,
+          "negative_values": 0,
+          "zero_values": 44716115,
+          "minimum": 0.0,
+          "maximum": 1235.0
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\flood_depth\\006_07080105_RAW_01pct_StormWaterDepth.tif",
+      "prepared_units": [
+        "ft"
+      ],
+      "status": "needs_review",
+      "preparation_readiness": {
+        "owner": "data_prep",
+        "status": "needs_review",
+        "physical_units": [
+          "ft"
+        ],
+        "encoding_verified": false,
+        "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+      }
+    },
+    {
+      "dataset": "flood_depth",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\Flood Depth 2025\\07080105_RAW_0_2pct_StormWaterDepth.jp2",
+      "issues": [
+        "Physical product units documented as feet. JP2 raw-value scaling, zero/background interpretation and detailed scenario definitions remain unresolved; no quantitative vulnerability conversion authorized.",
+        "Value units absent from raster metadata",
+        "Physical unit documented at product level. Agent 1 preparation_readiness separately determines exact-file encoding/background readiness; unit annotation alone is not approval."
+      ],
+      "date_label": "modeled scenario, not observed 2025 flooding",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": {
+        "units": "ft",
+        "source_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+        "metadata_api_url": "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+        "documentation_retrieved_at_utc": "2026-11-21T19:35:59.233982+00:00",
+        "basis": "Iowa DNR compressed-depth download page explicitly documents feet; official watershed ZIP directory matches all eight local JP2 filenames and file sizes. Raw pixel encoding/scaling is not established by that statement.",
+        "encoding_status": "Unverified JP2 raw-value scaling; preserve stored values, scale and offset. Do not treat the unit label alone as a verified raw-value-to-depth conversion.",
+        "physical_feet_to_metres_factor": 0.3048
+      },
+      "source_citation": {
+        "provider": "Iowa DNR / Iowa Geodata",
+        "download_url": "https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080105.zip",
+        "original_retrieval_date": null,
+        "documentation_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true"
+      },
+      "file_bytes": 961035185,
+      "source_date_tokens": [],
+      "crs": "EPSG:3417",
+      "crs_axis_units": [
+        "US survey foot",
+        "US survey foot"
+      ],
+      "resolution": [
+        3.2808333299999775,
+        3.28083332999998
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        4791474.2198891565,
+        3146087.818901053,
+        5337296.618501263,
+        3655896.51004975
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 60379069,
+          "source_mask_valid_cells": 60379069,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 359443,
+          "negative_values": 0,
+          "zero_values": 40624671,
+          "minimum": 0.0,
+          "maximum": 1438.0
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\flood_depth\\007_07080105_RAW_0_2pct_StormWaterDepth.tif",
+      "prepared_units": [
+        "ft"
+      ],
+      "status": "needs_review",
+      "preparation_readiness": {
+        "owner": "data_prep",
+        "status": "needs_review",
+        "physical_units": [
+          "ft"
+        ],
+        "encoding_verified": false,
+        "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient."
+      }
+    },
+    {
+      "dataset": "fema",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\IAFloodLayer\\NFHL_19_20260927.gdb",
+      "issues": [
+        "2026 mapping applied to 2025 crops; document temporal limitation."
+      ],
+      "date_label": "NFHL snapshot filename dated 2026-09-27",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": null,
+      "source_date_tokens": [
+        "20260927"
+      ],
+      "crs": "EPSG:4269",
+      "source_feature_count": 895129,
+      "crs_axis_units": [
+        "degree",
+        "degree"
+      ],
+      "source_extent_covers_aoi": true,
+      "bbox_feature_count": 2594,
+      "source_bounds": [
+        -96.63948500399994,
+        40.375436999000044,
+        -90.14017380999996,
+        43.50108768400003
+      ],
+      "null_or_empty_geometry_count": 0,
+      "invalid_geometry_count": 4,
+      "attribute_missing_counts": {
+        "DFIRM_ID": 0,
+        "VERSION_ID": 0,
+        "FLD_AR_ID": 0,
+        "STUDY_TYP": 0,
+        "FLD_ZONE": 0,
+        "ZONE_SUBTY": 53,
+        "SFHA_TF": 0,
+        "STATIC_BFE": 0,
+        "V_DATUM": 0,
+        "DEPTH": 0,
+        "LEN_UNIT": 0,
+        "VELOCITY": 0,
+        "VEL_UNIT": 0,
+        "AR_REVERT": 0,
+        "AR_SUBTRV": 0,
+        "BFE_REVERT": 0,
+        "DEP_REVERT": 0,
+        "DUAL_ZONE": 0,
+        "SOURCE_CIT": 0,
+        "GFID": 0,
+        "SHAPE_Length": 0,
+        "SHAPE_Area": 0
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\fema\\000_NFHL_19_20260927.gpkg",
+      "clipped_features": 2594,
+      "prepared_crs": "EPSG:5070",
+      "coverage_interpretation": "Feature intersections only; empty clip is not proof of complete mapping or absence of hazard.",
+      "status": "needs_review"
+    },
+    {
+      "dataset": "counties",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\US_County_Boundaries.geojson",
+      "issues": [
+        "Boundary vintage not verified; context only."
+      ],
+      "date_label": null,
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 362819414,
+      "source_date_tokens": [],
+      "crs": "EPSG:4326",
+      "source_feature_count": 3234,
+      "crs_axis_units": [
+        "degree",
+        "degree"
+      ],
+      "source_extent_covers_aoi": true,
+      "bbox_feature_count": 1,
+      "source_bounds": [
+        -179.231101251189,
+        -14.6018060163826,
+        179.859665728994,
+        71.4397857069452
+      ],
+      "null_or_empty_geometry_count": 0,
+      "invalid_geometry_count": 0,
+      "attribute_missing_counts": {
+        "OBJECTID": 0,
+        "STATEFP": 0,
+        "COUNTYFP": 0,
+        "COUNTYNS": 0,
+        "GEOID": 0,
+        "NAME": 0,
+        "NAMELSAD": 0,
+        "ALAND": 0,
+        "AWATER": 0,
+        "STATE_NAME": 0
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\counties\\000_US_County_Boundaries.gpkg",
+      "clipped_features": 1,
+      "prepared_crs": "EPSG:5070",
+      "coverage_interpretation": "Feature intersections only; empty clip is not proof of complete mapping or absence of hazard.",
+      "status": "needs_review"
+    },
+    {
+      "dataset": "gnatsgo",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\gNATSGO_10_01_2026\\muraster_30m.tif",
+      "issues": [
+        "Use supplied soil property aggregation and verify temporal applicability to 2025 crop year; no automatic damage scores.",
+        "Soil covariates require temporal applicability review and a sourced vulnerability model."
+      ],
+      "date_label": "Local gNATSGO package dated 2026-10-01; retain survey-specific sacatalog dates; not 2025 measurements",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": null,
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 1767782768,
+      "source_date_tokens": [],
+      "value_semantics": "categorical_identifier",
+      "value_units": "Soil map-unit identifier; not a physical soil property or vulnerability score",
+      "crs": "EPSG:5070",
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "resolution": [
+        30.0,
+        30.0
+      ],
+      "source_nodata": 0.0,
+      "source_bounds": [
+        -2356125.0,
+        260985.0,
+        2263755.0,
+        3172575.0
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 67607,
+          "source_mask_valid_cells": 67607,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 3541,
+          "negative_values": 0,
+          "zero_values": 0,
+          "minimum": 2550233.0,
+          "maximum": 2922007.0
+        }
+      ],
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\gnatsgo\\000_muraster_30m.tif",
+      "soil_readiness": {
+        "status": "soil_covariates_prepared_vulnerability_model_still_required",
+        "mapunit_count": 36,
+        "missing_lookup_values": [],
+        "mapunit_lookup": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\gnatsgo\\mapunit_lookup.csv",
+        "mapunit_polygons": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\gnatsgo\\soil_mapunits.gpkg",
+        "mapunit_area_m2": 60362204.20034007,
+        "aoi_area_m2": 60362204.20034018,
+        "source_release_label": "gNATSGO_10_01_2026",
+        "release_date_statement": "10/01/2026",
+        "crop_year": 2025,
+        "temporal_status": "Soil-data release differs from crop year; historical applicability requires review",
+        "soil_property_status": "AOI subset joined from local muaggatt; source aggregation retained",
+        "required_for_vulnerability": [
+          "Assess temporal applicability of 2026 soil snapshot to 2025 crops",
+          "Select a sourced crop-response model before converting soil covariates to damage adjustments"
+        ],
+        "citations": {
+          "raster": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\gNATSGO_10_01_2026\\muraster_30m.tif",
+          "raster_attribute_table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\gNATSGO_10_01_2026\\muraster_30m.tif.vat.dbf",
+          "readme": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\gNATSGO_10_01_2026\\_ReadMe.txt",
+          "readme_sha256": "1fdfba65909a434a2ae020a01f3ec53943ed3c4462daa50fef412ad57d9a1309",
+          "documentation_url": "https://www.nrcs.usda.gov/resources/data-and-reports/gridded-national-soil-survey-geographic-database-gnatsgo",
+          "retrieval_note": "Local supplied files reused; original download URL/time not supplied. Documentation URL is not a claimed data download.",
+          "soil_database": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\gNATSGO_10_01_2026\\gNATSGO_10_01_2026.gpkg",
+          "attribute_fields": "muaggatt; definitions from mdstattabcols; survey dates from sacatalog joined through mapunit/legend"
+        },
+        "limitations": [
+          "Map units can contain multiple soil components; a raster key is not a field measurement.",
+          "Native 30 m soil information is not downscaled to the 10 m CDL grid."
+        ],
+        "crop_coverage": {
+          "crop_area_m2": 48978424.303119764,
+          "soil_overlap_m2": 48978424.303119436,
+          "outside_soil_footprints_m2": 3.2782554626464844e-07,
+          "missing_mukey_overlap_m2": 0.0
+        },
+        "crop_reference": {
+          "handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023031Z_62223a\\handoff.json",
+          "crop_layer": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023031Z_62223a\\crop_inventory\\crop_areas.gpkg"
+        },
+        "handoff_artifacts": {
+          "crop_soil_properties.csv": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\gnatsgo\\crop_soil_properties.csv",
+          "crop_drainage_summary.csv": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\gnatsgo\\crop_drainage_summary.csv",
+          "crop_soil_properties.gpkg": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\gnatsgo\\crop_soil_properties.gpkg"
+        },
+        "property_join": {
+          "database": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\gNATSGO_10_01_2026\\gNATSGO_10_01_2026.gpkg",
+          "database_bytes": 58879863808,
+          "table": "muaggatt",
+          "join_key": "MUKEY",
+          "matched_mapunits": 36,
+          "missing_mapunits": [],
+          "field_missing_counts": {
+            "muname": 0,
+            "drclassdcd": 4,
+            "drclasswettest": 4,
+            "hydgrpdcd": 4,
+            "aws025wta": 4,
+            "aws050wta": 4,
+            "aws0100wta": 4,
+            "aws0150wta": 4,
+            "wtdepannmin": 15
+          },
+          "survey_dates": [
+            {
+              "areasymbol": "IA015",
+              "areaname": "Boone County, Iowa",
+              "saverest": "09/08/2026 18:01:24",
+              "saversion": 34
+            }
+          ],
+          "aggregation": "Use the supplied muaggatt dominant-condition, wettest and weighted-average values; no custom component weighting.",
+          "categorical_warning": "Drainage/hydrologic classes are not numeric damage scores. Dual hydrologic groups retained literally.",
+          "water_storage_units": "See exact muaggatt field definitions: centimetres of water over the stated soil depth interval.",
+          "component_table": "soil_components.csv preserves component percentages and drainage/hydrologic classes for auditing mixtures."
+        }
+      },
+      "status": "needs_review"
+    }
+  ],
+  "retrieval_note": "Local prepared data reused; no downloads. Exact retrieval URLs/times are only available where recorded in input provenance.",
+  "exposure_rows": [
+    {
+      "crop_code": 1,
+      "crop_name": "Corn",
+      "crop_year": 2025,
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "crop_area_m2": 24745093.201242283,
+      "crop_acres": 6114.645694933533,
+      "exposed_m2": 581482.6769105024,
+      "exposed_acres": 143.68749869451813,
+      "exposed_pct": 2.349890833635292,
+      "mapped_coverage_m2": 24745093.201242212,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\Data\\\\IAFloodLayer\\\\NFHL_19_20260927.gdb\"]",
+      "pct_crop_type_exposed": 2.349890833635292,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "pct_total_crop_area_exposed": 1.1872220986771593,
+      "unmapped_m2": 7.078051567077637e-08
+    },
+    {
+      "crop_code": 4,
+      "crop_name": "Sorghum",
+      "crop_year": 2025,
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "crop_area_m2": 10200.0,
+      "crop_acres": 2.5204748909650863,
+      "exposed_m2": 348.8667245750189,
+      "exposed_acres": 0.08620684505731055,
+      "exposed_pct": 3.42026200563744,
+      "mapped_coverage_m2": 10200.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\Data\\\\IAFloodLayer\\\\NFHL_19_20260927.gdb\"]",
+      "pct_crop_type_exposed": 3.42026200563744,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "pct_total_crop_area_exposed": 0.0007122865415513117,
+      "unmapped_m2": 0
+    },
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "crop_area_m2": 23290291.957176432,
+      "crop_acres": 5755.156478559735,
+      "exposed_m2": 833968.0819116603,
+      "exposed_acres": 206.078001012221,
+      "exposed_pct": 3.5807540903526105,
+      "mapped_coverage_m2": 23290291.957176574,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\Data\\\\IAFloodLayer\\\\NFHL_19_20260927.gdb\"]",
+      "pct_crop_type_exposed": 3.5807540903526105,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "pct_total_crop_area_exposed": 1.7027254220151369,
+      "unmapped_m2": 0
+    },
+    {
+      "crop_code": 6,
+      "crop_name": "Sunflower",
+      "crop_year": 2025,
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "crop_area_m2": 100.0,
+      "crop_acres": 0.024710538146716532,
+      "exposed_m2": 0.0,
+      "exposed_acres": 0.0,
+      "exposed_pct": 0.0,
+      "mapped_coverage_m2": 100.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\Data\\\\IAFloodLayer\\\\NFHL_19_20260927.gdb\"]",
+      "pct_crop_type_exposed": 0.0,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "pct_total_crop_area_exposed": 0.0,
+      "unmapped_m2": 0
+    },
+    {
+      "crop_code": 12,
+      "crop_name": "Sweet Corn",
+      "crop_year": 2025,
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "crop_area_m2": 25921.361679137735,
+      "crop_acres": 6.405307965871692,
+      "exposed_m2": 744.9908518732886,
+      "exposed_acres": 0.18409124864169746,
+      "exposed_pct": 2.8740421166719763,
+      "mapped_coverage_m2": 25921.361679129626,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\Data\\\\IAFloodLayer\\\\NFHL_19_20260927.gdb\"]",
+      "pct_crop_type_exposed": 2.8740421166719763,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "pct_total_crop_area_exposed": 0.0015210592469505704,
+      "unmapped_m2": 8.109054761007428e-09
+    },
+    {
+      "crop_code": 24,
+      "crop_name": "Winter Wheat",
+      "crop_year": 2025,
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "crop_area_m2": 600.0,
+      "crop_acres": 0.1482632288802992,
+      "exposed_m2": 0.0,
+      "exposed_acres": 0.0,
+      "exposed_pct": 0.0,
+      "mapped_coverage_m2": 600.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\Data\\\\IAFloodLayer\\\\NFHL_19_20260927.gdb\"]",
+      "pct_crop_type_exposed": 0.0,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "pct_total_crop_area_exposed": 0.0,
+      "unmapped_m2": 0
+    },
+    {
+      "crop_code": 27,
+      "crop_name": "Rye",
+      "crop_year": 2025,
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "crop_area_m2": 2000.0,
+      "crop_acres": 0.49421076293433064,
+      "exposed_m2": 260.5575261184566,
+      "exposed_acres": 0.06438516688564212,
+      "exposed_pct": 13.027876305922831,
+      "mapped_coverage_m2": 2000.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\Data\\\\IAFloodLayer\\\\NFHL_19_20260927.gdb\"]",
+      "pct_crop_type_exposed": 13.027876305922831,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "pct_total_crop_area_exposed": 0.0005319842968118106,
+      "unmapped_m2": 0
+    },
+    {
+      "crop_code": 28,
+      "crop_name": "Oats",
+      "crop_year": 2025,
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "crop_area_m2": 412824.6984820082,
+      "crop_acres": 102.01120459746414,
+      "exposed_m2": 0.0,
+      "exposed_acres": 0.0,
+      "exposed_pct": 0.0,
+      "mapped_coverage_m2": 412824.6984820083,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\Data\\\\IAFloodLayer\\\\NFHL_19_20260927.gdb\"]",
+      "pct_crop_type_exposed": 0.0,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "pct_total_crop_area_exposed": 0.0,
+      "unmapped_m2": 0
+    },
+    {
+      "crop_code": 36,
+      "crop_name": "Alfalfa",
+      "crop_year": 2025,
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "crop_area_m2": 350365.0788925463,
+      "crop_acres": 86.57709647251613,
+      "exposed_m2": 4597.458477201252,
+      "exposed_acres": 1.1360567307882685,
+      "exposed_pct": 1.3121908415453842,
+      "mapped_coverage_m2": 350365.0788925374,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\Data\\\\IAFloodLayer\\\\NFHL_19_20260927.gdb\"]",
+      "pct_crop_type_exposed": 1.3121908415453842,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "pct_total_crop_area_exposed": 0.009386701476446659,
+      "unmapped_m2": 8.905772119760513e-09
+    },
+    {
+      "crop_code": 37,
+      "crop_name": "Other Hay/Non Alfalfa",
+      "crop_year": 2025,
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "crop_area_m2": 118628.00564735939,
+      "crop_acres": 29.313618588179786,
+      "exposed_m2": 28700.329496935927,
+      "exposed_acres": 7.09200586857369,
+      "exposed_pct": 24.193553065582353,
+      "mapped_coverage_m2": 118628.0056473601,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\Data\\\\IAFloodLayer\\\\NFHL_19_20260927.gdb\"]",
+      "pct_crop_type_exposed": 24.193553065582353,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "pct_total_crop_area_exposed": 0.05859790286293022,
+      "unmapped_m2": 0
+    },
+    {
+      "crop_code": 42,
+      "crop_name": "Dry Beans",
+      "crop_year": 2025,
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "crop_area_m2": 400.0,
+      "crop_acres": 0.09884215258686613,
+      "exposed_m2": 96.67008118753338,
+      "exposed_acres": 0.02388769728830728,
+      "exposed_pct": 24.167520296883346,
+      "mapped_coverage_m2": 400.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\Data\\\\IAFloodLayer\\\\NFHL_19_20260927.gdb\"]",
+      "pct_crop_type_exposed": 24.167520296883346,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "pct_total_crop_area_exposed": 0.00019737278722822412,
+      "unmapped_m2": 0
+    },
+    {
+      "crop_code": 58,
+      "crop_name": "Clover/Wildflowers",
+      "crop_year": 2025,
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "crop_area_m2": 100.0,
+      "crop_acres": 0.024710538146716532,
+      "exposed_m2": 0.0,
+      "exposed_acres": 0.0,
+      "exposed_pct": 0.0,
+      "mapped_coverage_m2": 100.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\Data\\\\IAFloodLayer\\\\NFHL_19_20260927.gdb\"]",
+      "pct_crop_type_exposed": 0.0,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "pct_total_crop_area_exposed": 0.0,
+      "unmapped_m2": 0
+    },
+    {
+      "crop_code": 59,
+      "crop_name": "Sod/Grass Seed",
+      "crop_year": 2025,
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "crop_area_m2": 10500.0,
+      "crop_acres": 2.594606505405236,
+      "exposed_m2": 100.0,
+      "exposed_acres": 0.024710538146716532,
+      "exposed_pct": 0.9523809523809524,
+      "mapped_coverage_m2": 10500.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\Data\\\\IAFloodLayer\\\\NFHL_19_20260927.gdb\"]",
+      "pct_crop_type_exposed": 0.9523809523809524,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "pct_total_crop_area_exposed": 0.00020417153353304246,
+      "unmapped_m2": 0
+    },
+    {
+      "crop_code": 60,
+      "crop_name": "Switchgrass",
+      "crop_year": 2025,
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "crop_area_m2": 1600.0,
+      "crop_acres": 0.3953686103474645,
+      "exposed_m2": 0.0,
+      "exposed_acres": 0.0,
+      "exposed_pct": 0.0,
+      "mapped_coverage_m2": 1600.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\Data\\\\IAFloodLayer\\\\NFHL_19_20260927.gdb\"]",
+      "pct_crop_type_exposed": 0.0,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "pct_total_crop_area_exposed": 0.0,
+      "unmapped_m2": 0
+    },
+    {
+      "crop_code": 68,
+      "crop_name": "Apples",
+      "crop_year": 2025,
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "crop_area_m2": 1800.0,
+      "crop_acres": 0.4447896866408976,
+      "exposed_m2": 202.50229090532295,
+      "exposed_acres": 0.05003940584213471,
+      "exposed_pct": 11.250127272517942,
+      "mapped_coverage_m2": 1800.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\Data\\\\IAFloodLayer\\\\NFHL_19_20260927.gdb\"]",
+      "pct_crop_type_exposed": 11.250127272517942,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "pct_total_crop_area_exposed": 0.00041345203278094064,
+      "unmapped_m2": 0
+    },
+    {
+      "crop_code": 205,
+      "crop_name": "Triticale",
+      "crop_year": 2025,
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "crop_area_m2": 8000.0,
+      "crop_acres": 1.9768430517373226,
+      "exposed_m2": 70.575157572864,
+      "exposed_acres": 0.01743950123414786,
+      "exposed_pct": 0.8821894696608,
+      "mapped_coverage_m2": 8000.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\Data\\\\IAFloodLayer\\\\NFHL_19_20260927.gdb\"]",
+      "pct_crop_type_exposed": 0.8821894696608,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "pct_total_crop_area_exposed": 0.00014409438150987758,
+      "unmapped_m2": 0
+    }
+  ],
+  "hazard_summaries": [
+    {
+      "hazard": "FEMA_SFHA",
+      "period": "2026 mapping / 2025 crops",
+      "threshold": "SFHA_TF=T",
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "exposed_m2": 1450572.7094285323,
+      "exposed_acres": 358.444322709197,
+      "pct_total_crop_area_exposed": 2.9616565458520387,
+      "mapped_coverage_m2": 48978424.30311982,
+      "unmapped_m2": 0,
+      "status": "mapped_overlap_only",
+      "source_reference": "[\"C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\Data\\\\IAFloodLayer\\\\NFHL_19_20260927.gdb\"]"
+    },
+    {
+      "hazard": "drought",
+      "period": null,
+      "threshold": null,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "exposed_m2": null,
+      "exposed_acres": null,
+      "pct_total_crop_area_exposed": null,
+      "mapped_coverage_m2": null,
+      "unmapped_m2": null,
+      "status": "blocked_or_incomplete",
+      "source_reference": "No weekly USDM inputs in handoff"
+    },
+    {
+      "hazard": "heat",
+      "period": null,
+      "threshold": null,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "exposed_m2": null,
+      "exposed_acres": null,
+      "pct_total_crop_area_exposed": null,
+      "mapped_coverage_m2": null,
+      "unmapped_m2": null,
+      "status": "blocked_or_incomplete",
+      "source_reference": "Prepared temperature inputs missing"
+    },
+    {
+      "hazard": "flood_depth",
+      "period": null,
+      "threshold": null,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "exposed_m2": null,
+      "exposed_acres": null,
+      "pct_total_crop_area_exposed": null,
+      "mapped_coverage_m2": null,
+      "unmapped_m2": null,
+      "status": "blocked",
+      "source_reference": "Agent 1 has not approved units/encoding/event readiness"
+    },
+    {
+      "hazard": "hail",
+      "period": null,
+      "threshold": null,
+      "total_crop_area_m2": 48978424.303119764,
+      "total_crop_acres": 12102.83222108309,
+      "exposed_m2": null,
+      "exposed_acres": null,
+      "pct_total_crop_area_exposed": null,
+      "mapped_coverage_m2": null,
+      "unmapped_m2": null,
+      "status": "blocked",
+      "source_reference": "Agent 1 hail event readiness required"
+    }
+  ],
+  "percentage_definitions": {
+    "pct_total_crop_area_exposed": "100 * crop area inside this hazard / total mapped crop area in AOI",
+    "pct_crop_type_exposed": "100 * this crop type inside hazard / total area of that crop type",
+    "exposed_pct": "Legacy alias for pct_crop_type_exposed"
+  },
+  "next_agent_started": false
+}

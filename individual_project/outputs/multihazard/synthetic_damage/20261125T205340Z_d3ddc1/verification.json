@@ -1,0 +1,16 @@
+{
+  "synthetic_data": true,
+  "arithmetic_checks": "passed",
+  "scientific_validation": "NOT CHECKED",
+  "validation_status": "INCOMPLETE",
+  "exposure": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T205340Z_d3ddc1\\02_exposure\\fixture\\handoff.json",
+  "vulnerability": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T205340Z_d3ddc1\\03_vulnerability\\20261125T205340Z_818974",
+  "valuation": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T205340Z_d3ddc1\\04_risk\\20261125T205340Z_40cf29",
+  "risk": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T205340Z_d3ddc1\\04_risk\\20261125T205340Z_3927d1",
+  "validation": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T205340Z_d3ddc1\\05_validation\\20261125T205340Z_b3b2b5",
+  "limitations": [
+    "Fabricated Agent 2-compatible fixtures, not a new real AOI run.",
+    "Existing Agents 1-2 integration is tested separately by synthetic_pipeline.py.",
+    "No live source retrieval, no scientific curve validation, no insurance recommendations."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "flood_depth": [
+    {
+      "owner": "data_prep",
+      "status": "needs_review",
+      "physical_units": [
+        "ft"
+      ],
+      "encoding_verified": false,
+      "reason": "Exact-source encoding, background and scenario evidence required; a unit label or stored scale=1 is insufficient.",
+      "background_definition": "Treat stored zero as unknown background until the provider confirms its meaning. Preserve the source mask and explicitly documented missing codes.",
+      "zero_is_valid": false,
+      "scenario": "DraftBLE watershed 07080105, 1% annual-chance flood"
+    }
+  ]
+}

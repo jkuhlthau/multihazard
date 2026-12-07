@@ -1,0 +1,98 @@
+{
+    "crop_year":  2025,
+    "input_root":  "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data",
+    "aoi":  "test_aoi_1km/test_aoi_1km.shp",
+    "analysis_crs":  "EPSG:5070",
+    "hail_reports":  {
+                         "patterns":  [
+                                          "StormEvents_details*.csv/StormEvents_details*.csv",
+                                          "StormEvents_details*.csv"
+                                      ],
+                         "timezone":  "from_CZ_TIMEZONE"
+                     },
+    "output_root":  "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\small test",
+    "execution_order":  [
+                            "data_prep",
+                            "exposure",
+                            "vulnerability",
+                            "risk",
+                            "validation"
+                        ],
+    "datasets":  [
+                     {
+                         "id":  "draft_dfirm_depth",
+                         "kind":  "raster",
+                         "pattern":  "DRAFT_DFIRM_Depth_01pct.tif",
+                         "date_label":  "Draft 1-percent scenario label; model vintage not verified; not observed 2025 flooding",
+                         "source_citation":  {
+                                                 "local_file":  "DRAFT_DFIRM_Depth_01pct.tif",
+                                                 "user_supplied_origin_page":  "https://idnr.engage.stantec.com/#/map-component",
+                                                 "direct_download_url":  null,
+                                                 "retrieval_date":  null
+                                             },
+                         "review":  "Physical depth unit documented as feet at product level; verify exact-file encoding/scaling, zero/NoData meaning and model vintage before quantitative vulnerability.",
+                         "depth_unit_metadata":  {
+                                                     "units":  "ft",
+                                                     "source_url":  "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+                                                     "metadata_api_url":  "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+                                                     "documentation_retrieved_at_utc":  "2026-11-21T19:35:59.233982+00:00",
+                                                     "basis":  "Iowa DNR depth product description explicitly specifies feet; TIFF origin identified by user as the Iowa viewer. Exact-file encoding not independently verified.",
+                                                     "encoding_status":  "No numerical conversion; stored scale=1 and offset=0 retained. Additional encoding/scaling verification remains open.",
+                                                     "physical_feet_to_metres_factor":  0.3048
+                                                 }
+                     },
+                     {
+                         "id":  "crops",
+                         "kind":  "raster",
+                         "pattern":  "2025_10m_cdls/2025_10m_cdls.tif",
+                         "date_label":  "2025 crop year",
+                         "units_label":  "categorical crop codes",
+                         "metadata":  "2025_10m_cdls/metadata_CDL25_ISO_19115-3.xml"
+                     },
+                     {
+                         "id":  "flood_depth",
+                         "kind":  "raster",
+                         "pattern":  "Flood Depth 2025/*.jp2",
+                         "date_label":  "modeled scenario, not observed 2025 flooding",
+                         "review":  "Physical product units documented as feet. JP2 raw-value scaling, zero/background interpretation and detailed scenario definitions remain unresolved; no quantitative vulnerability conversion authorized.",
+                         "depth_unit_metadata":  {
+                                                     "units":  "ft",
+                                                     "source_url":  "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+                                                     "metadata_api_url":  "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+                                                     "documentation_retrieved_at_utc":  "2026-11-21T19:35:59.233982+00:00",
+                                                     "basis":  "Iowa DNR compressed-depth download page explicitly documents feet; official watershed ZIP directory matches all eight local JP2 filenames and file sizes. Raw pixel encoding/scaling is not established by that statement.",
+                                                     "encoding_status":  "Unverified JP2 raw-value scaling; preserve stored values, scale and offset. Do not treat the unit label alone as a verified raw-value-to-depth conversion.",
+                                                     "physical_feet_to_metres_factor":  0.3048
+                                                 },
+                         "source_citation":  {
+                                                 "provider":  "Iowa DNR / Iowa Geodata",
+                                                 "download_url":  "https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080105.zip",
+                                                 "original_retrieval_date":  null,
+                                                 "documentation_url":  "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true"
+                                             }
+                     },
+                     {
+                         "id":  "fema",
+                         "kind":  "vector",
+                         "pattern":  "IAFloodLayer/*.gdb",
+                         "layer":  "S_FLD_HAZ_AR",
+                         "date_label":  "NFHL snapshot filename dated 2026-09-27",
+                         "review":  "2026 mapping applied to 2025 crops; document temporal limitation."
+                     },
+                     {
+                         "id":  "counties",
+                         "kind":  "vector",
+                         "pattern":  "US_County_Boundaries.geojson",
+                         "review":  "Boundary vintage not verified; context only."
+                     },
+                     {
+                         "id":  "gnatsgo",
+                         "kind":  "soil_mapunits",
+                         "pattern":  "gNATSGO_10_01_2026/muraster_30m.tif",
+                         "date_label":  "Local gNATSGO package dated 2026-10-01; retain survey-specific sacatalog dates; not 2025 measurements",
+                         "crop_handoff":  "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\small test\\01_data_prep\\20261126T002115Z_5d7db3\\handoff.json",
+                         "review":  "Use supplied soil property aggregation and verify temporal applicability to 2025 crop year; no automatic damage scores.",
+                         "attribute_database":  "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\gNATSGO_10_01_2026\\gNATSGO_10_01_2026.gpkg"
+                     }
+                 ]
+}

@@ -1,0 +1,21 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Histograms>
+      <HistItem>
+        <HistMin>326380</HistMin>
+        <HistMax>3497915</HistMax>
+        <BucketCount>256</BucketCount>
+        <IncludeOutOfRange>0</IncludeOutOfRange>
+        <Approximate>0</Approximate>
+        <HistCounts>9715961|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|619662|0|0|0|0|5147|0|0|0|858792|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|13966|0|0|0|64291|0|528047|0|67764|0|0|0|0|0|0|0|0|0|0|0|0|0|0|5189|19387|0|0|0|0|0|0|2618689|0|68196|0|0|0|0|0|0|0|0|0|0|4272|0|17908|0|1772|0|0|0|0|0|0|0|0|764|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|127448|0|0|0|0|0|0|0|0|0|0|0|0|34509|0|0|0|0|0|0|0|60860|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|18107|0|0|0|0|0|21182|151265|0|0|0|0|54880|0|0|82303|0|0|0|0|0|0|0|0|0|0|23029</HistCounts>
+      </HistItem>
+    </Histograms>
+    <Metadata>
+      <MDI key="STATISTICS_MAXIMUM">3497915</MDI>
+      <MDI key="STATISTICS_MEAN">757521.08616996</MDI>
+      <MDI key="STATISTICS_MINIMUM">326380</MDI>
+      <MDI key="STATISTICS_STDDEV">704436.65343298</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">55.92</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

@@ -1,0 +1,8 @@
+row_type,hazard,event_or_scenario,intensity_band_or_threshold,vulnerability_type,exposed_acres,valued_acres,unvalued_acres,exposed_crop_value_usd,valuation_status
+total_separate_file,drought,supplied analysis period,N/A,low_or_very_low_water_storage,,0,0,,not_applicable
+total_separate_file,flood,supplied analysis period,N/A,poorly_or_very_poorly_drained_soil,,0,0,,not_applicable
+total_separate_file,hail,2025-07-03,1 to <2 in,hail_size_band,0,0,0,,unavailable
+total_separate_file,hail,2025-07-03,>0 to <1 in,hail_size_band,10.0,10.0,0,5000.0,valued
+total_separate_file,hail,2025-07-03,>=2 in,hail_size_band,20.0,0,20.0,,unavailable
+total_separate_file,heat,2025-07-01,Tmax >95 F,Tmax_above_95F_and_low_or_very_low_storage,30.0,10.0,20.0,5000.0,partial_total
+total_separate_file,heat,2025-07-02,Tmax >95 F,Tmax_above_95F_and_low_or_very_low_storage,30.0,10.0,20.0,5000.0,partial_total

@@ -1,0 +1,169 @@
+{
+  "agent": "exposure",
+  "aoi": {
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T204954Z_931f23\\inputs\\counties.gpkg"
+  },
+  "exposure_rows": [
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "hazard": "flood",
+      "period": "SYNTHETIC event",
+      "threshold": "SYNTHETIC intensity stratum",
+      "exposed_m2": 4000.0,
+      "exposed_acres": 0.9884215258686613,
+      "crop_area_m2": 10000.0,
+      "mapped_coverage_m2": 6000.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "SYNTHETIC FIXTURE - NOT OBSERVED"
+    },
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "hazard": "heat",
+      "period": "SYNTHETIC event",
+      "threshold": "SYNTHETIC intensity stratum",
+      "exposed_m2": 4000.0,
+      "exposed_acres": 0.9884215258686613,
+      "crop_area_m2": 10000.0,
+      "mapped_coverage_m2": 6000.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "SYNTHETIC FIXTURE - NOT OBSERVED"
+    },
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "hazard": "drought",
+      "period": "SYNTHETIC event",
+      "threshold": "SYNTHETIC intensity stratum",
+      "exposed_m2": 4000.0,
+      "exposed_acres": 0.9884215258686613,
+      "crop_area_m2": 10000.0,
+      "mapped_coverage_m2": 6000.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "SYNTHETIC FIXTURE - NOT OBSERVED"
+    },
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "hazard": "hail",
+      "period": "SYNTHETIC event",
+      "threshold": "SYNTHETIC intensity stratum",
+      "exposed_m2": 4000.0,
+      "exposed_acres": 0.9884215258686613,
+      "crop_area_m2": 10000.0,
+      "mapped_coverage_m2": 6000.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "SYNTHETIC FIXTURE - NOT OBSERVED"
+    },
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "hazard": "hurricane",
+      "period": "SYNTHETIC event",
+      "threshold": "SYNTHETIC intensity stratum",
+      "exposed_m2": 4000.0,
+      "exposed_acres": 0.9884215258686613,
+      "crop_area_m2": 10000.0,
+      "mapped_coverage_m2": 6000.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "SYNTHETIC FIXTURE - NOT OBSERVED"
+    },
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "hazard": "hail",
+      "period": "missing",
+      "threshold": "SYNTHETIC intensity stratum",
+      "exposed_m2": 4000.0,
+      "exposed_acres": 0.9884215258686613,
+      "crop_area_m2": 10000.0,
+      "mapped_coverage_m2": 6000.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "SYNTHETIC FIXTURE - NOT OBSERVED"
+    },
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "hazard": "hail",
+      "period": "wrong_units",
+      "threshold": "SYNTHETIC intensity stratum",
+      "exposed_m2": 4000.0,
+      "exposed_acres": 0.9884215258686613,
+      "crop_area_m2": 10000.0,
+      "mapped_coverage_m2": 6000.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "SYNTHETIC FIXTURE - NOT OBSERVED"
+    },
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "hazard": "hail",
+      "period": "partial",
+      "threshold": "SYNTHETIC intensity stratum",
+      "exposed_m2": 4000.0,
+      "exposed_acres": 0.9884215258686613,
+      "crop_area_m2": 10000.0,
+      "mapped_coverage_m2": 6000.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "SYNTHETIC FIXTURE - NOT OBSERVED"
+    },
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "hazard": "hail",
+      "period": "zero",
+      "threshold": "SYNTHETIC intensity stratum",
+      "exposed_m2": 0.0,
+      "exposed_acres": 0.0,
+      "crop_area_m2": 10000.0,
+      "mapped_coverage_m2": 6000.0,
+      "status": "mapped_overlap_only",
+      "source_reference": "SYNTHETIC FIXTURE - NOT OBSERVED"
+    },
+    {
+      "crop_code": 5,
+      "crop_name": "Soybeans",
+      "crop_year": 2025,
+      "hazard": "hail",
+      "period": "unavailable",
+      "threshold": "SYNTHETIC intensity stratum",
+      "exposed_m2": null,
+      "exposed_acres": null,
+      "crop_area_m2": 10000.0,
+      "mapped_coverage_m2": 6000.0,
+      "status": "unknown",
+      "source_reference": "SYNTHETIC FIXTURE - NOT OBSERVED"
+    }
+  ],
+  "stages": {
+    "flood": {
+      "status": "synthetic_fixture"
+    },
+    "heat": {
+      "status": "synthetic_fixture"
+    },
+    "drought": {
+      "status": "synthetic_fixture"
+    },
+    "hail": {
+      "status": "synthetic_fixture"
+    },
+    "hurricane": {
+      "status": "synthetic_fixture"
+    }
+  },
+  "source_provenance": {
+    "label": "SYNTHETIC FIXTURE ONLY"
+  },
+  "synthetic_data": true
+}

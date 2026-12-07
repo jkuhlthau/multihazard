@@ -1,0 +1,19 @@
+{
+  "flood_indicator_depth_cutoffs_ft": [
+    0,
+    1,
+    2,
+    3,
+    6
+  ],
+  "drought_storage_field": "aws0100wta",
+  "heat_storage_field": "aws0100wta",
+  "heat_tmax_threshold_f": 95,
+  "hail_band_cutoffs_inches": [
+    0,
+    1,
+    2
+  ],
+  "heat_exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T220917Z_c823fd\\small\\outputs\\02_exposure\\20261126T220953Z_18c966\\handoff.json",
+  "heat_soil_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261126T220917Z_c823fd\\wide\\outputs\\01_data_prep\\20261126T220920Z_81ffdf\\handoff.json"
+}

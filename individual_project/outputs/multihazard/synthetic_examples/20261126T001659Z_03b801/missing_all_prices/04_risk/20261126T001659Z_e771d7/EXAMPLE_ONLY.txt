@@ -1,0 +1,1 @@
+SYNTHETIC EXAMPLE ONLY. Fabricated geometry, crop acres and mocked NASS responses. Not USDA observations or pilot results. No network requests.

@@ -1,0 +1,11 @@
+Exposed crop value — valuation year 2025
+
+Main report rows: 668; upstream rows retained in audit: 7898
+Rows with valued acreage: 302
+Quick Stats key available: True
+
+Dollars are exposed crop value, not economic loss.
+Totals are independent per hazard/event/threshold. Do not sum nested thresholds or repeated dates.
+See hazard_value_summary.csv for independent totals; geographic_valuations.csv contains supporting detail and must not be added to the main rows.
+
+Crop product confirmation needed for: Spring Wheat (ID 23), Millet (ID 29), Peas (ID 53), Clover/Wildflowers (ID 58), Switchgrass (ID 60), Grapes (ID 69), Christmas Trees (ID 70), Other Tree Crops (ID 71), Pumpkins (ID 229). Ask which USDA products represent these crops.

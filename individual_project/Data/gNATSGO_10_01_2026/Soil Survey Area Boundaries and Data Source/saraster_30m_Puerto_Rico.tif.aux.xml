@@ -1,0 +1,61 @@
+<PAMDataset>
+  <Metadata domain="Esri"><MDI key="PyramidResamplingType">NEAREST</MDI></Metadata><PAMRasterBand band="1">
+    <Histograms>
+      <HistItem>
+        <HistMin>12735</HistMin>
+        <HistMax>12863</HistMax>
+        <BucketCount>256</BucketCount>
+        <IncludeOutOfRange>0</IncludeOutOfRange>
+        <Approximate>0</Approximate>
+        <HistCounts>2237652|0|2418428|0|2267510|0|0|0|1991289|0|4619887|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|127488|0</HistCounts>
+      </HistItem>
+    </Histograms>
+    <GDALRasterAttributeTable tableType="thematic">
+      <FieldDefn index="0">
+        <Name>Value</Name>
+        <Type typeAsString="Integer">0</Type>
+        <Usage usageAsString="MinMax">5</Usage>
+      </FieldDefn>
+      <FieldDefn index="1">
+        <Name>Count</Name>
+        <Type typeAsString="Real">1</Type>
+        <Usage usageAsString="PixelCount">1</Usage>
+      </FieldDefn>
+      <Row index="0">
+        <F>12735</F>
+        <F>2237652</F>
+      </Row>
+      <Row index="1">
+        <F>12736</F>
+        <F>2418428</F>
+      </Row>
+      <Row index="2">
+        <F>12737</F>
+        <F>2267510</F>
+      </Row>
+      <Row index="3">
+        <F>12739</F>
+        <F>1991289</F>
+      </Row>
+      <Row index="4">
+        <F>12740</F>
+        <F>4619887</F>
+      </Row>
+      <Row index="5">
+        <F>12862</F>
+        <F>127488</F>
+      </Row>
+      <Row index="6">
+        <F>12863</F>
+        <F>1521136</F>
+      </Row>
+    </GDALRasterAttributeTable>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">12735</MDI>
+      <MDI key="STATISTICS_MAXIMUM">12863</MDI>
+      <MDI key="STATISTICS_MEAN">12751.393863491</MDI>
+      <MDI key="STATISTICS_STDDEV">38.968565665274</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">55.92</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

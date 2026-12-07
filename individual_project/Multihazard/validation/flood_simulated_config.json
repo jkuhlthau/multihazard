@@ -1,0 +1,13 @@
+{
+    "data_prep_config":  "../data_prep/flood_run_config.json",
+    "risk_config":  "../risk/flood_simulated_config.json",
+    "risk_handoff":  "../../outputs/multihazard/04_risk/20261127T023733Z_376384/handoff.json",
+    "risk_run_id":  "20261127T023733Z_376384",
+    "soil_handoff":  "../../outputs/multihazard/01_data_prep/20261126T215130Z_5a2621/handoff.json",
+    "independent_gis_result":  null,
+    "acre_tolerance":  0.01,
+    "example_only":  false,
+    "vulnerability_handoffs":  {
+                                   "flood":  "../../outputs/multihazard/03_vulnerability/20261126T215445Z_cadb03/handoff.json"
+                               }
+}

@@ -1,0 +1,346 @@
+{
+  "agent": "data_prep",
+  "execution": "Sequential; no downstream agents executed",
+  "tool_sha256": "07b908b3fce988518126b315e3000078ea4fddfe0dbbe88bc78bf2e8e1502f85",
+  "package_versions": {
+    "rasterio": "1.5.1",
+    "geopandas": "1.1.4",
+    "pyogrio": "0.13.0",
+    "xarray": "2026.9.0",
+    "rioxarray": "0.23.0"
+  },
+  "crop_year": 2025,
+  "config": {
+    "crop_year": 2025,
+    "input_root": "../../Data",
+    "aoi": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\test_aoi_1km\\test_aoi_1km.shp",
+    "analysis_crs": "EPSG:5070",
+    "hail_reports": {
+      "patterns": [
+        "StormEvents_details*.csv/StormEvents_details*.csv",
+        "StormEvents_details*.csv"
+      ],
+      "timezone": "from_CZ_TIMEZONE"
+    },
+    "output_root": "../../outputs/multihazard",
+    "execution_order": [
+      "data_prep",
+      "exposure",
+      "vulnerability",
+      "risk",
+      "validation"
+    ],
+    "datasets": [
+      {
+        "id": "draft_dfirm_depth",
+        "kind": "raster",
+        "pattern": "DRAFT_DFIRM_Depth_01pct.tif",
+        "date_label": "Draft 1-percent scenario label; model vintage not verified; not observed 2025 flooding",
+        "source_citation": {
+          "local_file": "DRAFT_DFIRM_Depth_01pct.tif",
+          "user_supplied_origin_page": "https://idnr.engage.stantec.com/#/map-component",
+          "direct_download_url": null,
+          "retrieval_date": null
+        },
+        "review": "Physical depth unit documented as feet at product level; verify exact-file encoding/scaling, zero/NoData meaning and model vintage before quantitative vulnerability.",
+        "depth_unit_metadata": {
+          "units": "ft",
+          "source_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+          "metadata_api_url": "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+          "documentation_retrieved_at_utc": "2026-11-21T19:35:59.233982+00:00",
+          "basis": "Iowa DNR depth product description explicitly specifies feet; TIFF origin identified by user as the Iowa viewer. Exact-file encoding not independently verified.",
+          "encoding_status": "No numerical conversion; stored scale=1 and offset=0 retained. Additional encoding/scaling verification remains open.",
+          "physical_feet_to_metres_factor": 0.3048
+        }
+      },
+      {
+        "id": "crops",
+        "kind": "raster",
+        "pattern": "2025_10m_cdls/2025_10m_cdls.tif",
+        "date_label": "2025 crop year",
+        "units_label": "categorical crop codes",
+        "metadata": "2025_10m_cdls/metadata_CDL25_ISO_19115-3.xml"
+      },
+      {
+        "id": "flood_depth",
+        "kind": "raster",
+        "pattern": "Flood Depth 2025/*.jp2",
+        "date_label": "modeled scenario, not observed 2025 flooding",
+        "review": "Physical product units documented as feet. JP2 raw-value scaling, zero/background interpretation and detailed scenario definitions remain unresolved; no quantitative vulnerability conversion authorized.",
+        "depth_unit_metadata": {
+          "units": "ft",
+          "source_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+          "metadata_api_url": "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+          "documentation_retrieved_at_utc": "2026-11-21T19:35:59.233982+00:00",
+          "basis": "Iowa DNR compressed-depth download page explicitly documents feet; official watershed ZIP directory matches all eight local JP2 filenames and file sizes. Raw pixel encoding/scaling is not established by that statement.",
+          "encoding_status": "Unverified JP2 raw-value scaling; preserve stored values, scale and offset. Do not treat the unit label alone as a verified raw-value-to-depth conversion.",
+          "physical_feet_to_metres_factor": 0.3048
+        },
+        "source_citation": {
+          "provider": "Iowa DNR / Iowa Geodata",
+          "download_url": "https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080105.zip",
+          "original_retrieval_date": null,
+          "documentation_url": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true"
+        }
+      },
+      {
+        "id": "fema",
+        "kind": "vector",
+        "pattern": "IAFloodLayer/*.gdb",
+        "layer": "S_FLD_HAZ_AR",
+        "date_label": "NFHL snapshot filename dated 2026-09-27",
+        "review": "2026 mapping applied to 2025 crops; document temporal limitation."
+      },
+      {
+        "id": "counties",
+        "kind": "vector",
+        "pattern": "US_County_Boundaries.geojson",
+        "review": "Boundary vintage not verified; context only."
+      },
+      {
+        "id": "gnatsgo",
+        "kind": "soil_mapunits",
+        "pattern": "gNATSGO_10_01_2026/muraster_30m.tif",
+        "date_label": "Local gNATSGO package dated 2026-10-01; retain survey-specific sacatalog dates; not 2025 measurements",
+        "crop_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261122T203331Z_ae8031\\handoff.json",
+        "review": "Use supplied soil property aggregation and verify temporal applicability to 2025 crop year; no automatic damage scores.",
+        "attribute_database": "../../Data/gNATSGO_10_01_2026/gNATSGO_10_01_2026.gpkg"
+      }
+    ]
+  },
+  "aoi": {
+    "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\test_aoi_1km\\test_aoi_1km.shp",
+    "crs": "EPSG:32615",
+    "geometry_sha256": "29e0b8657f33449b1e59415268f8b0cd1822f087ebcb70ca90f809dad47c7418",
+    "selection": {
+      "layer": null,
+      "field": null,
+      "value": null
+    },
+    "repaired_geometries": 0,
+    "geodesic_area_km2": 1.0007068661753535,
+    "analysis_crs": "EPSG:5070",
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004704Z_fdf4a8\\aoi.gpkg"
+  },
+  "methods": {
+    "raster": "Native grids; all_touched=True; edge footprints require later exact AOI trimming",
+    "vector": "Source CRS recorded; EPSG:5070 exact geometry intersection; invalid geometry repaired",
+    "readiness": "Preparation checks only, not independent validation"
+  },
+  "records": [
+    {
+      "dataset": "crops",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\2025_10m_cdls.tif",
+      "issues": [],
+      "date_label": "2025 crop year",
+      "date_label_evidence": "Configuration/source filename; see embedded metadata where available",
+      "units_label": "categorical crop codes",
+      "crop_year": 2025,
+      "analysis_months": null,
+      "depth_unit_metadata": null,
+      "source_citation": null,
+      "file_bytes": 14919231017,
+      "metadata_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\metadata_CDL25_ISO_19115-3.xml",
+      "metadata_checks": {
+        "mentions_crop_year": true,
+        "mentions_EPSG_5070": true
+      },
+      "source_date_tokens": [],
+      "raster_sidecar": {
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\2025_10m_cdls.tif.xml",
+        "sha256": "0cd7d502a06b57e337526955c8fd8b491ae7d06be3a4d57e1ae7c920f47c54be",
+        "band_unit_statements": [],
+        "metadata_dates": [],
+        "interpretation": "Sidecar statements retained as evidence; not silently used to convert raw values."
+      },
+      "crs": "EPSG:5070",
+      "crs_axis_units": [
+        "metre",
+        "metre"
+      ],
+      "resolution": [
+        10.0,
+        10.0
+      ],
+      "source_nodata": null,
+      "source_bounds": [
+        -2417815.0,
+        158285.0,
+        2387275.0,
+        3321235.0
+      ],
+      "units": [
+        null
+      ],
+      "band_descriptions": [
+        "Layer_1"
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "source_extent_covers_aoi": true,
+      "band_metadata": [
+        {}
+      ],
+      "bands": [
+        {
+          "band": 1,
+          "aoi_selected_cells": 10215,
+          "source_mask_valid_cells": 10215,
+          "source_missing_or_nonfinite_inside_aoi": 0,
+          "outside_aoi_cells": 600,
+          "negative_values": 0,
+          "zero_values": 0,
+          "minimum": 1.0,
+          "maximum": 195.0
+        }
+      ],
+      "crop_code_pixel_counts": {
+        "1": 2798,
+        "4": 1,
+        "5": 5419,
+        "28": 245,
+        "36": 138,
+        "37": 17,
+        "121": 137,
+        "122": 136,
+        "123": 101,
+        "124": 87,
+        "131": 77,
+        "152": 1,
+        "176": 957,
+        "195": 101
+      },
+      "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004704Z_fdf4a8\\crops\\000_2025_10m_cdls.tif",
+      "status": "prepared"
+    }
+  ],
+  "status": "partial",
+  "crop_inventory": {
+    "status": "computed_from_mapped_crop_footprints",
+    "crop_types": [
+      {
+        "crop_code": 5,
+        "crop_name": "Soybeans",
+        "crop_year": 2025,
+        "area_m2": 532190.4577779588,
+        "area_ha": 53.219045777795884,
+        "area_acres": 131.50712608240786,
+        "pct_aoi": 53.1814536898885,
+        "pct_mapped_crop_area": 63.0888055572981,
+        "raster_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004704Z_fdf4a8\\crops\\000_2025_10m_cdls.tif",
+        "classification_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\metadata_CDL25_ISO_19115-3.xml"
+      },
+      {
+        "crop_code": 1,
+        "crop_name": "Corn",
+        "crop_year": 2025,
+        "area_m2": 272345.94976016646,
+        "area_ha": 27.234594976016645,
+        "area_acres": 67.29814980652338,
+        "pct_aoi": 27.215357402822736,
+        "pct_mapped_crop_area": 32.28539786390816,
+        "raster_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004704Z_fdf4a8\\crops\\000_2025_10m_cdls.tif",
+        "classification_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\metadata_CDL25_ISO_19115-3.xml"
+      },
+      {
+        "crop_code": 28,
+        "crop_name": "Oats",
+        "crop_year": 2025,
+        "area_m2": 23430.32596365083,
+        "area_ha": 2.343032596365083,
+        "area_acres": 5.789759635147966,
+        "pct_aoi": 2.3413775594127073,
+        "pct_mapped_crop_area": 2.777560659461529,
+        "raster_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004704Z_fdf4a8\\crops\\000_2025_10m_cdls.tif",
+        "classification_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\metadata_CDL25_ISO_19115-3.xml"
+      },
+      {
+        "crop_code": 36,
+        "crop_name": "Alfalfa",
+        "crop_year": 2025,
+        "area_m2": 13800.0,
+        "area_ha": 1.38,
+        "area_acres": 3.4100542642468814,
+        "pct_aoi": 1.379025215868605,
+        "pct_mapped_crop_area": 1.6359284612614329,
+        "raster_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004704Z_fdf4a8\\crops\\000_2025_10m_cdls.tif",
+        "classification_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\metadata_CDL25_ISO_19115-3.xml"
+      },
+      {
+        "crop_code": 37,
+        "crop_name": "Other Hay/Non Alfalfa",
+        "crop_year": 2025,
+        "area_m2": 1690.9358451515436,
+        "area_ha": 0.16909358451515435,
+        "area_acres": 0.4178393470526758,
+        "pct_aoi": 0.1689741426724688,
+        "pct_mapped_crop_area": 0.20045290400366417,
+        "raster_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004704Z_fdf4a8\\crops\\000_2025_10m_cdls.tif",
+        "classification_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\metadata_CDL25_ISO_19115-3.xml"
+      },
+      {
+        "crop_code": 4,
+        "crop_name": "Sorghum",
+        "crop_year": 2025,
+        "area_m2": 100.0,
+        "area_ha": 0.01,
+        "area_acres": 0.024710538146716532,
+        "pct_aoi": 0.009992936346873949,
+        "pct_mapped_crop_area": 0.011854554067111833,
+        "raster_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004704Z_fdf4a8\\crops\\000_2025_10m_cdls.tif",
+        "classification_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\metadata_CDL25_ISO_19115-3.xml"
+      }
+    ],
+    "crop_type_count": 6,
+    "total_crop_area_m2": 843557.6693469277,
+    "total_crop_acres": 208.4476396735255,
+    "aoi_area_m2": 1000706.8646172514,
+    "valid_raster_footprint_m2": 1000706.8646172676,
+    "outside_valid_raster_footprint_m2": 0,
+    "unknown_or_unclassified_codes": [],
+    "unknown_or_unclassified_m2": 0.0,
+    "landcover_area_m2_by_code": {
+      "1": 272345.94976016646,
+      "4": 100.0,
+      "5": 532190.4577779588,
+      "28": 23430.32596365083,
+      "36": 13800.0,
+      "37": 1690.9358451515436,
+      "121": 13108.76486059948,
+      "122": 13344.234454284888,
+      "123": 10100.0,
+      "124": 8637.631437915843,
+      "131": 7310.03912720058,
+      "152": 100.0,
+      "176": 94652.21606769874,
+      "195": 9896.3093226403
+    },
+    "measurement_crs": "EPSG:5070",
+    "m2_per_acre": 4046.8564224,
+    "crop_selection": "Planted crops, hay, seed crops, orchards and double crops; excludes fallow, pasture, background and non-crop land",
+    "method": "Native valid CDL pixel polygons; exact AOI intersection. Pixel footprints are not surveyed field boundaries.",
+    "sources": {
+      "prepared_raster": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004704Z_fdf4a8\\crops\\000_2025_10m_cdls.tif",
+      "classification_metadata": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\metadata_CDL25_ISO_19115-3.xml",
+      "raster_sha256": "3b2a8db301c060abe55b9842fc204d8f9191801cef0b8eb0e95a3dc575aa4fe0",
+      "metadata_sha256": "c9bf6a0cba1e951ef946f827137dc9d7ee1537dcaa5f5ec9bb7ab3aa39d0ecf5",
+      "retrieval_note": "Existing local files reused; no new download. Original download URL/time unavailable unless recorded in parent handoff.",
+      "original_raster": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\2025_10m_cdls\\2025_10m_cdls.tif"
+    },
+    "outputs": {
+      "table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004704Z_fdf4a8\\crop_inventory\\crop_summary.csv",
+      "spatial": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T004704Z_fdf4a8\\crop_inventory\\crop_areas.gpkg"
+    }
+  },
+  "hazard_readiness": {},
+  "partial_selection": [
+    "crops"
+  ],
+  "dataset_summaries": {},
+  "next_stage_authorized": false,
+  "completed_at_utc": "2026-11-26T00:47:04.332758+00:00"
+}

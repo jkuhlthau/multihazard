@@ -1,0 +1,73 @@
+{
+  "operation": "Add user-supplied D0/D1 one-weighted-week yield-loss parameters to existing drought exposure rows",
+  "created_at_utc": "2026-12-05T01:40:03.281404+00:00",
+  "county_geoid": "19169",
+  "source": "Kuwayama et al. (2019); DOI 10.1093/ajae/aay037; national dryland Drought monitor only, column (1)",
+  "source_model_file": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\vulnerability\\drought_yield_model.json",
+  "source_model_sha256": "2190304e38c1ae8684f6421ef9874b6020d97ae5d6c9f7988d1f5beb1a929b6e",
+  "coefficient_provenance": "Exact coefficients and model selection supplied by user; no additional coefficients searched or downloaded; paper not independently retrieved in this implementation.",
+  "verification_scope": "Checked arithmetic and exact saved user-supplied coefficients; paper not independently retrieved or checked in this update.",
+  "rounding_checks": [
+    {
+      "crop": "Corn",
+      "category": "D0",
+      "coefficient": -0.00142,
+      "user_fraction": "0.001419",
+      "calculated_full_precision": 0.0014189922770453036,
+      "matches_six_decimal_rounding": true
+    },
+    {
+      "crop": "Corn",
+      "category": "D1",
+      "coefficient": -0.00318,
+      "user_fraction": "0.003175",
+      "calculated_full_precision": 0.0031749491553138493,
+      "matches_six_decimal_rounding": true
+    },
+    {
+      "crop": "Soybeans",
+      "category": "D0",
+      "coefficient": -0.00184,
+      "user_fraction": "0.001838",
+      "calculated_full_precision": 0.0018383082377732471,
+      "matches_six_decimal_rounding": true
+    },
+    {
+      "crop": "Soybeans",
+      "category": "D1",
+      "coefficient": -0.00602,
+      "user_fraction": "0.006002",
+      "calculated_full_precision": 0.006001916106543547,
+      "matches_six_decimal_rounding": true
+    }
+  ],
+  "updated_supported_row_counts": {
+    "Corn D0": 25,
+    "Soybeans D0": 25,
+    "Corn D1": 2,
+    "Soybeans D1": 2
+  },
+  "new_columns": [
+    "drought_yield_loss_fraction_per_weighted_week",
+    "drought_log_yield_coefficient",
+    "drought_parameter_status"
+  ],
+  "original_backups": {
+    "final_results.csv": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T004813Z_numerical_64e381\\final_results.before_drought_category_fractions.csv",
+    "handoff.json": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T004813Z_numerical_64e381\\handoff.before_drought_category_fractions.json",
+    "summary.txt": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T004813Z_numerical_64e381\\summary.before_drought_category_fractions.txt"
+  },
+  "original_table_sha256": "9d8970b5873ffd9a5d8b29d89efea39a09d7f4184600c7317a731b735802ce26",
+  "updated_table_sha256": "42ab7c03d295475ed7cb7454aac55dd390f85fb5d23a605b63727d94f10d7b1c",
+  "row_count": 1101,
+  "validation_status": "PASS",
+  "checks": [
+    "All four fractions match 1-exp(beta) rounded to six decimals",
+    "All original rows retained in original order",
+    "All non-drought fields unchanged",
+    "Exposure acres, exposed values, damage fractions and dollar losses unchanged for every row",
+    "Unsupported crop fractions remain blank",
+    "Full-season drought sidecar unchanged; missing weeks and unknown coverage remain unresolved"
+  ],
+  "interpretation": "One-weighted-week parameters only. Do not sum these fractions or apply directly to drought-exposed value. The county-year model combines beta*weighted_weeks then uses baseline countywide crop value once."
+}

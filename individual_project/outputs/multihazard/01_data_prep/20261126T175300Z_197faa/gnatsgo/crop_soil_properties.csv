@@ -1,0 +1,150 @@
+crop_code,crop_name,raster_value,MUKEY,area_acres,muname,drclassdcd,drclasswettest,hydgrpdcd,aws025wta,aws050wta,aws0100wta,aws0150wta,wtdepannmin,attribute_join_status
+1,Corn,2550233,2550233,27.047953135188788,"Coland clay loam, 0 to 2 percent slopes, frequently flooded",Poorly drained,Poorly drained,C/D,4.57,9.08,18.09,27.09,0.0,both
+1,Corn,2550234,2550234,56.20918172821027,"Coland clay loam, 0 to 2 percent slopes, occasionally flooded",Poorly drained,Poorly drained,C/D,4.57,9.07,18.07,27.07,0.0,both
+1,Corn,2550238,2550238,24.384963850589276,"Clarion loam, 9 to 14 percent slopes, moderately eroded",Well drained,Well drained,B,5.23,10.45,20.56,29.56,122.0,both
+1,Corn,2550246,2550246,4.84326547675644,"Cylinder loam, 0 to 2 percent slopes",Somewhat poorly drained,Somewhat poorly drained,B/D,5.0,9.38,15.14,18.52,40.0,both
+1,Corn,2550252,2550252,8.673398889497504,"Biscay clay loam, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.49,8.8,15.8,18.88,10.0,both
+1,Corn,2550253,2550253,16.481928943859927,"Terril loam, 5 to 9 percent slopes",Moderately well drained,Moderately well drained,B,5.24,10.48,20.12,29.15,122.0,both
+1,Corn,2550254,2550254,0.8154477588416456,"Dickman sandy loam, 2 to 6 percent slopes",Somewhat excessively drained,Somewhat excessively drained,A,3.58,6.77,10.83,13.9,,both
+1,Corn,2550257,2550257,3.805422874594346,"Wadena loam, 0 to 2 percent slopes",Well drained,Well drained,B,4.4,8.78,15.3,19.67,,both
+1,Corn,2550258,2550258,3.5583174931271806,"Wadena loam, 2 to 6 percent slopes",Well drained,Well drained,B,4.33,8.63,15.21,19.71,,both
+1,Corn,2550271,2550271,2.68589065100734,"Spillville loam, 0 to 2 percent slopes, occasionally flooded",Somewhat poorly drained,Somewhat poorly drained,B/D,5.2,9.77,18.85,27.74,45.0,both
+1,Corn,2550272,2550272,13.195427370346628,"Spillville loam, 2 to 5 percent slopes",Moderately well drained,Moderately well drained,C,5.2,9.77,18.85,27.74,90.0,both
+1,Corn,2550275,2550275,1.0378426021620943,"Orthents, loamy",,,,,,,,,both
+1,Corn,2550277,2550277,7.449777866704929,"Blue Earth mucky silt loam, 0 to 1 percent slopes",Very poorly drained,Very poorly drained,B/D,5.36,10.7,21.31,31.95,0.0,both
+1,Corn,2550284,2550284,51.10659193232633,"Coland-Spillville complex, 2 to 5 percent slopes",Poorly drained,Poorly drained,C/D,4.88,9.72,19.2,27.05,0.0,both
+1,Corn,2550285,2550285,15.641770646871565,"Okoboji silty clay loam, 0 to 1 percent slopes",Very poorly drained,Very poorly drained,C/D,5.31,10.44,20.33,28.48,0.0,both
+1,Corn,2550295,2550295,0.09884215258686613,"Hawick gravelly sandy loam, 6 to 12 percent slopes",Excessively drained,Excessively drained,A,3.0,5.33,9.83,14.33,,both
+1,Corn,2550302,2550302,6.918950681080629,"Ridgeport sandy loam, 5 to 9 percent slopes, moderately eroded",Somewhat excessively drained,Somewhat excessively drained,A,2.75,5.08,7.94,8.94,,both
+1,Corn,2550308,2550308,160.33949400019236,"Okoboji mucky silt loam, 0 to 1 percent slopes",Very poorly drained,Very poorly drained,C/D,5.86,10.61,20.08,29.56,0.0,both
+1,Corn,2765522,2765522,1429.022210363292,"Clarion loam, Bemis moraine, 2 to 6 percent slopes",Well drained,Well drained,B,5.12,9.64,18.64,27.64,150.0,both
+1,Corn,2834849,2834849,913.4315884834906,"Nicollet loam, 1 to 3 percent slopes",Somewhat poorly drained,Somewhat poorly drained,B/D,5.21,10.04,19.04,28.04,50.0,both
+1,Corn,2835012,2835012,814.4866720125129,"Webster clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.57,9.12,18.15,27.17,15.0,both
+1,Corn,2835146,2835146,255.20054674002873,"Harps clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.68,9.86,18.93,27.95,15.0,both
+1,Corn,2877291,2877291,310.12462271033843,"Clarion loam, Bemis moraine, 6 to 10 percent slopes",Well drained,Well drained,B,5.04,9.54,18.54,27.54,150.0,both
+1,Corn,2877320,2877320,329.900218080176,"Clarion loam, Bemis moraine, 6 to 10 percent slopes, moderately eroded",Well drained,Well drained,B,4.57,9.07,18.07,27.07,150.0,both
+1,Corn,2916668,2916668,2.5204748909650863,"Storden loam, Bemis moraine, 6 to 10 percent slopes, moderately eroded",Well drained,Well drained,B,4.5,9.0,18.0,27.0,150.0,both
+1,Corn,2916691,2916691,82.12485942652002,"Storden loam, Bemis moraine, 10 to 16 percent slopes, moderately eroded",Well drained,Well drained,B,4.5,9.0,18.0,27.0,170.0,both
+1,Corn,2916721,2916721,7.5861352110419755,"Storden loam, Bemis moraine, 10 to 22 percent slopes, moderately eroded",Well drained,Well drained,B,4.53,9.03,18.03,27.03,,both
+1,Corn,2916764,2916764,2.446343276524937,"Belview loam, Bemis moraine, 16 to 30 percent slopes",Well drained,Well drained,B,5.19,9.76,18.91,27.88,,both
+1,Corn,2922007,2922007,1563.5075556846455,"Canisteo clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.58,9.18,17.96,27.0,15.0,both
+4,Sorghum,2550275,2550275,0.0741316144401496,"Orthents, loamy",,,,,,,,,both
+4,Sorghum,2765522,2765522,0.8401582969883621,"Clarion loam, Bemis moraine, 2 to 6 percent slopes",Well drained,Well drained,B,5.12,9.64,18.64,27.64,150.0,both
+4,Sorghum,2834849,2834849,0.3212369959073149,"Nicollet loam, 1 to 3 percent slopes",Somewhat poorly drained,Somewhat poorly drained,B/D,5.21,10.04,19.04,28.04,50.0,both
+4,Sorghum,2835012,2835012,0.9142899114285117,"Webster clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.57,9.12,18.15,27.17,15.0,both
+4,Sorghum,2916691,2916691,0.024710538146716532,"Storden loam, Bemis moraine, 10 to 16 percent slopes, moderately eroded",Well drained,Well drained,B,4.5,9.0,18.0,27.0,170.0,both
+4,Sorghum,2922007,2922007,0.34594753405403145,"Canisteo clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.58,9.18,17.96,27.0,15.0,both
+5,Soybeans,2550233,2550233,12.800058759999164,"Coland clay loam, 0 to 2 percent slopes, frequently flooded",Poorly drained,Poorly drained,C/D,4.57,9.08,18.09,27.09,0.0,both
+5,Soybeans,2550234,2550234,81.98223136422767,"Coland clay loam, 0 to 2 percent slopes, occasionally flooded",Poorly drained,Poorly drained,C/D,4.57,9.07,18.07,27.07,0.0,both
+5,Soybeans,2550238,2550238,33.07362988901131,"Clarion loam, 9 to 14 percent slopes, moderately eroded",Well drained,Well drained,B,5.23,10.45,20.56,29.56,122.0,both
+5,Soybeans,2550253,2550253,2.2046226965855054,"Terril loam, 5 to 9 percent slopes",Moderately well drained,Moderately well drained,B,5.24,10.48,20.12,29.15,122.0,both
+5,Soybeans,2550254,2550254,4.147369845860156,"Dickman sandy loam, 2 to 6 percent slopes",Somewhat excessively drained,Somewhat excessively drained,A,3.58,6.77,10.83,13.9,,both
+5,Soybeans,2550255,2550255,1.3343690599226927,"Dickman fine sandy loam, 5 to 9 percent slopes",Well drained,Well drained,A,3.5,6.98,12.36,15.36,,both
+5,Soybeans,2550271,2550271,4.9417849183081906,"Spillville loam, 0 to 2 percent slopes, occasionally flooded",Somewhat poorly drained,Somewhat poorly drained,B/D,5.2,9.77,18.85,27.74,45.0,both
+5,Soybeans,2550272,2550272,22.104078139888077,"Spillville loam, 2 to 5 percent slopes",Moderately well drained,Moderately well drained,C,5.2,9.77,18.85,27.74,90.0,both
+5,Soybeans,2550275,2550275,1.111974216602244,"Orthents, loamy",,,,,,,,,both
+5,Soybeans,2550284,2550284,65.94034212262481,"Coland-Spillville complex, 2 to 5 percent slopes",Poorly drained,Poorly drained,C/D,4.88,9.72,19.2,27.05,0.0,both
+5,Soybeans,2550285,2550285,22.01708948872443,"Okoboji silty clay loam, 0 to 1 percent slopes",Very poorly drained,Very poorly drained,C/D,5.31,10.44,20.33,28.48,0.0,both
+5,Soybeans,2550295,2550295,2.1992378950577716,"Hawick gravelly sandy loam, 6 to 12 percent slopes",Excessively drained,Excessively drained,A,3.0,5.33,9.83,14.33,,both
+5,Soybeans,2550300,2550300,0.058346575625961725,"Ridgeport sandy loam, 0 to 2 percent slopes",Somewhat excessively drained,Somewhat excessively drained,A,2.75,5.08,7.94,8.94,,both
+5,Soybeans,2550301,2550301,0.0741316144401496,"Ridgeport sandy loam, 2 to 5 percent slopes",Somewhat excessively drained,Somewhat excessively drained,A,2.75,5.08,7.94,8.94,,both
+5,Soybeans,2550303,2550303,1.7544482084168738,"Zenor sandy loam, 2 to 5 percent slopes",Somewhat excessively drained,Somewhat excessively drained,B,2.86,5.51,9.49,10.89,,both
+5,Soybeans,2550308,2550308,114.14356083786863,"Okoboji mucky silt loam, 0 to 1 percent slopes",Very poorly drained,Very poorly drained,C/D,5.86,10.61,20.08,29.56,0.0,both
+5,Soybeans,2550310,2550310,0.049421076293433064,Water,,,,,,,,,both
+5,Soybeans,2765522,2765522,1543.7242149058316,"Clarion loam, Bemis moraine, 2 to 6 percent slopes",Well drained,Well drained,B,5.12,9.64,18.64,27.64,150.0,both
+5,Soybeans,2834849,2834849,649.8476097630278,"Nicollet loam, 1 to 3 percent slopes",Somewhat poorly drained,Somewhat poorly drained,B/D,5.21,10.04,19.04,28.04,50.0,both
+5,Soybeans,2835012,2835012,862.7697621388794,"Webster clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.57,9.12,18.15,27.17,15.0,both
+5,Soybeans,2835146,2835146,277.17984952156365,"Harps clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.68,9.86,18.93,27.95,15.0,both
+5,Soybeans,2877291,2877291,313.06574027410204,"Clarion loam, Bemis moraine, 6 to 10 percent slopes",Well drained,Well drained,B,5.04,9.54,18.54,27.54,150.0,both
+5,Soybeans,2877320,2877320,269.3870811433298,"Clarion loam, Bemis moraine, 6 to 10 percent slopes, moderately eroded",Well drained,Well drained,B,4.57,9.07,18.07,27.07,150.0,both
+5,Soybeans,2916668,2916668,5.263344625250622,"Storden loam, Bemis moraine, 6 to 10 percent slopes, moderately eroded",Well drained,Well drained,B,4.5,9.0,18.0,27.0,150.0,both
+5,Soybeans,2916691,2916691,46.82781716854692,"Storden loam, Bemis moraine, 10 to 16 percent slopes, moderately eroded",Well drained,Well drained,B,4.5,9.0,18.0,27.0,170.0,both
+5,Soybeans,2916721,2916721,2.965264577605984,"Storden loam, Bemis moraine, 10 to 22 percent slopes, moderately eroded",Well drained,Well drained,B,4.53,9.03,18.03,27.03,,both
+5,Soybeans,2922007,2922007,1414.1890977321211,"Canisteo clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.58,9.18,17.96,27.0,15.0,both
+6,Sunflower,2877320,2877320,0.024710538146716532,"Clarion loam, Bemis moraine, 6 to 10 percent slopes, moderately eroded",Well drained,Well drained,B,4.57,9.07,18.07,27.07,150.0,both
+12,Sweet Corn,2550275,2550275,0.17297376702701572,"Orthents, loamy",,,,,,,,,both
+12,Sweet Corn,2550308,2550308,0.34594753405403145,"Okoboji mucky silt loam, 0 to 1 percent slopes",Very poorly drained,Very poorly drained,C/D,5.86,10.61,20.08,29.56,0.0,both
+12,Sweet Corn,2765522,2765522,2.248596521952803,"Clarion loam, Bemis moraine, 2 to 6 percent slopes",Well drained,Well drained,B,5.12,9.64,18.64,27.64,150.0,both
+12,Sweet Corn,2834849,2834849,0.24710538146716532,"Nicollet loam, 1 to 3 percent slopes",Somewhat poorly drained,Somewhat poorly drained,B/D,5.21,10.04,19.04,28.04,50.0,both
+12,Sweet Corn,2835012,2835012,0.9637109877219447,"Webster clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.57,9.12,18.15,27.17,15.0,both
+12,Sweet Corn,2835146,2835146,1.0678941755758076,"Harps clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.68,9.86,18.93,27.95,15.0,both
+12,Sweet Corn,2922007,2922007,1.3590795980694093,"Canisteo clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.58,9.18,17.96,27.0,15.0,both
+24,Winter Wheat,2765522,2765522,0.049421076293433064,"Clarion loam, Bemis moraine, 2 to 6 percent slopes",Well drained,Well drained,B,5.12,9.64,18.64,27.64,150.0,both
+24,Winter Wheat,2835012,2835012,0.049421076293433064,"Webster clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.57,9.12,18.15,27.17,15.0,both
+24,Winter Wheat,2922007,2922007,0.049421076293433064,"Canisteo clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.58,9.18,17.96,27.0,15.0,both
+27,Rye,2550233,2550233,0.049421076293433064,"Coland clay loam, 0 to 2 percent slopes, frequently flooded",Poorly drained,Poorly drained,C/D,4.57,9.08,18.09,27.09,0.0,both
+27,Rye,2765522,2765522,0.19768430517373226,"Clarion loam, Bemis moraine, 2 to 6 percent slopes",Well drained,Well drained,B,5.12,9.64,18.64,27.64,150.0,both
+27,Rye,2916721,2916721,0.17297376702701572,"Storden loam, Bemis moraine, 10 to 22 percent slopes, moderately eroded",Well drained,Well drained,B,4.53,9.03,18.03,27.03,,both
+27,Rye,2922007,2922007,0.0741316144401496,"Canisteo clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.58,9.18,17.96,27.0,15.0,both
+28,Oats,2550272,2550272,1.7297376702701572,"Spillville loam, 2 to 5 percent slopes",Moderately well drained,Moderately well drained,C,5.2,9.77,18.85,27.74,90.0,both
+28,Oats,2550275,2550275,0.19768430517373226,"Orthents, loamy",,,,,,,,,both
+28,Oats,2550285,2550285,0.049421076293433064,"Okoboji silty clay loam, 0 to 1 percent slopes",Very poorly drained,Very poorly drained,C/D,5.31,10.44,20.33,28.48,0.0,both
+28,Oats,2550308,2550308,2.0015535898840393,"Okoboji mucky silt loam, 0 to 1 percent slopes",Very poorly drained,Very poorly drained,C/D,5.86,10.61,20.08,29.56,0.0,both
+28,Oats,2765522,2765522,14.726494850322553,"Clarion loam, Bemis moraine, 2 to 6 percent slopes",Well drained,Well drained,B,5.12,9.64,18.64,27.64,150.0,both
+28,Oats,2834849,2834849,27.70568140196202,"Nicollet loam, 1 to 3 percent slopes",Somewhat poorly drained,Somewhat poorly drained,B/D,5.21,10.04,19.04,28.04,50.0,both
+28,Oats,2835012,2835012,28.251436789877346,"Webster clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.57,9.12,18.15,27.17,15.0,both
+28,Oats,2835146,2835146,5.55987108301122,"Harps clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.68,9.86,18.93,27.95,15.0,both
+28,Oats,2877291,2877291,5.263344625250622,"Clarion loam, Bemis moraine, 6 to 10 percent slopes",Well drained,Well drained,B,5.04,9.54,18.54,27.54,150.0,both
+28,Oats,2877320,2877320,0.17297376702701572,"Clarion loam, Bemis moraine, 6 to 10 percent slopes, moderately eroded",Well drained,Well drained,B,4.57,9.07,18.07,27.07,150.0,both
+28,Oats,2916691,2916691,0.024710538146716532,"Storden loam, Bemis moraine, 10 to 16 percent slopes, moderately eroded",Well drained,Well drained,B,4.5,9.0,18.0,27.0,170.0,both
+28,Oats,2922007,2922007,16.328294900245016,"Canisteo clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.58,9.18,17.96,27.0,15.0,both
+36,Alfalfa,2550233,2550233,2.643072670402588,"Coland clay loam, 0 to 2 percent slopes, frequently flooded",Poorly drained,Poorly drained,C/D,4.57,9.08,18.09,27.09,0.0,both
+36,Alfalfa,2550234,2550234,5.930529155211968,"Coland clay loam, 0 to 2 percent slopes, occasionally flooded",Poorly drained,Poorly drained,C/D,4.57,9.07,18.07,27.07,0.0,both
+36,Alfalfa,2550238,2550238,2.2980800476446377,"Clarion loam, 9 to 14 percent slopes, moderately eroded",Well drained,Well drained,B,5.23,10.45,20.56,29.56,122.0,both
+36,Alfalfa,2550246,2550246,1.5062590347130436,"Cylinder loam, 0 to 2 percent slopes",Somewhat poorly drained,Somewhat poorly drained,B/D,5.0,9.38,15.14,18.52,40.0,both
+36,Alfalfa,2550253,2550253,3.1382383446329998,"Terril loam, 5 to 9 percent slopes",Moderately well drained,Moderately well drained,B,5.24,10.48,20.12,29.15,122.0,both
+36,Alfalfa,2550271,2550271,5.708134311891519,"Spillville loam, 0 to 2 percent slopes, occasionally flooded",Somewhat poorly drained,Somewhat poorly drained,B/D,5.2,9.77,18.85,27.74,45.0,both
+36,Alfalfa,2550300,2550300,1.7544482084168738,"Ridgeport sandy loam, 0 to 2 percent slopes",Somewhat excessively drained,Somewhat excessively drained,A,2.75,5.08,7.94,8.94,,both
+36,Alfalfa,2550308,2550308,1.1366847547489605,"Okoboji mucky silt loam, 0 to 1 percent slopes",Very poorly drained,Very poorly drained,C/D,5.86,10.61,20.08,29.56,0.0,both
+36,Alfalfa,2765522,2765522,20.18145722624946,"Clarion loam, Bemis moraine, 2 to 6 percent slopes",Well drained,Well drained,B,5.12,9.64,18.64,27.64,150.0,both
+36,Alfalfa,2834849,2834849,2.4516519174208047,"Nicollet loam, 1 to 3 percent slopes",Somewhat poorly drained,Somewhat poorly drained,B/D,5.21,10.04,19.04,28.04,50.0,both
+36,Alfalfa,2835012,2835012,8.062940003271482,"Webster clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.57,9.12,18.15,27.17,15.0,both
+36,Alfalfa,2835146,2835146,0.6671845299613464,"Harps clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.68,9.86,18.93,27.95,15.0,both
+36,Alfalfa,2877291,2877291,2.9989418055085624,"Clarion loam, Bemis moraine, 6 to 10 percent slopes",Well drained,Well drained,B,5.04,9.54,18.54,27.54,150.0,both
+36,Alfalfa,2877320,2877320,12.948321988879464,"Clarion loam, Bemis moraine, 6 to 10 percent slopes, moderately eroded",Well drained,Well drained,B,4.57,9.07,18.07,27.07,150.0,both
+36,Alfalfa,2916668,2916668,0.09884215258686613,"Storden loam, Bemis moraine, 6 to 10 percent slopes, moderately eroded",Well drained,Well drained,B,4.5,9.0,18.0,27.0,150.0,both
+36,Alfalfa,2916691,2916691,6.0046607696521175,"Storden loam, Bemis moraine, 10 to 16 percent slopes, moderately eroded",Well drained,Well drained,B,4.5,9.0,18.0,27.0,170.0,both
+36,Alfalfa,2922007,2922007,9.04764955131989,"Canisteo clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.58,9.18,17.96,27.0,15.0,both
+37,Other Hay/Non Alfalfa,2550233,2550233,4.732709205347678,"Coland clay loam, 0 to 2 percent slopes, frequently flooded",Poorly drained,Poorly drained,C/D,4.57,9.08,18.09,27.09,0.0,both
+37,Other Hay/Non Alfalfa,2550234,2550234,2.1498168187643385,"Coland clay loam, 0 to 2 percent slopes, occasionally flooded",Poorly drained,Poorly drained,C/D,4.57,9.07,18.07,27.07,0.0,both
+37,Other Hay/Non Alfalfa,2550238,2550238,0.1482632288802992,"Clarion loam, 9 to 14 percent slopes, moderately eroded",Well drained,Well drained,B,5.23,10.45,20.56,29.56,122.0,both
+37,Other Hay/Non Alfalfa,2550246,2550246,0.024710538146716532,"Cylinder loam, 0 to 2 percent slopes",Somewhat poorly drained,Somewhat poorly drained,B/D,5.0,9.38,15.14,18.52,40.0,both
+37,Other Hay/Non Alfalfa,2550253,2550253,0.34594753405403145,"Terril loam, 5 to 9 percent slopes",Moderately well drained,Moderately well drained,B,5.24,10.48,20.12,29.15,122.0,both
+37,Other Hay/Non Alfalfa,2550272,2550272,0.049421076293433064,"Spillville loam, 2 to 5 percent slopes",Moderately well drained,Moderately well drained,C,5.2,9.77,18.85,27.74,90.0,both
+37,Other Hay/Non Alfalfa,2550275,2550275,0.024710538146716532,"Orthents, loamy",,,,,,,,,both
+37,Other Hay/Non Alfalfa,2550284,2550284,1.1366847547489605,"Coland-Spillville complex, 2 to 5 percent slopes",Poorly drained,Poorly drained,C/D,4.88,9.72,19.2,27.05,0.0,both
+37,Other Hay/Non Alfalfa,2550295,2550295,0.024710538146716532,"Hawick gravelly sandy loam, 6 to 12 percent slopes",Excessively drained,Excessively drained,A,3.0,5.33,9.83,14.33,,both
+37,Other Hay/Non Alfalfa,2550308,2550308,0.8401582969883621,"Okoboji mucky silt loam, 0 to 1 percent slopes",Very poorly drained,Very poorly drained,C/D,5.86,10.61,20.08,29.56,0.0,both
+37,Other Hay/Non Alfalfa,2765522,2765522,4.423186328262259,"Clarion loam, Bemis moraine, 2 to 6 percent slopes",Well drained,Well drained,B,5.12,9.64,18.64,27.64,150.0,both
+37,Other Hay/Non Alfalfa,2834849,2834849,1.6215135644877972,"Nicollet loam, 1 to 3 percent slopes",Somewhat poorly drained,Somewhat poorly drained,B/D,5.21,10.04,19.04,28.04,50.0,both
+37,Other Hay/Non Alfalfa,2835012,2835012,4.274923099381961,"Webster clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.57,9.12,18.15,27.17,15.0,both
+37,Other Hay/Non Alfalfa,2835146,2835146,0.370658072200748,"Harps clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.68,9.86,18.93,27.95,15.0,both
+37,Other Hay/Non Alfalfa,2877291,2877291,1.8038692847103068,"Clarion loam, Bemis moraine, 6 to 10 percent slopes",Well drained,Well drained,B,5.04,9.54,18.54,27.54,150.0,both
+37,Other Hay/Non Alfalfa,2877320,2877320,1.1366847547489605,"Clarion loam, Bemis moraine, 6 to 10 percent slopes, moderately eroded",Well drained,Well drained,B,4.57,9.07,18.07,27.07,150.0,both
+37,Other Hay/Non Alfalfa,2916668,2916668,0.049421076293433064,"Storden loam, Bemis moraine, 6 to 10 percent slopes, moderately eroded",Well drained,Well drained,B,4.5,9.0,18.0,27.0,150.0,both
+37,Other Hay/Non Alfalfa,2916691,2916691,1.0658590203537484,"Storden loam, Bemis moraine, 10 to 16 percent slopes, moderately eroded",Well drained,Well drained,B,4.5,9.0,18.0,27.0,170.0,both
+37,Other Hay/Non Alfalfa,2916721,2916721,0.4695002247876141,"Storden loam, Bemis moraine, 10 to 22 percent slopes, moderately eroded",Well drained,Well drained,B,4.53,9.03,18.03,27.03,,both
+37,Other Hay/Non Alfalfa,2922007,2922007,4.620870633435992,"Canisteo clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.58,9.18,17.96,27.0,15.0,both
+42,Dry Beans,2922007,2922007,0.09884215258686613,"Canisteo clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.58,9.18,17.96,27.0,15.0,both
+58,Clover/Wildflowers,2550308,2550308,0.024710538146716532,"Okoboji mucky silt loam, 0 to 1 percent slopes",Very poorly drained,Very poorly drained,C/D,5.86,10.61,20.08,29.56,0.0,both
+59,Sod/Grass Seed,2550253,2550253,0.024710538146716532,"Terril loam, 5 to 9 percent slopes",Moderately well drained,Moderately well drained,B,5.24,10.48,20.12,29.15,122.0,both
+59,Sod/Grass Seed,2765522,2765522,1.0131320640153778,"Clarion loam, Bemis moraine, 2 to 6 percent slopes",Well drained,Well drained,B,5.12,9.64,18.64,27.64,150.0,both
+59,Sod/Grass Seed,2834849,2834849,0.17297376702701572,"Nicollet loam, 1 to 3 percent slopes",Somewhat poorly drained,Somewhat poorly drained,B/D,5.21,10.04,19.04,28.04,50.0,both
+59,Sod/Grass Seed,2835012,2835012,0.8895793732817951,"Webster clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.57,9.12,18.15,27.17,15.0,both
+59,Sod/Grass Seed,2835146,2835146,0.049421076293433064,"Harps clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.68,9.86,18.93,27.95,15.0,both
+59,Sod/Grass Seed,2916691,2916691,0.24710538146716532,"Storden loam, Bemis moraine, 10 to 16 percent slopes, moderately eroded",Well drained,Well drained,B,4.5,9.0,18.0,27.0,170.0,both
+59,Sod/Grass Seed,2922007,2922007,0.19768430517373226,"Canisteo clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.58,9.18,17.96,27.0,15.0,both
+60,Switchgrass,2550233,2550233,0.024710538146716532,"Coland clay loam, 0 to 2 percent slopes, frequently flooded",Poorly drained,Poorly drained,C/D,4.57,9.08,18.09,27.09,0.0,both
+60,Switchgrass,2550246,2550246,0.1482632288802992,"Cylinder loam, 0 to 2 percent slopes",Somewhat poorly drained,Somewhat poorly drained,B/D,5.0,9.38,15.14,18.52,40.0,both
+60,Switchgrass,2916691,2916691,0.2223948433204488,"Storden loam, Bemis moraine, 10 to 16 percent slopes, moderately eroded",Well drained,Well drained,B,4.5,9.0,18.0,27.0,170.0,both
+68,Apples,2550233,2550233,0.049421076293433064,"Coland clay loam, 0 to 2 percent slopes, frequently flooded",Poorly drained,Poorly drained,C/D,4.57,9.08,18.09,27.09,0.0,both
+68,Apples,2765522,2765522,0.049421076293433064,"Clarion loam, Bemis moraine, 2 to 6 percent slopes",Well drained,Well drained,B,5.12,9.64,18.64,27.64,150.0,both
+68,Apples,2834849,2834849,0.049421076293433064,"Nicollet loam, 1 to 3 percent slopes",Somewhat poorly drained,Somewhat poorly drained,B/D,5.21,10.04,19.04,28.04,50.0,both
+68,Apples,2835012,2835012,0.12355269073358266,"Webster clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.57,9.12,18.15,27.17,15.0,both
+68,Apples,2877291,2877291,0.024710538146716532,"Clarion loam, Bemis moraine, 6 to 10 percent slopes",Well drained,Well drained,B,5.04,9.54,18.54,27.54,150.0,both
+68,Apples,2916691,2916691,0.024710538146716532,"Storden loam, Bemis moraine, 10 to 16 percent slopes, moderately eroded",Well drained,Well drained,B,4.5,9.0,18.0,27.0,170.0,both
+68,Apples,2922007,2922007,0.12355269073358266,"Canisteo clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.58,9.18,17.96,27.0,15.0,both
+205,Triticale,2550233,2550233,0.09884215258686613,"Coland clay loam, 0 to 2 percent slopes, frequently flooded",Poorly drained,Poorly drained,C/D,4.57,9.08,18.09,27.09,0.0,both
+205,Triticale,2765522,2765522,0.5189213010810472,"Clarion loam, Bemis moraine, 2 to 6 percent slopes",Well drained,Well drained,B,5.12,9.64,18.64,27.64,150.0,both
+205,Triticale,2835012,2835012,0.1482632288802992,"Webster clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.57,9.12,18.15,27.17,15.0,both
+205,Triticale,2922007,2922007,1.21081636918911,"Canisteo clay loam, Bemis moraine, 0 to 2 percent slopes",Poorly drained,Poorly drained,C/D,4.58,9.18,17.96,27.0,15.0,both

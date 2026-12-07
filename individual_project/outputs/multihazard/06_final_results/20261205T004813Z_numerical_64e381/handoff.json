@@ -1,0 +1,1579 @@
+{
+  "source_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\04_risk\\20261128T173209Z_5b1164\\exposed_crop_value_by_intensity.handoff.json",
+  "source_handoff_sha256": "1bb5b306a49895b2a8dd9588643fa2fbf9b0ae00dddc5acf17a17251c732f558",
+  "source_table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\04_risk\\20261128T173209Z_5b1164\\exposed_crop_value_by_intensity.csv",
+  "source_table_sha256": "5cd0f8054a7ed4aa0d9e3e479f78618df2ba0408490e7774fd304f8fb018841f",
+  "exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\02_exposure\\20261128T040219Z_6d35aa\\handoff.json",
+  "exposure_sha256": "bdd1509d55aecc791ec2cf939aba766449abf8ac51bc5a5b03bb79ec7673e3d9",
+  "reference_original": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\vulnerability\\vulnerability_reference.csv",
+  "reference_snapshot": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261205T004813Z_numerical_64e381\\vulnerability_reference.csv",
+  "reference_sha256": "b497b717a09817790051b531e80216766a3cff5fcf69a300dbeff7c06ae57274",
+  "created_at_utc": "2026-12-05T00:48:13.050909+00:00",
+  "assessment": "user_provided_numerical_vulnerability",
+  "run_id": "20261205T004813Z_numerical_64e381",
+  "row_count": 709,
+  "aoi": {
+    "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\US_County_Boundaries.geojson",
+    "crs": "EPSG:4326",
+    "geometry_sha256": "c161c9fb61397ab1a571a856dec90c1e072a5dc31f3e5b0e96d02ce8dd6b82c5",
+    "selection": {
+      "layer": null,
+      "field": "GEOID",
+      "value": "19169"
+    },
+    "repaired_geometries": 0,
+    "geodesic_area_km2": 1485.7454029092785,
+    "analysis_crs": "EPSG:5070",
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261128T034627Z_3ffed3\\aoi.gpkg"
+  },
+  "tool_sha256": {
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\numerical_workflow.py": "685320597c2ed1c075f818ceb5e8964913072a00b84ea2805d3edf029f95cc20",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\vulnerability\\reference.py": "7e2e436fa4f7313be3cfb07b038c2250a31c6f7dc7f0eb99197a079e08859796",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\risk\\numerical_loss.py": "d6185e0a3e691826d6f4a211bbac987c33bfc66fe5d297cce482902b61ebe1a8",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\validation\\numerical.py": "b7b333050885c3df63b79830c09f870016d7cf76c075e92a4684a38ed028733b"
+  },
+  "limitations": [
+    "No aggregate of repeated dates, nested thresholds or overlapping hazards.",
+    "Coverage qualifiers and original valuation fields are retained.",
+    "Internal parameter/arithmetic audit is not independent GIS or scientific validation."
+  ],
+  "agent": "final_results",
+  "risk_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\04_risk\\20261205T004813Z_numerical_64e381\\handoff.json",
+  "risk_sha256": "4542e8d79855875aef801dee899c408a1a4be3320ec33aa0b7117c2c5f89114c",
+  "validation_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\05_validation\\20261205T004813Z_numerical_64e381\\handoff.json",
+  "validation_sha256": "50ce492166509da607be2397477d96b046baea2b125b94492cb0de12d147d5f8",
+  "validation_status": "INCOMPLETE",
+  "table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T004813Z_numerical_64e381\\final_results.csv",
+  "table_sha256": "607bfbc6d8d96c384275e8e1fbe2a409e448c6dd8be271d9cbdbc4fe37455f59",
+  "final_row_count": 1113,
+  "annual_hail_row_type": "county_year_hail",
+  "county_year_hail": {
+    "table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T004813Z_numerical_64e381\\hail_county_year_results.csv",
+    "table_sha256": "b91bc87ac127a6f720b177700cd120e3acf30a31b73f7f60df9d157e32453ecd",
+    "risk_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\04_risk\\20261205T004813Z_numerical_64e381\\hail_county_year_risk.handoff.json",
+    "risk_sha256": "54b439169f5508464e74a17ed9d240ef13b474b98f276bd6566f1e9ed694771e",
+    "validation": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\05_validation\\20261205T004813Z_numerical_64e381\\hail_yield_validation.json",
+    "validation_sha256": "55d764503fb03d9f7e63928326f1d1291270fdabfb5e37a46c4cb727db69ec44",
+    "status": "INCOMPLETE",
+    "size_rows_source_table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T005646Z_numerical_17863c\\final_results.csv",
+    "size_rows_source_table_sha256": "3b6bf823c5805d9f015ec10f93f1d8cb7e1f46480aa384f64f5601bdbbfd9a13",
+    "size_row_type": "county_year_hail_size",
+    "size_aggregation": "nonadditive size-only diagnostics; do not sum with annual totals"
+  },
+  "county_year_drought": {
+    "table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T004813Z_numerical_64e381\\drought_county_year_results.csv",
+    "table_sha256": "c2b0be0001c0dcec2f4981dd29b7899ca3d1c2aeb5e935c6b2d7cd8f627eebe2",
+    "risk_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\04_risk\\20261205T004813Z_numerical_64e381\\drought_county_year_risk.handoff.json",
+    "risk_sha256": "4b66c5838ef1af3d586e222f9c0b3fb94affd0cbad3a25f9b54d37d557792d63",
+    "validation": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\05_validation\\20261205T004813Z_numerical_64e381\\drought_yield_validation.json",
+    "validation_sha256": "1ebd5db07414c36396fa6a43422328db42eb853bc333c5e190b0bc19f7455c4a",
+    "status": "INCOMPLETE",
+    "partial_period_rows_in_final": {
+      "row_type": "county_period_drought",
+      "window_start": "2025-01-07",
+      "window_end": "2025-04-15",
+      "status": "partial_crop_year",
+      "full_crop_year_sidecar_unchanged": true
+    }
+  },
+  "detail_row_count": 1079,
+  "postprocessing_updates": [
+    {
+      "operation": "Replace spatial hail detail rows with corrected Story County five-band results",
+      "created_at_utc": "2026-12-05T01:25:35.875871+00:00",
+      "county_geoid": "19169",
+      "source_csv": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261205T011653Z_d343dc\\hail_vulnerability.csv",
+      "source_csv_sha256": "832745532917a7c8e94b96764e768f76ddadd649151fd6b57ac1a5f7d59de2e5",
+      "source_audit_csv": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261205T011653Z_d343dc\\hail_vulnerability_audit.csv",
+      "source_audit_sha256": "69de091caf4302be60e9ffa72548c798f80508ac8eaee07395fc7f99dc52a789",
+      "source_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261205T011653Z_d343dc\\handoff.json",
+      "source_handoff_sha256": "580f7b91c9a55b4b6ec8243ec11a639941b7436796cb56e96ec9b2ce68a8a582",
+      "original_table_backup": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T004813Z_numerical_64e381\\final_results.before_story_hail_5bands.csv",
+      "original_table_sha256": "33c68f286e89fbdb837841af563745ee6880421a0c8add15c7ea1bf2789e0ccd",
+      "updated_table_sha256": "9d8970b5873ffd9a5d8b29d89efea39a09d7f4184600c7317a731b735802ce26",
+      "removed_spatial_hail_rows": 135,
+      "inserted_spatial_hail_rows": 505,
+      "preserved_rows": 596,
+      "preserved_non_hail_rows": 574,
+      "preserved_county_year_hail_rows": 22,
+      "final_row_count": 1101,
+      "events": [
+        "2025-03-14",
+        "2025-03-19",
+        "2025-04-23",
+        "2025-05-19",
+        "2025-06-20"
+      ],
+      "bands": [
+        ">0 to <0.5 in",
+        "0.5 to <1 in",
+        "1 to <1.5 in",
+        "1.5 to <2 in",
+        ">=2 in"
+      ],
+      "valuation": "Recalculated corrected exposed acres times unchanged matching crop/year yield and price benchmarks from original final results; missing benchmarks remain blank.",
+      "loss_scope": "No county-year hail fraction applied to spatial rows. Existing annual hail model rows and all non-hail results are unchanged.",
+      "validation_status": "PASS",
+      "checks": [
+        "Same Story County GEOID and AOI geometry",
+        "Unique crop/event/band keys and exact source matching",
+        "Five bands per included crop/event",
+        "Band totals match parent exposure",
+        "Known coverage plus unknown coverage equals crop acreage",
+        "Exposure percentages verified",
+        "Compatible yield and price units",
+        "All non-replaced rows retain every original field value",
+        "Spatial loss remains blank without compatible spatial damage fractions"
+      ],
+      "spatial_valuation_status_counts": {
+        "valued": 290,
+        "benchmark_unavailable": 215
+      },
+      "upstream_validation_note": "Existing validation_handoff validates the original upstream numerical run. This audit validates only the final CSV hail replacement; overall INCOMPLETE status is retained.",
+      "replacement_validation": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T004813Z_numerical_64e381\\story_hail_replacement_validation.json",
+      "replacement_validation_sha256": "c4020e57085cc754c7bd1a56e9ad49bd2aa2053af8c862f2d052d3880433521c"
+    },
+    {
+      "operation": "Add user-supplied D0/D1 one-weighted-week yield-loss parameters to existing drought exposure rows",
+      "created_at_utc": "2026-12-05T01:40:03.281404+00:00",
+      "validation": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T004813Z_numerical_64e381\\drought_category_fractions_validation.json",
+      "validation_sha256": "71f600403bd607244a5f906a57e30096a294fdc01af074c7d2d58759bbe3afbc",
+      "table_sha256": "42ab7c03d295475ed7cb7454aac55dd390f85fb5d23a605b63727d94f10d7b1c",
+      "previous_table_sha256": "9d8970b5873ffd9a5d8b29d89efea39a09d7f4184600c7317a731b735802ce26"
+    },
+    {
+      "operation": "Consolidate ten missing county-year hail-size model rows from existing Story County final results",
+      "created_at_utc": "2026-12-05T01:46:52.528611+00:00",
+      "source_table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T005646Z_numerical_17863c\\final_results.csv",
+      "source_table_sha256": "3b6bf823c5805d9f015ec10f93f1d8cb7e1f46480aa384f64f5601bdbbfd9a13",
+      "previous_table_sha256": "42ab7c03d295475ed7cb7454aac55dd390f85fb5d23a605b63727d94f10d7b1c",
+      "added_row_type": "county_year_hail_size",
+      "added_row_count": 10,
+      "original_rows_preserved": 1101,
+      "final_row_count": 1111,
+      "aggregation_role": "nonadditive_size_diagnostic_do_not_sum",
+      "validation": "PASS: matched county/year/AOI and baseline values; copied fractions and dollar amounts exactly; checked fraction times baseline value; all existing rows unchanged; historical backup unchanged",
+      "added_row_keys": [
+        [
+          "county_year_hail_size",
+          "1",
+          "2025",
+          "hail",
+          "2025 April-September reported county hail events",
+          "Hail - diam < 0.5 inch"
+        ],
+        [
+          "county_year_hail_size",
+          "1",
+          "2025",
+          "hail",
+          "2025 April-September reported county hail events",
+          "Hail 0.5 <= diameter < 1.0 inch"
+        ],
+        [
+          "county_year_hail_size",
+          "1",
+          "2025",
+          "hail",
+          "2025 April-September reported county hail events",
+          "Hail 1.0 <= diameter < 1.5 inch"
+        ],
+        [
+          "county_year_hail_size",
+          "1",
+          "2025",
+          "hail",
+          "2025 April-September reported county hail events",
+          "Hail 1.5 <= diameter < 2.0 inch"
+        ],
+        [
+          "county_year_hail_size",
+          "1",
+          "2025",
+          "hail",
+          "2025 April-September reported county hail events",
+          "Hail diameter >= 2 inch"
+        ],
+        [
+          "county_year_hail_size",
+          "5",
+          "2025",
+          "hail",
+          "2025 April-September reported county hail events",
+          "Hail - diam < 0.5 inch"
+        ],
+        [
+          "county_year_hail_size",
+          "5",
+          "2025",
+          "hail",
+          "2025 April-September reported county hail events",
+          "Hail 0.5 <= diameter < 1.0 inch"
+        ],
+        [
+          "county_year_hail_size",
+          "5",
+          "2025",
+          "hail",
+          "2025 April-September reported county hail events",
+          "Hail 1.0 <= diameter < 1.5 inch"
+        ],
+        [
+          "county_year_hail_size",
+          "5",
+          "2025",
+          "hail",
+          "2025 April-September reported county hail events",
+          "Hail 1.5 <= diameter < 2.0 inch"
+        ],
+        [
+          "county_year_hail_size",
+          "5",
+          "2025",
+          "hail",
+          "2025 April-September reported county hail events",
+          "Hail diameter >= 2 inch"
+        ]
+      ],
+      "table_sha256": "e20e46d0dedbea03a9f4fea78f970765b508c601e1bf054afe1853ef2a3e1f93"
+    },
+    {
+      "operation": "Add observed-period drought yield-loss fraction and modeled D0/D1 drought dollars",
+      "created_at_utc": "2026-12-05T01:54:49.588077+00:00",
+      "county_geoid": "19169",
+      "weekly_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261205T004813Z_numerical_64e381\\drought_weekly_agricultural_shares.csv",
+      "weekly_source_sha256": "caa5ff8ab8c7d1f2fdde475df18e425ee294ec8241a50194119df15e942ad0f3",
+      "weekly_source_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261205T004813Z_numerical_64e381\\drought_yield_loss.handoff.json",
+      "weekly_source_handoff_sha256": "84eec2bf9f3b4bb5b30c21b443b9a0463163e86826aa34d38ffd43f0eefb5d74",
+      "model_snapshot": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\20261205T004813Z_numerical_64e381\\drought_yield_model.json",
+      "model_sha256": "2190304e38c1ae8684f6421ef9874b6020d97ae5d6c9f7988d1f5beb1a929b6e",
+      "window_start": "2025-01-07",
+      "window_end": "2025-04-15",
+      "complete_weeks": 15,
+      "weighted_weeks": {
+        "D0": 13.0,
+        "D1": 2.0,
+        "D2": 0.0,
+        "D3": 0.0,
+        "D4": 0.0
+      },
+      "added_row_type": "county_period_drought",
+      "added_row_count": 2,
+      "previous_table_sha256": "e20e46d0dedbea03a9f4fea78f970765b508c601e1bf054afe1853ef2a3e1f93",
+      "table_sha256": "0fd61b5839ef1b3a9d4ace077f6b940378083ef100901787a986a54a087a821d",
+      "final_row_count": 1113,
+      "status": "partial_crop_year",
+      "validation": "PASS: weekly source/model hashes; continuous complete weekly coverage; common county agricultural denominator; exclusive category shares; 0.5 D1-week coefficient checks; fraction equation; existing countywide valuation basis; all prior CSV rows unchanged",
+      "results": [
+        {
+          "crop": "Corn",
+          "damage_fraction": "0.024514516386533614",
+          "drought_yield_loss_fraction": "0.024514516386533614",
+          "potential_economic_loss_usd": "3298861.587590003948171492728",
+          "baseline_countywide_crop_value_usd": "134567679.63826299528000"
+        },
+        {
+          "crop": "Soybeans",
+          "damage_fraction": "0.03532112013341512",
+          "drought_yield_loss_fraction": "0.03532112013341512",
+          "potential_economic_loss_usd": "2500771.258303393658399230929",
+          "baseline_countywide_crop_value_usd": "70801017.8855446079025"
+        }
+      ]
+    },
+    {
+      "operation": "Repeat existing county-year hail size-only fractions on matching crop/intensity event detail rows at user request",
+      "created_at_utc": "2026-12-05T01:57:15.309683+00:00",
+      "source_table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T004813Z_numerical_64e381\\final_results.csv",
+      "source_snapshot_table_sha256": "0fd61b5839ef1b3a9d4ace077f6b940378083ef100901787a986a54a087a821d",
+      "source_row_type": "county_year_hail_size",
+      "county_geoid": "19169",
+      "target_row_type": "detail",
+      "hazard": "hail",
+      "matched_fields": [
+        "county_geoid",
+        "crop_year",
+        "crop_code",
+        "crop name",
+        "hail size category"
+      ],
+      "band_mapping": {
+        ">0 to <0.5 in": "lt_0_5_in",
+        "0.5 to <1 in": "0_5_to_lt_1_in",
+        "1 to <1.5 in": "1_to_lt_1_5_in",
+        "1.5 to <2 in": "1_5_to_lt_2_in",
+        ">=2 in": "ge_2_in"
+      },
+      "modified_row_count": 50,
+      "by_crop": {
+        "Corn": 25,
+        "Soybeans": 25
+      },
+      "repeated_rows": [
+        {
+          "csv_row_number_including_header": 576,
+          "crop": "Corn",
+          "event_date": "2025-03-14",
+          "intensity_band": ">0 to <0.5 in",
+          "source_category": "lt_0_5_in",
+          "damage_fraction": "0.0"
+        },
+        {
+          "csv_row_number_including_header": 577,
+          "crop": "Corn",
+          "event_date": "2025-03-14",
+          "intensity_band": "0.5 to <1 in",
+          "source_category": "0_5_to_lt_1_in",
+          "damage_fraction": "0.000697046839377006"
+        },
+        {
+          "csv_row_number_including_header": 578,
+          "crop": "Corn",
+          "event_date": "2025-03-14",
+          "intensity_band": "1 to <1.5 in",
+          "source_category": "1_to_lt_1_5_in",
+          "damage_fraction": "0.013711469408343873"
+        },
+        {
+          "csv_row_number_including_header": 579,
+          "crop": "Corn",
+          "event_date": "2025-03-14",
+          "intensity_band": "1.5 to <2 in",
+          "source_category": "1_5_to_lt_2_in",
+          "damage_fraction": "0.0019157098770056762"
+        },
+        {
+          "csv_row_number_including_header": 580,
+          "crop": "Corn",
+          "event_date": "2025-03-14",
+          "intensity_band": ">=2 in",
+          "source_category": "ge_2_in",
+          "damage_fraction": "0.0"
+        },
+        {
+          "csv_row_number_including_header": 586,
+          "crop": "Soybeans",
+          "event_date": "2025-03-14",
+          "intensity_band": ">0 to <0.5 in",
+          "source_category": "lt_0_5_in",
+          "damage_fraction": "0.0"
+        },
+        {
+          "csv_row_number_including_header": 587,
+          "crop": "Soybeans",
+          "event_date": "2025-03-14",
+          "intensity_band": "0.5 to <1 in",
+          "source_category": "0_5_to_lt_1_in",
+          "damage_fraction": "0.0008015619503464105"
+        },
+        {
+          "csv_row_number_including_header": 588,
+          "crop": "Soybeans",
+          "event_date": "2025-03-14",
+          "intensity_band": "1 to <1.5 in",
+          "source_category": "1_to_lt_1_5_in",
+          "damage_fraction": "0.016698558122074058"
+        },
+        {
+          "csv_row_number_including_header": 589,
+          "crop": "Soybeans",
+          "event_date": "2025-03-14",
+          "intensity_band": "1.5 to <2 in",
+          "source_category": "1_5_to_lt_2_in",
+          "damage_fraction": "0.0010976287403329915"
+        },
+        {
+          "csv_row_number_including_header": 590,
+          "crop": "Soybeans",
+          "event_date": "2025-03-14",
+          "intensity_band": ">=2 in",
+          "source_category": "ge_2_in",
+          "damage_fraction": "0.0"
+        },
+        {
+          "csv_row_number_including_header": 681,
+          "crop": "Corn",
+          "event_date": "2025-03-19",
+          "intensity_band": ">0 to <0.5 in",
+          "source_category": "lt_0_5_in",
+          "damage_fraction": "0.0"
+        },
+        {
+          "csv_row_number_including_header": 682,
+          "crop": "Corn",
+          "event_date": "2025-03-19",
+          "intensity_band": "0.5 to <1 in",
+          "source_category": "0_5_to_lt_1_in",
+          "damage_fraction": "0.000697046839377006"
+        },
+        {
+          "csv_row_number_including_header": 683,
+          "crop": "Corn",
+          "event_date": "2025-03-19",
+          "intensity_band": "1 to <1.5 in",
+          "source_category": "1_to_lt_1_5_in",
+          "damage_fraction": "0.013711469408343873"
+        },
+        {
+          "csv_row_number_including_header": 684,
+          "crop": "Corn",
+          "event_date": "2025-03-19",
+          "intensity_band": "1.5 to <2 in",
+          "source_category": "1_5_to_lt_2_in",
+          "damage_fraction": "0.0019157098770056762"
+        },
+        {
+          "csv_row_number_including_header": 685,
+          "crop": "Corn",
+          "event_date": "2025-03-19",
+          "intensity_band": ">=2 in",
+          "source_category": "ge_2_in",
+          "damage_fraction": "0.0"
+        },
+        {
+          "csv_row_number_including_header": 691,
+          "crop": "Soybeans",
+          "event_date": "2025-03-19",
+          "intensity_band": ">0 to <0.5 in",
+          "source_category": "lt_0_5_in",
+          "damage_fraction": "0.0"
+        },
+        {
+          "csv_row_number_including_header": 692,
+          "crop": "Soybeans",
+          "event_date": "2025-03-19",
+          "intensity_band": "0.5 to <1 in",
+          "source_category": "0_5_to_lt_1_in",
+          "damage_fraction": "0.0008015619503464105"
+        },
+        {
+          "csv_row_number_including_header": 693,
+          "crop": "Soybeans",
+          "event_date": "2025-03-19",
+          "intensity_band": "1 to <1.5 in",
+          "source_category": "1_to_lt_1_5_in",
+          "damage_fraction": "0.016698558122074058"
+        },
+        {
+          "csv_row_number_including_header": 694,
+          "crop": "Soybeans",
+          "event_date": "2025-03-19",
+          "intensity_band": "1.5 to <2 in",
+          "source_category": "1_5_to_lt_2_in",
+          "damage_fraction": "0.0010976287403329915"
+        },
+        {
+          "csv_row_number_including_header": 695,
+          "crop": "Soybeans",
+          "event_date": "2025-03-19",
+          "intensity_band": ">=2 in",
+          "source_category": "ge_2_in",
+          "damage_fraction": "0.0"
+        },
+        {
+          "csv_row_number_including_header": 781,
+          "crop": "Corn",
+          "event_date": "2025-04-23",
+          "intensity_band": ">0 to <0.5 in",
+          "source_category": "lt_0_5_in",
+          "damage_fraction": "0.0"
+        },
+        {
+          "csv_row_number_including_header": 782,
+          "crop": "Corn",
+          "event_date": "2025-04-23",
+          "intensity_band": "0.5 to <1 in",
+          "source_category": "0_5_to_lt_1_in",
+          "damage_fraction": "0.000697046839377006"
+        },
+        {
+          "csv_row_number_including_header": 783,
+          "crop": "Corn",
+          "event_date": "2025-04-23",
+          "intensity_band": "1 to <1.5 in",
+          "source_category": "1_to_lt_1_5_in",
+          "damage_fraction": "0.013711469408343873"
+        },
+        {
+          "csv_row_number_including_header": 784,
+          "crop": "Corn",
+          "event_date": "2025-04-23",
+          "intensity_band": "1.5 to <2 in",
+          "source_category": "1_5_to_lt_2_in",
+          "damage_fraction": "0.0019157098770056762"
+        },
+        {
+          "csv_row_number_including_header": 785,
+          "crop": "Corn",
+          "event_date": "2025-04-23",
+          "intensity_band": ">=2 in",
+          "source_category": "ge_2_in",
+          "damage_fraction": "0.0"
+        },
+        {
+          "csv_row_number_including_header": 791,
+          "crop": "Soybeans",
+          "event_date": "2025-04-23",
+          "intensity_band": ">0 to <0.5 in",
+          "source_category": "lt_0_5_in",
+          "damage_fraction": "0.0"
+        },
+        {
+          "csv_row_number_including_header": 792,
+          "crop": "Soybeans",
+          "event_date": "2025-04-23",
+          "intensity_band": "0.5 to <1 in",
+          "source_category": "0_5_to_lt_1_in",
+          "damage_fraction": "0.0008015619503464105"
+        },
+        {
+          "csv_row_number_including_header": 793,
+          "crop": "Soybeans",
+          "event_date": "2025-04-23",
+          "intensity_band": "1 to <1.5 in",
+          "source_category": "1_to_lt_1_5_in",
+          "damage_fraction": "0.016698558122074058"
+        },
+        {
+          "csv_row_number_including_header": 794,
+          "crop": "Soybeans",
+          "event_date": "2025-04-23",
+          "intensity_band": "1.5 to <2 in",
+          "source_category": "1_5_to_lt_2_in",
+          "damage_fraction": "0.0010976287403329915"
+        },
+        {
+          "csv_row_number_including_header": 795,
+          "crop": "Soybeans",
+          "event_date": "2025-04-23",
+          "intensity_band": ">=2 in",
+          "source_category": "ge_2_in",
+          "damage_fraction": "0.0"
+        },
+        {
+          "csv_row_number_including_header": 876,
+          "crop": "Corn",
+          "event_date": "2025-05-19",
+          "intensity_band": ">0 to <0.5 in",
+          "source_category": "lt_0_5_in",
+          "damage_fraction": "0.0"
+        },
+        {
+          "csv_row_number_including_header": 877,
+          "crop": "Corn",
+          "event_date": "2025-05-19",
+          "intensity_band": "0.5 to <1 in",
+          "source_category": "0_5_to_lt_1_in",
+          "damage_fraction": "0.000697046839377006"
+        },
+        {
+          "csv_row_number_including_header": 878,
+          "crop": "Corn",
+          "event_date": "2025-05-19",
+          "intensity_band": "1 to <1.5 in",
+          "source_category": "1_to_lt_1_5_in",
+          "damage_fraction": "0.013711469408343873"
+        },
+        {
+          "csv_row_number_including_header": 879,
+          "crop": "Corn",
+          "event_date": "2025-05-19",
+          "intensity_band": "1.5 to <2 in",
+          "source_category": "1_5_to_lt_2_in",
+          "damage_fraction": "0.0019157098770056762"
+        },
+        {
+          "csv_row_number_including_header": 880,
+          "crop": "Corn",
+          "event_date": "2025-05-19",
+          "intensity_band": ">=2 in",
+          "source_category": "ge_2_in",
+          "damage_fraction": "0.0"
+        },
+        {
+          "csv_row_number_including_header": 886,
+          "crop": "Soybeans",
+          "event_date": "2025-05-19",
+          "intensity_band": ">0 to <0.5 in",
+          "source_category": "lt_0_5_in",
+          "damage_fraction": "0.0"
+        },
+        {
+          "csv_row_number_including_header": 887,
+          "crop": "Soybeans",
+          "event_date": "2025-05-19",
+          "intensity_band": "0.5 to <1 in",
+          "source_category": "0_5_to_lt_1_in",
+          "damage_fraction": "0.0008015619503464105"
+        },
+        {
+          "csv_row_number_including_header": 888,
+          "crop": "Soybeans",
+          "event_date": "2025-05-19",
+          "intensity_band": "1 to <1.5 in",
+          "source_category": "1_to_lt_1_5_in",
+          "damage_fraction": "0.016698558122074058"
+        },
+        {
+          "csv_row_number_including_header": 889,
+          "crop": "Soybeans",
+          "event_date": "2025-05-19",
+          "intensity_band": "1.5 to <2 in",
+          "source_category": "1_5_to_lt_2_in",
+          "damage_fraction": "0.0010976287403329915"
+        },
+        {
+          "csv_row_number_including_header": 890,
+          "crop": "Soybeans",
+          "event_date": "2025-05-19",
+          "intensity_band": ">=2 in",
+          "source_category": "ge_2_in",
+          "damage_fraction": "0.0"
+        },
+        {
+          "csv_row_number_including_header": 971,
+          "crop": "Corn",
+          "event_date": "2025-06-20",
+          "intensity_band": ">0 to <0.5 in",
+          "source_category": "lt_0_5_in",
+          "damage_fraction": "0.0"
+        },
+        {
+          "csv_row_number_including_header": 972,
+          "crop": "Corn",
+          "event_date": "2025-06-20",
+          "intensity_band": "0.5 to <1 in",
+          "source_category": "0_5_to_lt_1_in",
+          "damage_fraction": "0.000697046839377006"
+        },
+        {
+          "csv_row_number_including_header": 973,
+          "crop": "Corn",
+          "event_date": "2025-06-20",
+          "intensity_band": "1 to <1.5 in",
+          "source_category": "1_to_lt_1_5_in",
+          "damage_fraction": "0.013711469408343873"
+        },
+        {
+          "csv_row_number_including_header": 974,
+          "crop": "Corn",
+          "event_date": "2025-06-20",
+          "intensity_band": "1.5 to <2 in",
+          "source_category": "1_5_to_lt_2_in",
+          "damage_fraction": "0.0019157098770056762"
+        },
+        {
+          "csv_row_number_including_header": 975,
+          "crop": "Corn",
+          "event_date": "2025-06-20",
+          "intensity_band": ">=2 in",
+          "source_category": "ge_2_in",
+          "damage_fraction": "0.0"
+        },
+        {
+          "csv_row_number_including_header": 981,
+          "crop": "Soybeans",
+          "event_date": "2025-06-20",
+          "intensity_band": ">0 to <0.5 in",
+          "source_category": "lt_0_5_in",
+          "damage_fraction": "0.0"
+        },
+        {
+          "csv_row_number_including_header": 982,
+          "crop": "Soybeans",
+          "event_date": "2025-06-20",
+          "intensity_band": "0.5 to <1 in",
+          "source_category": "0_5_to_lt_1_in",
+          "damage_fraction": "0.0008015619503464105"
+        },
+        {
+          "csv_row_number_including_header": 983,
+          "crop": "Soybeans",
+          "event_date": "2025-06-20",
+          "intensity_band": "1 to <1.5 in",
+          "source_category": "1_to_lt_1_5_in",
+          "damage_fraction": "0.016698558122074058"
+        },
+        {
+          "csv_row_number_including_header": 984,
+          "crop": "Soybeans",
+          "event_date": "2025-06-20",
+          "intensity_band": "1.5 to <2 in",
+          "source_category": "1_5_to_lt_2_in",
+          "damage_fraction": "0.0010976287403329915"
+        },
+        {
+          "csv_row_number_including_header": 985,
+          "crop": "Soybeans",
+          "event_date": "2025-06-20",
+          "intensity_band": ">=2 in",
+          "source_category": "ge_2_in",
+          "damage_fraction": "0.0"
+        }
+      ],
+      "table_sha256": "0628a9978c9f5c434b61af9215bc6fe0c65ac66727ec8589bc486ad9dcb4d3e8",
+      "dollar_loss_policy": "No per-event loss calculated. Repeated fractions are county-year size-only reference estimates, not event/MESH-acre damage relationships. Original annual and size-only loss summaries unchanged.",
+      "validation": "PASS: exact source fractions including zeros; county/crop/year/intensity matches; all other rows unchanged; exposure and dollar values unchanged; all USDM and heat rows unchanged",
+      "final_row_count": 1113
+    },
+    {
+      "operation": "Apply exact crop-and-intensity-matched hail fractions to the earlier backup-named CSV explicitly identified by the user",
+      "created_at_utc": "2026-12-05T02:04:16.112896+00:00",
+      "target_table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T004813Z_numerical_64e381\\final_results.before_drought_category_fractions.csv",
+      "previous_target_sha256": "9d8970b5873ffd9a5d8b29d89efea39a09d7f4184600c7317a731b735802ce26",
+      "target_sha256": "42569f625532f472d6f02e30609fefc9bdef8256b5fd3707cac753c722f60801",
+      "source_table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T004813Z_numerical_64e381\\final_results.csv",
+      "source_table_sha256": "0628a9978c9f5c434b61af9215bc6fe0c65ac66727ec8589bc486ad9dcb4d3e8",
+      "source_row_type": "county_year_hail_size",
+      "source_csv_rows_including_header": "1103-1112; excludes USDM row 1113",
+      "changed_column": "damage_fraction",
+      "changes": [
+        {
+          "csv_row": 576,
+          "crop": "Corn",
+          "intensity_band": ">0 to <0.5 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 577,
+          "crop": "Corn",
+          "intensity_band": "0.5 to <1 in",
+          "damage_fraction": "0.000697046839377006",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 578,
+          "crop": "Corn",
+          "intensity_band": "1 to <1.5 in",
+          "damage_fraction": "0.013711469408343873",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 579,
+          "crop": "Corn",
+          "intensity_band": "1.5 to <2 in",
+          "damage_fraction": "0.0019157098770056762",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 580,
+          "crop": "Corn",
+          "intensity_band": ">=2 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 586,
+          "crop": "Soybeans",
+          "intensity_band": ">0 to <0.5 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 587,
+          "crop": "Soybeans",
+          "intensity_band": "0.5 to <1 in",
+          "damage_fraction": "0.0008015619503464105",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 588,
+          "crop": "Soybeans",
+          "intensity_band": "1 to <1.5 in",
+          "damage_fraction": "0.016698558122074058",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 589,
+          "crop": "Soybeans",
+          "intensity_band": "1.5 to <2 in",
+          "damage_fraction": "0.0010976287403329915",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 590,
+          "crop": "Soybeans",
+          "intensity_band": ">=2 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 681,
+          "crop": "Corn",
+          "intensity_band": ">0 to <0.5 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 682,
+          "crop": "Corn",
+          "intensity_band": "0.5 to <1 in",
+          "damage_fraction": "0.000697046839377006",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 683,
+          "crop": "Corn",
+          "intensity_band": "1 to <1.5 in",
+          "damage_fraction": "0.013711469408343873",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 684,
+          "crop": "Corn",
+          "intensity_band": "1.5 to <2 in",
+          "damage_fraction": "0.0019157098770056762",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 685,
+          "crop": "Corn",
+          "intensity_band": ">=2 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 691,
+          "crop": "Soybeans",
+          "intensity_band": ">0 to <0.5 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 692,
+          "crop": "Soybeans",
+          "intensity_band": "0.5 to <1 in",
+          "damage_fraction": "0.0008015619503464105",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 693,
+          "crop": "Soybeans",
+          "intensity_band": "1 to <1.5 in",
+          "damage_fraction": "0.016698558122074058",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 694,
+          "crop": "Soybeans",
+          "intensity_band": "1.5 to <2 in",
+          "damage_fraction": "0.0010976287403329915",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 695,
+          "crop": "Soybeans",
+          "intensity_band": ">=2 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 781,
+          "crop": "Corn",
+          "intensity_band": ">0 to <0.5 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 782,
+          "crop": "Corn",
+          "intensity_band": "0.5 to <1 in",
+          "damage_fraction": "0.000697046839377006",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 783,
+          "crop": "Corn",
+          "intensity_band": "1 to <1.5 in",
+          "damage_fraction": "0.013711469408343873",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 784,
+          "crop": "Corn",
+          "intensity_band": "1.5 to <2 in",
+          "damage_fraction": "0.0019157098770056762",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 785,
+          "crop": "Corn",
+          "intensity_band": ">=2 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 791,
+          "crop": "Soybeans",
+          "intensity_band": ">0 to <0.5 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 792,
+          "crop": "Soybeans",
+          "intensity_band": "0.5 to <1 in",
+          "damage_fraction": "0.0008015619503464105",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 793,
+          "crop": "Soybeans",
+          "intensity_band": "1 to <1.5 in",
+          "damage_fraction": "0.016698558122074058",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 794,
+          "crop": "Soybeans",
+          "intensity_band": "1.5 to <2 in",
+          "damage_fraction": "0.0010976287403329915",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 795,
+          "crop": "Soybeans",
+          "intensity_band": ">=2 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 876,
+          "crop": "Corn",
+          "intensity_band": ">0 to <0.5 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 877,
+          "crop": "Corn",
+          "intensity_band": "0.5 to <1 in",
+          "damage_fraction": "0.000697046839377006",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 878,
+          "crop": "Corn",
+          "intensity_band": "1 to <1.5 in",
+          "damage_fraction": "0.013711469408343873",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 879,
+          "crop": "Corn",
+          "intensity_band": "1.5 to <2 in",
+          "damage_fraction": "0.0019157098770056762",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 880,
+          "crop": "Corn",
+          "intensity_band": ">=2 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 886,
+          "crop": "Soybeans",
+          "intensity_band": ">0 to <0.5 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 887,
+          "crop": "Soybeans",
+          "intensity_band": "0.5 to <1 in",
+          "damage_fraction": "0.0008015619503464105",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 888,
+          "crop": "Soybeans",
+          "intensity_band": "1 to <1.5 in",
+          "damage_fraction": "0.016698558122074058",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 889,
+          "crop": "Soybeans",
+          "intensity_band": "1.5 to <2 in",
+          "damage_fraction": "0.0010976287403329915",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 890,
+          "crop": "Soybeans",
+          "intensity_band": ">=2 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 971,
+          "crop": "Corn",
+          "intensity_band": ">0 to <0.5 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 972,
+          "crop": "Corn",
+          "intensity_band": "0.5 to <1 in",
+          "damage_fraction": "0.000697046839377006",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 973,
+          "crop": "Corn",
+          "intensity_band": "1 to <1.5 in",
+          "damage_fraction": "0.013711469408343873",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 974,
+          "crop": "Corn",
+          "intensity_band": "1.5 to <2 in",
+          "damage_fraction": "0.0019157098770056762",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 975,
+          "crop": "Corn",
+          "intensity_band": ">=2 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 981,
+          "crop": "Soybeans",
+          "intensity_band": ">0 to <0.5 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 982,
+          "crop": "Soybeans",
+          "intensity_band": "0.5 to <1 in",
+          "damage_fraction": "0.0008015619503464105",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 983,
+          "crop": "Soybeans",
+          "intensity_band": "1 to <1.5 in",
+          "damage_fraction": "0.016698558122074058",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 984,
+          "crop": "Soybeans",
+          "intensity_band": "1.5 to <2 in",
+          "damage_fraction": "0.0010976287403329915",
+          "previous_damage_fraction": ""
+        },
+        {
+          "csv_row": 985,
+          "crop": "Soybeans",
+          "intensity_band": ">=2 in",
+          "damage_fraction": "0.0",
+          "previous_damage_fraction": ""
+        }
+      ],
+      "validation": "PASS: 50 matched Corn/Soybeans hail detail fractions filled; only damage_fraction changed; all other rows and columns retained; active final_results.csv unchanged",
+      "interpretation": "User-requested repeated county-year size-only model fractions; no event-specific damage estimate or extra dollar loss calculation. This backup-named file has now been explicitly edited at user request."
+    },
+    {
+      "operation": "Consolidate five user-supplied heat vulnerability reference entries with full citations and conditions; display applicable crop source values on existing heat rows",
+      "created_at_utc": "2026-12-05T16:02:39.974465+00:00",
+      "reference_file": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\vulnerability\\vulnerability_reference.csv",
+      "reference_previous_sha256": "b497b717a09817790051b531e80216766a3cff5fcf69a300dbeff7c06ae57274",
+      "reference_sha256": "fb15dff3cb49dd0922e32db72c6c3a6a1956acad831df573359e0108e770d4cf",
+      "reference_entries": [
+        {
+          "parameter_id": "hogan_schlenker_2024_heat_1_prism_36c_24h",
+          "enabled": "false",
+          "crop_code": "1",
+          "hazard": "heat",
+          "relationship": "constant",
+          "output_kind": "vulnerability_factor",
+          "output_units": "fraction",
+          "damage_endpoint": "annual_crop_yield_relative_change",
+          "intensity_category": "36 C for 24 h replacing 10 C for 24 h",
+          "intensity_metric": "study_temperature_exposure",
+          "intensity_units": "C",
+          "value": "0.0377",
+          "points_json": "",
+          "interpolation": "",
+          "equation": "",
+          "intensity_min": "",
+          "intensity_max": "",
+          "conditions_json": "{\"crop\": \"Corn\", \"dataset\": \"PRISM\", \"endpoint\": \"annual_crop_yield_relative_change\", \"exposure_hours\": 24, \"reference_temperature_c\": 10, \"temperature_c\": 36}",
+          "scientific_reference": "Hogan, D., & Schlenker, W. (2024). Non-linear relationships between daily temperature extremes and US agricultural yields uncovered by global gridded meteorological datasets. Nature Communications, 15, 4638. DOI: 10.1038/s41467-024-48388-w. Table 1, PDF p.3, PRISM column, 36 C row. https://www.nature.com/articles/s41467-024-48388-w ; verified full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC11143199/",
+          "applicability_reviewed": "false",
+          "notes": "Published signed yield change -3.77 percent; stored positive loss magnitude as supplied percent divided by 100. Table 1 PRISM values and 24-hour interpretation independently checked in primary full text via PMC. This is not the loss from any day whose maximum merely reaches 36 C. No conversion to event or gross-revenue loss inferred; Sweet Corn not included. Source consultation: 2026-12-05. Recorded from explicit user-provided numbers; no additional response values acquired. Disabled for automatic damage valuation until exposure/endpoint compatibility is established. Not a synthetic curve."
+        },
+        {
+          "parameter_id": "hogan_schlenker_2024_heat_5_prism_36c_24h",
+          "enabled": "false",
+          "crop_code": "5",
+          "hazard": "heat",
+          "relationship": "constant",
+          "output_kind": "vulnerability_factor",
+          "output_units": "fraction",
+          "damage_endpoint": "annual_crop_yield_relative_change",
+          "intensity_category": "36 C for 24 h replacing 10 C for 24 h",
+          "intensity_metric": "study_temperature_exposure",
+          "intensity_units": "C",
+          "value": "0.0346",
+          "points_json": "",
+          "interpolation": "",
+          "equation": "",
+          "intensity_min": "",
+          "intensity_max": "",
+          "conditions_json": "{\"crop\": \"Soybeans\", \"dataset\": \"PRISM\", \"endpoint\": \"annual_crop_yield_relative_change\", \"exposure_hours\": 24, \"reference_temperature_c\": 10, \"temperature_c\": 36}",
+          "scientific_reference": "Hogan, D., & Schlenker, W. (2024). Non-linear relationships between daily temperature extremes and US agricultural yields uncovered by global gridded meteorological datasets. Nature Communications, 15, 4638. DOI: 10.1038/s41467-024-48388-w. Table 1, PDF p.3, PRISM column, 36 C row. https://www.nature.com/articles/s41467-024-48388-w ; verified full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC11143199/",
+          "applicability_reviewed": "false",
+          "notes": "Published signed yield change -3.46 percent; stored positive loss magnitude as supplied percent divided by 100. Table 1 PRISM values and 24-hour interpretation independently checked in primary full text via PMC. This is not the loss from any day whose maximum merely reaches 36 C. No conversion to event or gross-revenue loss inferred; Sweet Corn not included. Source consultation: 2026-12-05. Recorded from explicit user-provided numbers; no additional response values acquired. Disabled for automatic damage valuation until exposure/endpoint compatibility is established. Not a synthetic curve."
+        },
+        {
+          "parameter_id": "bula_1972_heat_alfalfa_leaf_dry_weight",
+          "enabled": "false",
+          "crop_code": "36",
+          "hazard": "heat",
+          "relationship": "constant",
+          "output_kind": "vulnerability_factor",
+          "output_units": "fraction",
+          "damage_endpoint": "leaf_dry_weight_per_plant_reduction",
+          "intensity_category": "35 C versus 25 C; second growth period",
+          "intensity_metric": "study_temperature_exposure",
+          "intensity_units": "C",
+          "value": "0.4041",
+          "points_json": "",
+          "interpolation": "",
+          "equation": "",
+          "intensity_min": "",
+          "intensity_max": "",
+          "conditions_json": "{\"crop\": \"Alfalfa\", \"endpoint\": \"leaf_dry_weight_per_plant_reduction\", \"growth_period\": \"second\", \"reference_temperature_c\": 25, \"temperature_c\": 35}",
+          "scientific_reference": "Bula, R. J. (1972). Morphological Characteristics of Alfalfa Plants Grown at Several Temperatures. Crop Science, 12(5), 683-686. DOI: 10.2135/cropsci1972.0011183X001200050039x. User-specified Table 2, p.684, Mean row, second growth period. https://agris.fao.org/search/en/providers/122535/records/65df1f764c5aef494fdff8ca",
+          "applicability_reviewed": "false",
+          "notes": "User-supplied leaf dry weights: 490 mg/plant at 25 C and 292 mg/plant at 35 C. Arithmetic (490-292)/490=0.4040816326530612, rounded to 40.41 percent (fraction 0.4041). AGRIS bibliographic record/abstract checked; Table 2 cells and second-period duration not independently verified. Leaf tissue dry weight is not whole harvested forage yield, annual yield, or revenue. Do not apply as a one-day heat damage fraction. Source consultation: 2026-12-05. Recorded from explicit user-provided numbers; no additional response values acquired. Disabled for automatic damage valuation until exposure/endpoint compatibility is established. Not a synthetic curve."
+        },
+        {
+          "parameter_id": "jones_2017_heat_orchardgrass_cut_2_5cm",
+          "enabled": "false",
+          "crop_code": "",
+          "hazard": "heat",
+          "relationship": "constant",
+          "output_kind": "vulnerability_factor",
+          "output_units": "fraction",
+          "damage_endpoint": "dry_regrowth_leaf_biomass_reduction",
+          "intensity_category": "35 C versus 20 C for 11 days; 2.5 cm cutting height",
+          "intensity_metric": "study_temperature_exposure",
+          "intensity_units": "C",
+          "value": "0.40",
+          "points_json": "",
+          "interpolation": "",
+          "equation": "",
+          "intensity_min": "",
+          "intensity_max": "",
+          "conditions_json": "{\"crop\": \"Orchardgrass\", \"cutting_height_cm\": 2.5, \"endpoint\": \"dry_regrowth_leaf_biomass_reduction\", \"exposure_days\": 11, \"reference_temperature_c\": 20, \"species\": \"Dactylis glomerata\", \"temperature_c\": 35}",
+          "scientific_reference": "Jones, G. B., Alpuerto, J. B., Tracy, B. F., & Fukao, T. (2017). Physiological Effect of Cutting Height and High Temperature on Regrowth Vigor in Orchardgrass. Frontiers in Plant Science, 8, 805. DOI: 10.3389/fpls.2017.00805. Figure 1B, user-specified PDF p.4. https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2017.00805/full",
+          "applicability_reviewed": "false",
+          "notes": "Approximate 40 percent estimated by user visually from Figure 1B; not a printed coefficient or independently digitized value. Primary full text confirms temperatures, cutting heights, day 11 and dry regrowth leaf biomass endpoint. Separate treatment alternative; do not average or combine the two values. No Orchardgrass crop class is established in this project; blank crop_code intentionally prevents matching. Do not assign to generic Pasture, Other Hay/Non Alfalfa, or other grass classes without explicit proxy adoption and applicability evidence. Source consultation: 2026-12-05. Recorded from explicit user-provided numbers; no additional response values acquired. Disabled for automatic damage valuation until exposure/endpoint compatibility is established. Not a synthetic curve."
+        },
+        {
+          "parameter_id": "jones_2017_heat_orchardgrass_cut_7_5cm",
+          "enabled": "false",
+          "crop_code": "",
+          "hazard": "heat",
+          "relationship": "constant",
+          "output_kind": "vulnerability_factor",
+          "output_units": "fraction",
+          "damage_endpoint": "dry_regrowth_leaf_biomass_reduction",
+          "intensity_category": "35 C versus 20 C for 11 days; 7.5 cm cutting height",
+          "intensity_metric": "study_temperature_exposure",
+          "intensity_units": "C",
+          "value": "0.47",
+          "points_json": "",
+          "interpolation": "",
+          "equation": "",
+          "intensity_min": "",
+          "intensity_max": "",
+          "conditions_json": "{\"crop\": \"Orchardgrass\", \"cutting_height_cm\": 7.5, \"endpoint\": \"dry_regrowth_leaf_biomass_reduction\", \"exposure_days\": 11, \"reference_temperature_c\": 20, \"species\": \"Dactylis glomerata\", \"temperature_c\": 35}",
+          "scientific_reference": "Jones, G. B., Alpuerto, J. B., Tracy, B. F., & Fukao, T. (2017). Physiological Effect of Cutting Height and High Temperature on Regrowth Vigor in Orchardgrass. Frontiers in Plant Science, 8, 805. DOI: 10.3389/fpls.2017.00805. Figure 1B, user-specified PDF p.4. https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2017.00805/full",
+          "applicability_reviewed": "false",
+          "notes": "Approximate 47 percent estimated by user visually from Figure 1B; not a printed coefficient or independently digitized value. Primary full text confirms temperatures, cutting heights, day 11 and dry regrowth leaf biomass endpoint. Separate treatment alternative; do not average or combine the two values. No Orchardgrass crop class is established in this project; blank crop_code intentionally prevents matching. Do not assign to generic Pasture, Other Hay/Non Alfalfa, or other grass classes without explicit proxy adoption and applicability evidence. Source consultation: 2026-12-05. Recorded from explicit user-provided numbers; no additional response values acquired. Disabled for automatic damage valuation until exposure/endpoint compatibility is established. Not a synthetic curve."
+        }
+      ],
+      "previous_table_sha256": "0628a9978c9f5c434b61af9215bc6fe0c65ac66727ec8589bc486ad9dcb4d3e8",
+      "table_sha256": "607bfbc6d8d96c384275e8e1fbe2a409e448c6dd8be271d9cbdbc4fe37455f59",
+      "updated_heat_rows": [
+        {
+          "csv_row": 498,
+          "crop": "Corn",
+          "vulnerability_factor": "0.0377",
+          "parameter_id": "hogan_schlenker_2024_heat_1_prism_36c_24h"
+        },
+        {
+          "csv_row": 500,
+          "crop": "Soybeans",
+          "vulnerability_factor": "0.0346",
+          "parameter_id": "hogan_schlenker_2024_heat_5_prism_36c_24h"
+        },
+        {
+          "csv_row": 505,
+          "crop": "Alfalfa",
+          "vulnerability_factor": "0.4041",
+          "parameter_id": "bula_1972_heat_alfalfa_leaf_dry_weight"
+        }
+      ],
+      "validation": "PASS: supplied percentages divided by 100; Alfalfa arithmetic checked; five unique reference IDs; non-heat reference/results unchanged; no direct heat damage or dollar calculation assumed; final CSV row count unchanged",
+      "citation_checks": {
+        "Hogan_Schlenker": "Table 1 PRISM values and 24h/10C reference verified in PMC primary full text; Nature endpoints unavailable via browser tool",
+        "Bula": "Bibliographic record and abstract verified in AGRIS; supplied table cells not independently checked",
+        "Jones": "Primary full text and Figure 1B caption conditions verified; numerical graph estimates remain explicitly user supplied"
+      },
+      "automatic_damage_application": false,
+      "outstanding_conditions": "Current heat data are daily Tmax bands, not 24 h at 36 C or 11-day constant 35 C exposure. Alfalfa leaf endpoint is incompatible with whole-crop value. Orchardgrass has no established project crop code."
+    },
+    {
+      "operation": "Enable automatic source-only heat reference display in future numerical agent runs",
+      "created_at_utc": "2026-12-05T16:09:03.840707+00:00",
+      "reference_file": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\vulnerability\\vulnerability_reference.csv",
+      "reference_sha256": "c7443afb05d219f0839bb223a70c3335469f100806ae58dce0bd3e25fa8825d6",
+      "python_module": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\vulnerability\\reference.py",
+      "python_sha256": "dd2e30c93d541a3f4808742b33ca7d927764d1861c8415f662ed11f3570f7141",
+      "display_control": "Optional reference_display_only column; exact-crop fallback only when no enabled applicable calculation is selected",
+      "future_output_fields": [
+        "vulnerability_factor",
+        "vulnerability_reference",
+        "vulnerability_notes",
+        "vulnerability_status"
+      ],
+      "damage_policy": "Display-only sources do not populate damage_fraction or economic loss; ambiguous treatments are not selected; no Orchardgrass-to-hay proxy",
+      "existing_final_csv_unchanged": true
+    },
+    {
+      "operation": "Synchronize heat reference entries into previously user-selected backup-named CSV to resolve file mismatch",
+      "created_at_utc": "2026-12-05T16:18:20.245099+00:00",
+      "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T004813Z_numerical_64e381\\final_results.csv",
+      "source_sha256": "607bfbc6d8d96c384275e8e1fbe2a409e448c6dd8be271d9cbdbc4fe37455f59",
+      "target": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T004813Z_numerical_64e381\\final_results.before_drought_category_fractions.csv",
+      "previous_target_sha256": "42569f625532f472d6f02e30609fefc9bdef8256b5fd3707cac753c722f60801",
+      "target_sha256": "57110c7ec270635cfbb78fd312f6b2841ee9a77bcc28a098e23e74a427533c53",
+      "updated_rows": [
+        {
+          "csv_row": 498,
+          "crop": "Corn",
+          "vulnerability_factor": "0.0377"
+        },
+        {
+          "csv_row": 500,
+          "crop": "Soybeans",
+          "vulnerability_factor": "0.0346"
+        },
+        {
+          "csv_row": 505,
+          "crop": "Alfalfa",
+          "vulnerability_factor": "0.4041"
+        }
+      ],
+      "value_column": "vulnerability_factor (Y)",
+      "damage_fraction_policy": "Remains blank: study-specific source values do not establish event heat damage",
+      "validation": "PASS: exact matching crop/year/hazard/date/intensity; only heat reference fields changed; all other rows preserved; active final CSV unchanged"
+    },
+    {
+      "operation": "Add clearly labeled illustrative Alfalfa whole-crop heat dollar scenario in the single Story County figure CSV",
+      "created_at_utc": "2026-12-05T17:19:34.327098+00:00",
+      "table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Risk.csv",
+      "previous_table_sha256": "f3ad1d956fa121aa60d229ce61660c1fd66b1ec2ab6ae797c58531f5ddd7ab77",
+      "table_sha256": "8fa89cca95c835fa8c9002670729c74309fe630587d0af0eac61ed116339c838",
+      "changes": [
+        {
+          "csv_row": 578,
+          "exposed_crop_value_usd": "224591.044607070914304000",
+          "fraction": "0.4041",
+          "scenario_loss_usd": "90757.2411257173564702464000",
+          "source_reference": "Bula, R. J. (1972). Morphological Characteristics of Alfalfa Plants Grown at Several Temperatures. Crop Science, 12(5), 683-686. DOI: 10.2135/cropsci1972.0011183X001200050039x. User-specified Table 2, p.684, Mean row, second growth period. https://agris.fao.org/search/en/providers/122535/records/65df1f764c5aef494fdff8ca"
+        }
+      ],
+      "formula": "scenario_loss_usd = exposed_crop_value_usd * user_supplied_leaf_dry_weight_reduction_fraction",
+      "assumption": "Leaf dry-weight reduction applies to whole harvested crop value as an explicit illustrative proxy only; not scientifically validated",
+      "validation": "PASS: Story County Alfalfa heat only; exact Decimal multiplication; modeled loss and damage_fraction remain blank; all other rows unchanged; citation and study limitations retained"
+    }
+  ],
+  "derived_deliverables": [
+    {
+      "purpose": "Single organized Story County figure-ready CSV requested by user",
+      "created_at_utc": "2026-12-05T16:58:38.356716+00:00",
+      "table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Risk.csv",
+      "table_sha256": "8fa89cca95c835fa8c9002670729c74309fe630587d0af0eac61ed116339c838",
+      "source_table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\20261205T004813Z_numerical_64e381\\final_results.csv",
+      "source_table_sha256": "607bfbc6d8d96c384275e8e1fbe2a409e448c6dd8be271d9cbdbc4fe37455f59",
+      "county_geoid": "19169",
+      "crop_year": 2025,
+      "row_count": 1081,
+      "hazard_row_counts": {
+        "hail": 505,
+        "flood_depth": 64,
+        "heat": 14,
+        "drought": 483,
+        "fema_flood_area": 15
+      },
+      "excluded": "All 32 county_year_hail and county_year_hail_size rows carrying the April-September reported-county-events scenario",
+      "heat_reference_file": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Multihazard\\vulnerability\\vulnerability_reference.csv",
+      "heat_reference_sha256": "c7443afb05d219f0839bb223a70c3335469f100806ae58dce0bd3e25fa8825d6",
+      "calculation_rules": {
+        "flood_depth": "Saved exposed value times supplied depth fraction; modeled scenario dollars retained",
+        "drought": "Saved verified 2025-01-07 to 2025-04-15 countywide modeled contribution; dollars once per crop using baseline county crop value",
+        "hail": "Explicit illustrative transfer of saved county-year crop/size-only fractions to mapped event crop exposure value; not validated event losses",
+        "heat": "Explicit illustrative scenario for Corn/Soybeans using 24h source fractions times mapped heat exposure value; Tmax does not establish 24h exposure. Alfalfa leaf biomass reference not monetized User additionally requested Alfalfa whole-crop dollars: 0.4041 times exposed gross crop value recorded solely as illustrative leaf-to-whole-crop proxy; experimental endpoint/duration equivalence not validated.",
+        "FEMA": "Exposure only: no depth-specific damage relationship inferred"
+      },
+      "validation": "PASS: Story-only AOI lineage and county labels; 22 crop classes; five hazard labels; unique row keys; all source amounts preserved; exact crop/intensity matching; no missing-to-zero conversions; independent Decimal loss arithmetic; source CSV unchanged; modeled and illustrative losses separated; original results preserved"
+    },
+    {
+      "purpose": "Four crop-background exposure maps requested by user; all available dates combined",
+      "created_at_utc": "2026-12-05T18:58:46.334925+00:00",
+      "county_geoid": "19169",
+      "notebook": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures.ipynb",
+      "notebook_sha256": "f1e1a29e99e6ea5bdd417b43e1bb738a9b5d74c2574b3b2e2b8bff4db44ed577",
+      "maps": [
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\08_drought_exposure_map.png",
+          "sha256": "58c9236c371d32ceedfe8b0e74d70467227c54c94ab2893097a5bc60b810b7d6"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\08_drought_exposure_map.pdf",
+          "sha256": "416e2cdcf70271e1d7557030c0db4ca9eb118f8a5d28257a0ecf7a225fddc24c"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\09_flood_depth_exposure_map.png",
+          "sha256": "2eda78960f55bfa251b652a689df310151c01991d1cad5eb73379f18d8bb212c"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\09_flood_depth_exposure_map.pdf",
+          "sha256": "98fb8e73e640762d8380896416ad5f176b1d73fdeb6116f816bf1c1146b21ccc"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\10_hail_exposure_map.png",
+          "sha256": "4e0e17fd030f11f8601ae0435b7cf5621a1ef6ed998afe9134d50b44bc0c22e1"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\10_hail_exposure_map.pdf",
+          "sha256": "bcbc17322bae36e62ccb7ebe146fbf720f811fc25fac0534737db6ea561d04c1"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\11_heat_exposure_map.png",
+          "sha256": "d04a679cec815b88d6d3d6bfd0dd28390d46454f5f99dd589b542fd39039e0b4"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\11_heat_exposure_map.pdf",
+          "sha256": "81030a6eec0ddf0444d242fa308f4a7b4336a588512938020e61e6cc532706cd"
+        }
+      ],
+      "temporal_aggregation": {
+        "drought": "Highest mapped category across 27 saved weeks, 2025-01-07 to 2025-11-25, with gaps; not the partial Jan-Apr loss window",
+        "hail": "Highest mapped category across five saved UTC events: 2025-03-14, 2025-03-19, 2025-04-23, 2025-05-19, 2025-06-20",
+        "heat": "Only saved date: 2025-06-22; Tmax >95 F",
+        "flood_depth": "One supplied DraftBLE 1 percent annual-chance modeled scenario"
+      },
+      "source_layers": {
+        "corrected_hail_geopackage": "03_vulnerability/20261205T011653Z_d343dc/hail_crop_bands.gpkg",
+        "crop_geopackage": "02_exposure\\20261128T040219Z_6d35aa\\crop_areas.gpkg",
+        "exposure_geopackage": "02_exposure\\20261128T040219Z_6d35aa\\exposure_areas.gpkg",
+        "flood_geopackage": "03_vulnerability/20261128T035716Z_e04f70/flood_crop_drainage.gpkg",
+        "temporal_aggregation": "Maximum mapped category across all available saved dates; not full annual coverage"
+      },
+      "display": "All 22 crop classes included; three named crop colors plus other 19 grouped for background; source vectors rasterized at 30 m solely for plotting; maximum categories painted low-to-high; each pixel belongs to one displayed category",
+      "validation": "PASS: exact Story AOI/geometry lineage checked; all code cells executed; 11 embedded figures including four maps; 4 nonempty PNG and 4 PDF exports; all four PNGs visually inspected; original source CSV unchanged; no new datasets downloaded"
+    },
+    {
+      "purpose": "Updated exposure maps: rectangular alignment, fully inset true-north arrow, single peak drought date",
+      "created_at_utc": "2026-12-05T19:11:45.175398+00:00",
+      "county_geoid": "19169",
+      "notebook": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures.ipynb",
+      "notebook_sha256": "6ba15e4249c6bf67ace2ce677e387a910622bed6f15dce9bbfee488b15f6a81b",
+      "maps": [
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\08_drought_exposure_map.png",
+          "sha256": "8689dde7894849afb53429ca8c27c9d2404e87b05b66856ddef4c477e11f20c0"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\08_drought_exposure_map.pdf",
+          "sha256": "be21c6925ae943776cc3c2b9f2d7f150fa82b9f9702551c2277aff9d71f8c753"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\09_flood_depth_exposure_map.png",
+          "sha256": "26a41c0558673d5535e04c18f7a11eeba1a1e5a01b4eb1fad3e82c806cc5c069"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\09_flood_depth_exposure_map.pdf",
+          "sha256": "b5491d5cacdfc06901b11d8f693330bad2047a3f563c6e3a28259dfbb86556de"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\10_hail_exposure_map.png",
+          "sha256": "04571d3cd51768ff886726d4acacb4d1b979354ccb430c6fef3e5b716f49dc11"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\10_hail_exposure_map.pdf",
+          "sha256": "d17fe6e93917bf1b729a046e1d470ea76557a43596f5b62a196b188c91f59199"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\11_heat_exposure_map.png",
+          "sha256": "ccd1b426a01d84e0d70bf82cfbfeb21aefeae98c34d29f52ffe313e8c7e77060"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\11_heat_exposure_map.pdf",
+          "sha256": "8c77f4019d36f706d3cee705b2b49fe12025cedabd52cc2cc7c0cadc49018f76"
+        }
+      ],
+      "display_rotation_degrees": -1.4758321638037302,
+      "rotation_basis": "Rigid alignment to county minimum bounding rectangle; areas and shapes preserved, original source files unchanged",
+      "north_arrow": "True north at county centroid, rotated with display and fully contained in framed inset; containment asserted for every map",
+      "drought_selection": {
+        "date": "2025-02-25",
+        "highest_category": "D1",
+        "tie_with": "2025-03-04",
+        "rule": "highest mapped severity, then largest county agricultural acreage at that severity; earliest date resolves tie"
+      },
+      "hail_selection": "All five saved dates combined as previously requested",
+      "validation": "PASS: all notebook cells executed; no error outputs; 11 embedded figures; all eight PNG/PDF exports replaced in place and complete; four updated maps visually inspected; CSV unchanged"
+    },
+    {
+      "purpose": "Restyle all four existing exposure maps per user reference arrow and typography request",
+      "created_at_utc": "2026-12-05T19:28:09.950437+00:00",
+      "county_geoid": "19169",
+      "notebook": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures.ipynb",
+      "notebook_sha256": "58883144ad42ef0c476123cf0be481c940279210ae26e9fb7f5da98437b9e9c5",
+      "maps": [
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\08_drought_exposure_map.png",
+          "sha256": "fba283559ba37faf151059fc437e1910f45c5d6929bd99e58ca659bf5150a7e4"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\08_drought_exposure_map.pdf",
+          "sha256": "8ec434aac6adb2faf4990ba5331d5b0132f95ba6aa761c85f529795e7de7b6fe"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\09_flood_depth_exposure_map.png",
+          "sha256": "cdf90c00816f2f876f5f6e60bc7ecd0da9eff1a7f16fc6cc5bdf80473b20f4e7"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\09_flood_depth_exposure_map.pdf",
+          "sha256": "fea8a19898084583eccfb498b317e0e444fa513ee1ca823a562a512807eb99b5"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\10_hail_exposure_map.png",
+          "sha256": "85567de557849ef90f2fdba3a401b2bb415d5febc5bc217008ae3eb22ad87a5d"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\10_hail_exposure_map.pdf",
+          "sha256": "d0d6942922444028b3c662572f4f195db4c8de2b8d61185005cece87aa3ae66d"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\11_heat_exposure_map.png",
+          "sha256": "d928ba54fd327263d42c678211ee2300b5583d5ca55ff7f64d7831660f1d3e2d"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\11_heat_exposure_map.pdf",
+          "sha256": "82b97cd98d31f18666143892aadd7bdbe6ea823936284f44b7f62442a189e1a4"
+        }
+      ],
+      "styling": {
+        "captions": "omitted from map face; retained in notebook MAP_CONTEXT",
+        "font": "Times New Roman",
+        "legend_frames": "black rectangular boxes",
+        "north_arrow": "black/white split arrow matching supplied example, contained within map frame and preserving true north",
+        "title": "Hazard Exposure with Crops"
+      },
+      "map_context": {
+        "08_drought_exposure_map": {
+          "date_or_scenario": "Most intense saved date: 2025-02-25 | D1 - Moderate drought",
+          "interpretation": "Single saved weekly USDM map: highest severity, then largest acreage; earliest date breaks ties.\nFebruary 25 and March 4 tie at D1; February 25 is shown. This is not a combination of dates.",
+          "original_title": "Drought exposure with crop background - Story County"
+        },
+        "09_flood_depth_exposure_map": {
+          "date_or_scenario": "DraftBLE 1% annual-chance modeled scenario | positive flood depth on crop areas",
+          "interpretation": "Single modeled flood scenario, not observed 2025 flood damage. Overlay follows the supplied depth/soil intersection layer.\nUncolored crop areas do not establish absence of hazard where source coverage is unknown.",
+          "original_title": "Flood-depth exposure with crop background - Story County"
+        },
+        "10_hail_exposure_map": {
+          "date_or_scenario": "Highest mapped positive MESH size across 5 saved UTC events | 2025-03-14 to 2025-06-20",
+          "interpretation": "Corrected five-band Story County geometry; maximum across saved events, not a complete annual inventory.\nMissing MESH coverage remains unknown. MESH is radar-estimated hail size, not measured crop damage.",
+          "original_title": "Hail exposure with crop background - Story County"
+        },
+        "11_heat_exposure_map": {
+          "date_or_scenario": "Saved date(s): 2025-06-22 | daily Tmax >95 F (35 C)",
+          "interpretation": "Daily maximum-temperature exposure, not duration at extreme temperature or confirmed crop injury.\nAll saved heat dates included; uncolored crop areas do not establish absence where coverage is unknown.",
+          "original_title": "Heat exposure with crop background - Story County"
+        }
+      },
+      "validation": "PASS: all notebook cells executed; font/title/caption/arrow geometry assertions passed; four PNG and PDF pairs complete and visually inspected; single peak drought date and all-date hail retained; source CSV unchanged"
+    },
+    {
+      "purpose": "Hazard-specific individual map titles plus combined editable 2x2 exposure figure",
+      "created_at_utc": "2026-12-05T19:33:39.146185+00:00",
+      "county_geoid": "19169",
+      "notebook": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures.ipynb",
+      "notebook_sha256": "55087ab6e4c64df271e19aaa3fa90ba162c782172c2addf0e39d79cc72a3c9d9",
+      "exports": [
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\08_drought_exposure_map.png",
+          "sha256": "45e6b4b0b089dba02000c575e9fcbdfdbd13701f28d27cb2cc9bdb13b67ec26e"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\08_drought_exposure_map.pdf",
+          "sha256": "5a399f62f7e3ccf9d217127f96204df7fb7c0f7cad4aa08ee4d2041af11dcc74"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\09_flood_depth_exposure_map.png",
+          "sha256": "2927a4d2130f768f7cca55ce0098fc2b4fbe548ea62f2c3d529299f53b5e5ea7"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\09_flood_depth_exposure_map.pdf",
+          "sha256": "594eaca026cd4bdfd0eac1c7ad140484af6e7b767b17d0f21b43d6229b292266"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\10_hail_exposure_map.png",
+          "sha256": "a4d82b26e1911e675017bdca9352297c54e1a180f4187c103f92ac126edac699"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\10_hail_exposure_map.pdf",
+          "sha256": "eed9d1c0b9c17caa24c83c8304475eaa408e51e0628704f6b2d0bb58fd472f8e"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\11_heat_exposure_map.png",
+          "sha256": "3414e29cabf8c3cb6b9773ddb72c5be8804270f81f17347a252eec34c3ef3117"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\11_heat_exposure_map.pdf",
+          "sha256": "62a6ca9f07e6e6d98f0220d14f9bf857f6c152885ebfe4b56bdb463c22278055"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\12_exposure_maps_2x2.png",
+          "sha256": "bd97591367bb273cb12d6f90d32328465b3f1e069861bccdaef9b5e8b303a475"
+        },
+        {
+          "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\06_final_results\\Story_County_2025_Figures\\12_exposure_maps_2x2.pdf",
+          "sha256": "77dd18b6941bb5552890b96f17a7eee6b1232f8d98ae3ff6a8021d50786d9bad"
+        }
+      ],
+      "panel_order": [
+        "drought upper left",
+        "flood depth upper right",
+        "hail lower left",
+        "heat lower right"
+      ],
+      "titles": [
+        "Drought Exposure with Crops",
+        "Flood Depth Exposure with Crops",
+        "Hail Exposure with Crops",
+        "Heat Exposure with Crops"
+      ],
+      "style_retained": "Times New Roman, black-white split true-north arrows inside frames, boxed legends, no gray explanatory map text or bottom captions",
+      "temporal_selection": "Drought 2025-02-25 (peak tied with 2025-03-04); hail maximum across five saved dates; heat 2025-06-22; flood one modeled scenario",
+      "validation": "PASS: every notebook cell executed; 12 embedded figures including 2x2; titles and fonts asserted; combined PNG visually inspected; all 10 PNG/PDF exports complete; source CSV unchanged"
+    }
+  ]
+}

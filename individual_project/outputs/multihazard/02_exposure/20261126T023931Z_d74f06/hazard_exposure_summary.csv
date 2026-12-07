@@ -1,0 +1,6 @@
+hazard,period,threshold,total_crop_acres,exposed_acres,pct_total_crop_area_exposed,unmapped_acres,status
+FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,12102.83222108309,358.444322709197,2.9616565458520387,0E+7,mapped_overlap_only
+drought,,,12102.83222108309,,,,blocked_or_incomplete
+heat,,,12102.83222108309,,,,blocked_or_incomplete
+flood_depth,,,12102.83222108309,,,,blocked
+hail,,,12102.83222108309,,,,blocked

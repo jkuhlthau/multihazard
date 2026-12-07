@@ -1,0 +1,83 @@
+[
+  {
+    "tabphyname": "muaggatt",
+    "colphyname": "muname",
+    "collabel": "muname",
+    "coldesc": "SYNTHETIC schema fixture",
+    "uom": null,
+    "logicaldatatype": "Float",
+    "domainname": null
+  },
+  {
+    "tabphyname": "muaggatt",
+    "colphyname": "drclassdcd",
+    "collabel": "drclassdcd",
+    "coldesc": "SYNTHETIC schema fixture",
+    "uom": null,
+    "logicaldatatype": "Float",
+    "domainname": null
+  },
+  {
+    "tabphyname": "muaggatt",
+    "colphyname": "drclasswettest",
+    "collabel": "drclasswettest",
+    "coldesc": "SYNTHETIC schema fixture",
+    "uom": null,
+    "logicaldatatype": "Float",
+    "domainname": null
+  },
+  {
+    "tabphyname": "muaggatt",
+    "colphyname": "hydgrpdcd",
+    "collabel": "hydgrpdcd",
+    "coldesc": "SYNTHETIC schema fixture",
+    "uom": null,
+    "logicaldatatype": "Float",
+    "domainname": null
+  },
+  {
+    "tabphyname": "muaggatt",
+    "colphyname": "aws025wta",
+    "collabel": "aws025wta",
+    "coldesc": "SYNTHETIC schema fixture",
+    "uom": "centimeters",
+    "logicaldatatype": "Float",
+    "domainname": null
+  },
+  {
+    "tabphyname": "muaggatt",
+    "colphyname": "aws050wta",
+    "collabel": "aws050wta",
+    "coldesc": "SYNTHETIC schema fixture",
+    "uom": "centimeters",
+    "logicaldatatype": "Float",
+    "domainname": null
+  },
+  {
+    "tabphyname": "muaggatt",
+    "colphyname": "aws0100wta",
+    "collabel": "Available Water Storage 0-100 cm - Weighted Average",
+    "coldesc": "SYNTHETIC schema fixture",
+    "uom": "centimeters",
+    "logicaldatatype": "Float",
+    "domainname": null
+  },
+  {
+    "tabphyname": "muaggatt",
+    "colphyname": "aws0150wta",
+    "collabel": "aws0150wta",
+    "coldesc": "SYNTHETIC schema fixture",
+    "uom": "centimeters",
+    "logicaldatatype": "Float",
+    "domainname": null
+  },
+  {
+    "tabphyname": "muaggatt",
+    "colphyname": "wtdepannmin",
+    "collabel": "wtdepannmin",
+    "coldesc": "SYNTHETIC schema fixture",
+    "uom": null,
+    "logicaldatatype": "Float",
+    "domainname": null
+  }
+]

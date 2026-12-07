@@ -1,0 +1,51 @@
+{
+    "crop_year":  2025,
+    "input_root":  "../../Data",
+    "aoi":  "AreaofInterest/area_of_interest.shp",
+    "analysis_crs":  "EPSG:5070",
+    "hail_reports":  {
+                         "patterns":  [
+                                          "StormEvents_details*.csv/StormEvents_details*.csv",
+                                          "StormEvents_details*.csv"
+                                      ],
+                         "timezone":  "from_CZ_TIMEZONE"
+                     },
+    "output_root":  "../../outputs/multihazard",
+    "execution_order":  [
+                            "data_prep",
+                            "exposure",
+                            "vulnerability",
+                            "risk",
+                            "validation"
+                        ],
+    "datasets":  [
+                     {
+                         "id":  "crops",
+                         "kind":  "raster",
+                         "pattern":  "2025_10m_cdls/2025_10m_cdls.tif",
+                         "date_label":  "2025 crop year",
+                         "units_label":  "categorical crop codes",
+                         "metadata":  "2025_10m_cdls/metadata_CDL25_ISO_19115-3.xml"
+                     },
+                     {
+                         "id":  "counties",
+                         "kind":  "vector",
+                         "pattern":  "US_County_Boundaries.geojson",
+                         "review":  "Boundary vintage not verified; context only."
+                     },
+                     {
+                         "id":  "drought",
+                         "kind":  "vector",
+                         "pattern":  "2025_USDM/USDM_2025*/*.shp",
+                         "date_label":  "weekly release date from parent folder; not a daily observation"
+                     },
+                     {
+                         "id":  "gnatsgo",
+                         "kind":  "soil_mapunits",
+                         "pattern":  "gNATSGO_10_01_2026/muraster_30m.tif",
+                         "date_label":  "Local gNATSGO package dated 2026-10-01; retain survey-specific sacatalog dates; not 2025 measurements",
+                         "review":  "Use supplied soil property aggregation and verify temporal applicability to 2025 crop year; no automatic damage scores.",
+                         "attribute_database":  "../../Data/gNATSGO_10_01_2026/gNATSGO_10_01_2026.gpkg"
+                     }
+                 ]
+}

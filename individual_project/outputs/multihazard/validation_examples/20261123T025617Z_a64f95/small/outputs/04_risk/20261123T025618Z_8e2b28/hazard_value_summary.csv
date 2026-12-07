@@ -1,0 +1,11 @@
+row_type,hazard,event_or_scenario,intensity_band_or_threshold,vulnerability_type,exposed_acres,valued_acres,unvalued_acres,exposed_crop_value_usd,valuation_status,data_label
+total_separate_file,FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,hazard_exposure,29.65264577605984,29.65264577605984,0,14826.32288802992,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,USDM,USDM_20250701,D0+,hazard_exposure,29.65264577605984,29.65264577605984,0,14826.32288802992,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,USDM,USDM_20250701,D1+,hazard_exposure,29.65264577605984,29.65264577605984,0,14826.32288802992,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,USDM,USDM_20250701,D2+,hazard_exposure,0,0.0,0,,unavailable,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,USDM,USDM_20250701,D3+,hazard_exposure,0,0.0,0,,unavailable,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,USDM,USDM_20250701,D4+,hazard_exposure,0,0.0,0,,unavailable,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,flood_depth,SYNTHETIC 1pct flood scenario,Depth >0 ft,hazard_exposure,29.65264577605984,29.65264577605984,0,14826.32288802992,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,hail,2025-07-01,MESH >0 mm,hazard_exposure,29.65264577605984,29.65264577605984,0,14826.32288802992,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,heat,2025-07-01,Tmax > 95 F (35 C),hazard_exposure,29.65264577605984,29.65264577605984,0,14826.32288802992,valued,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA
+total_separate_file,heat,2025-07-02,Tmax > 95 F (35 C),hazard_exposure,0,0.0,0,,unavailable,SYNTHETIC EXAMPLE ONLY - NOT USDA DATA

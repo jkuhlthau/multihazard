@@ -1,0 +1,14 @@
+check,status,detail
+source_handoff_integrity,PASS,SHA256 of exact input artifact
+source_table_integrity,PASS,SHA256 of exact input artifact
+exposure_integrity,PASS,SHA256 of exact input artifact
+reference_snapshot_integrity,PASS,SHA256 of exact input artifact
+vulnerability_handoff_integrity,PASS,SHA256 of exact input artifact
+risk_table_integrity,PASS,SHA256 of exact input artifact
+vulnerability_table_integrity,PASS,Agent 3 artifact hash
+row_count,PASS,All source rows retained in order
+original_fields_preserved,PASS,Crop/year/hazard/band/coverage/acres/values retained exactly
+parameters_units_conditions_and_fractions,PASS,"Reevaluate exact reference, applicability, endpoint, units and fraction bounds"
+economic_loss_and_missingness,PASS,USD times dimensionless damage fraction; no factor substitution or missing-to-zero conversion
+numerical_parameter_availability,NOT CHECKED,709 rows missing compatible parameters; 709 rows lack damage fractions
+scientific_and_independent_GIS_validation,NOT CHECKED,User applicability declaration is recorded; scientific evidence and independent GIS are not validated by this arithmetic audit

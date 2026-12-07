@@ -1,0 +1,54 @@
+{
+  "scenario": "DraftBLE watershed 07080105, 1% annual-chance flood",
+  "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\Flood Depth 2025\\07080105_DraftBLE_Depth_01pct.jp2",
+  "source_sha256": "35fa7a45be43381ce873244806a0591f46e68cede62334c89e57c5abc076b99e",
+  "comparison_source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\DRAFT_DFIRM_Depth_01pct.tif",
+  "comparison_source_sha256": "1bd1bde036bb6cf2b4e681a702982c9890769badaff78a3de429cef20dab4bb8",
+  "source_clip": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\flood_depth\\000_07080105_DraftBLE_Depth_01pct.tif",
+  "source_clip_sha256": "c4a06a9cf862a252747009d524db3c900d3f18443f7d52bafb80dfcb6cd895c5",
+  "comparison_clip": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\draft_dfirm_depth\\000_DRAFT_DFIRM_Depth_01pct.tif",
+  "comparison_clip_sha256": "3f928afeb909832ec8b48d6a57a542429834eb464ee973d0e3283956614d27bb",
+  "agent1_comparison_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261126T023044Z_3060f3\\handoff.json",
+  "grid": {
+    "crs": "EPSG:3417",
+    "shape": [
+      9017,
+      6736
+    ],
+    "transform": [
+      3.280833329999977,
+      0.0,
+      4843751.018169379,
+      0.0,
+      -3.28083332999998,
+      3483948.035191121,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "counts": {
+    "positive_jp2": 2035179,
+    "positive_jp2_reference_nodata": 0,
+    "zero_jp2_reference_zero": 2837,
+    "zero_jp2_reference_positive": 0,
+    "zero_jp2_reference_nodata": 58341053,
+    "masked_jp2": 359443,
+    "positive_pairs_outside_tolerance": 0
+  },
+  "max_error_feet": 3.8146972691777137e-07,
+  "tolerance_feet": 1e-06,
+  "verified_positive_raw_range": [
+    1,
+    1230
+  ],
+  "raw_scale_to_feet": 0.01,
+  "raw_offset_feet": 0.0,
+  "raw_scale_to_meters": 0.003048,
+  "raw_offset_meters": 0.0,
+  "raw_zero_handling": "Unknown background. JP2 zero occurs both in the valid zero and NoData cells of the aligned reference. Mask all raw zeros.",
+  "physical_unit_evidence": "Iowa DNR compressed-depth documentation establishes product units of feet. Conversion is supported by exact-grid comparison with the local decimal-depth TIFF previously sourced from the DNR viewer, across the study-area clip.",
+  "physical_unit_source": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+  "method": "Compare all positive cells from the clipped JP2 against collocated reference TIFF values. No resampling. Treat zero separately.",
+  "limits": "Empirical encoding verification for the SHA-256-bound JP2 over the compared study area, not a provider-issued encoding specification or validation of modeled flood depths. Reference TIFF is only used for this check."
+}

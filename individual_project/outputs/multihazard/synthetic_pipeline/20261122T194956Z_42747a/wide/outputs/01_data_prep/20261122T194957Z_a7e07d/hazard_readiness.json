@@ -1,0 +1,54 @@
+{
+  "flood_depth": [
+    {
+      "owner": "data_prep",
+      "status": "ready",
+      "encoding_verified": true,
+      "canonical_units": "ft",
+      "canonical_scale": 1,
+      "canonical_offset": 0,
+      "declaration": {
+        "reviewed": true,
+        "source_sha256": "bb2946e47cac4ce6f29f98a2b12d58cf6a91c5d3f217a1df86a3cc1c7d340020",
+        "raw_scale": 1,
+        "raw_offset": 0,
+        "physical_units": "ft",
+        "evidence": "SYNTHETIC fixture creation: explicitly written physical feet",
+        "background_definition": "Zero means zero modeled depth; source mask means unknown",
+        "scenario": "SYNTHETIC 1pct flood scenario"
+      },
+      "output_sha256": "f261d0ff2d4d05474f8d66e9dea266fad67ab67c340fb4ab8b0e2a22eb2cbaef",
+      "scenario": "SYNTHETIC 1pct flood scenario",
+      "source_sha256": "bb2946e47cac4ce6f29f98a2b12d58cf6a91c5d3f217a1df86a3cc1c7d340020"
+    }
+  ],
+  "hail": {
+    "owner": "data_prep",
+    "status": "needs_review",
+    "events": [
+      {
+        "owner": "data_prep",
+        "status": "needs_review",
+        "event_utc_date": "2025-07-01",
+        "reason": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194956Z_42747a\\\\wide\\\\outputs\\\\01_data_prep\\\\20261122T194957Z_a7e07d\\\\hail\\\\ready_000_MRMS_MESH_Max_1440min_00.50_20250702-000000.tif'"
+      },
+      {
+        "owner": "data_prep",
+        "status": "needs_review",
+        "event_utc_date": "2025-07-03",
+        "reason": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\jenku\\\\Documents\\\\GMU\\\\GGS 662 - Agentic GeoAI\\\\Github\\\\Agentic-GeoAI\\\\individual_project\\\\outputs\\\\multihazard\\\\synthetic_pipeline\\\\20261122T194956Z_42747a\\\\wide\\\\outputs\\\\01_data_prep\\\\20261122T194957Z_a7e07d\\\\hail\\\\ready_001_MRMS_MESH_Max_1440min_00.50_20250704-000000.tif'"
+      }
+    ],
+    "local_report_files": [
+      {
+        "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_pipeline\\20261122T194956Z_42747a\\inputs\\Storms_example.csv",
+        "sha256": "195f2a16faecf87d28033170373d2610335cef854ce354eaadb317225bf04128",
+        "hail_rows": 2,
+        "invalid_hail_coordinates": 0,
+        "invalid_hail_dates": 0,
+        "aoi_hail_rows": 2
+      }
+    ],
+    "interpretation": "No local reports is not proof of no hail. Event dates come exclusively from local report contents."
+  }
+}

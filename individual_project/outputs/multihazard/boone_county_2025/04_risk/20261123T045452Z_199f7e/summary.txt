@@ -1,0 +1,9 @@
+Exposed crop value — valuation year 2025
+
+Main report rows: 7788; upstream rows retained in audit: 7788
+Rows with valued acreage: 0
+Valuation source: offline Quick Stats CSV exports (2 files); no API key or network required.
+
+Dollars are exposed crop value, not economic loss.
+Totals are independent per hazard/event/threshold. Do not sum nested thresholds or repeated dates.
+See hazard_value_summary.csv for independent totals; geographic_valuations.csv contains supporting detail and must not be added to the main rows.

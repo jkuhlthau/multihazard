@@ -1,0 +1,6 @@
+{
+  "vulnerability_mode": "synthetic",
+  "vulnerability_handoff": "../../outputs/multihazard/03_vulnerability/20261127T024949Z_eeb94c/handoff.json",
+  "exposed_value_handoff": "../../outputs/multihazard/04_risk/20261127T030143Z_17cc19/handoff.json",
+  "include_zero_exposure": false
+}

@@ -1,0 +1,30 @@
+{
+  "agent": "validation",
+  "assessment": "exposure_by_intensity",
+  "status": "passed_internal_checks",
+  "risk_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\04_risk\\20261128T173209Z_5b1164\\exposed_crop_value_by_intensity.handoff.json",
+  "export_rows": 709,
+  "mapped_parent_groups_reconciled": 3322,
+  "row_counts_by_hazard": {
+    "FEMA_SFHA": 15,
+    "USDM": 481,
+    "heat": 14,
+    "flood_depth": 64,
+    "hail": 135
+  },
+  "coverage_rows": {
+    "partial_coverage": 183,
+    "mapped_coverage_complete": 45,
+    "coverage_unverified": 481
+  },
+  "valuation_rows": {
+    "valued": 441,
+    "benchmark_unavailable": 268
+  },
+  "acreage_tolerance": 0.02,
+  "limitations": [
+    "Interval disjointness and acreage reconciliation are internal checks.",
+    "Independent GIS recomputation was not performed.",
+    "USDM coverage outside the mapped categories was not established."
+  ]
+}

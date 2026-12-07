@@ -1,0 +1,1 @@
+ALL INPUTS FABRICATED. No NOAA or USDA observations. Hail fixtures are TIFF-encoded rasters with emulated GRIB metadata, not a test of real GRIB decoding. No network requests allowed.

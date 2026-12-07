@@ -1,0 +1,109 @@
+{
+  "agent": "risk",
+  "report": "exposed_crop_value",
+  "valuation_year": 2025,
+  "status": "completed",
+  "example_only": false,
+  "aoi": {
+    "source": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\test_aoi_1km\\test_aoi_1km.shp",
+    "crs": "EPSG:32615",
+    "geometry_sha256": "29e0b8657f33449b1e59415268f8b0cd1822f087ebcb70ca90f809dad47c7418",
+    "selection": {
+      "layer": null,
+      "field": null,
+      "value": null
+    },
+    "repaired_geometries": 0,
+    "geodesic_area_km2": 1.0007068661753535,
+    "analysis_crs": "EPSG:5070",
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\small test\\01_data_prep\\20261126T002123Z_07f7b2\\aoi.gpkg"
+  },
+  "exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\small test\\02_exposure\\20261126T002426Z_010e7f\\handoff.json",
+  "exposure_handoff_sha256": "acdbcdb0c607d878aac98c5f3978e2c62ec39d24df7ce81673fae49ccb4a5862",
+  "valuation_basis": "exposure",
+  "vulnerability_handoffs": {},
+  "valuation_source": "local_csv",
+  "offline": true,
+  "county_boundaries": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\US_County_Boundaries.geojson",
+  "county_boundary_note": "Use full coverage for new AOIs; existing pilot county boundary vintage remains unverified.",
+  "yield_geography_policy": "County yields for each spatial county portion, with explicitly labeled same-year state yield fallback",
+  "multi_county_state_policy_applied": false,
+  "input_row_count": 6,
+  "output_row_count": 6,
+  "audit_row_count": 6,
+  "acreage_check": "Every upstream acreage row retained exactly in exposed_crop_value_audit.csv; main report condenses wholly nonapplicable heat to one N/A row",
+  "units_check": "production units/acre * USD/production unit = USD/acre; multiplied only after exact product/practice/unit matching",
+  "unavailable_upstream_hazards": {
+    "drought": {
+      "status": "blocked_or_incomplete",
+      "reason": "No weekly USDM inputs in handoff",
+      "exposed_acres": null
+    },
+    "heat": {
+      "status": "blocked_or_incomplete",
+      "reason": "Prepared temperature inputs missing",
+      "exposed_acres": null
+    },
+    "flood_depth": {
+      "status": "blocked",
+      "reason": "Agent 1 has not approved units/encoding/event readiness",
+      "exposed_acres": null
+    },
+    "hail": {
+      "status": "blocked",
+      "reason": "Agent 1 hail event readiness required",
+      "exposed_acres": null
+    }
+  },
+  "source_documentation": "https://quickstats.nass.usda.gov/api",
+  "nass_audit": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\small test\\04_risk\\20261126T002438Z_05350d\\nass_audit.json",
+  "limitations": [
+    "County or state marketing-year prices are benchmarks, not farm receipts.",
+    "No crop substitutions or unreviewed product assumptions.",
+    "No economic loss, damage fractions, annual expected loss or combined multi-hazard total calculated."
+  ],
+  "config": {
+    "valuation_basis": "exposure",
+    "valuation_year": 2025,
+    "county_boundaries": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\US_County_Boundaries.geojson",
+    "crop_products": {
+      "5": {
+        "crop_label": "Soybeans",
+        "commodity_desc": "SOYBEANS",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "production_unit": "BU",
+        "match_evidence": "CDL crop code 5 names soybeans. Require the exact NASS soybean series."
+      },
+      "24": {
+        "crop_label": "Winter Wheat",
+        "commodity_desc": "WHEAT",
+        "class_desc": "WINTER",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "production_unit": "BU",
+        "match_evidence": "CDL code 24 specifically winter wheat; do not substitute all wheat."
+      },
+      "28": {
+        "crop_label": "Oats",
+        "commodity_desc": "OATS",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "production_unit": "BU",
+        "match_evidence": "CDL code 28 identifies oats. Use grain yield and the matching bushel price."
+      }
+    },
+    "crop_year": 2025,
+    "exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\small test\\02_exposure\\20261126T002426Z_010e7f\\handoff.json",
+    "vulnerability_handoffs": {},
+    "economic_inputs_reviewed": false,
+    "yield_input": null,
+    "price_input": null,
+    "loss_response_input": null,
+    "target": "exposed_crop_value_usd",
+    "valuation_source": "local_csv",
+    "quickstats_csv_folder": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\USDA_QuickStats",
+    "price_geography_policy": "state",
+    "yield_geography_policy": "county_portions"
+  },
+  "next_agent_started": false
+}

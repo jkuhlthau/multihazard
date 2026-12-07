@@ -1,0 +1,17 @@
+Numerical vulnerability preparation: INCOMPLETE
+709 original valuation rows preserved.
+{"missing_parameters": 684, "available": 25}
+{"damage_fraction_unavailable": 684, "calculated": 25}
+Blank loss means unavailable, never zero. No combined loss total.
+Original results and production latest pointers preserved.
+County-year drought results: drought_county_year_results.csv
+{"incomplete_drought_inputs": 2, "no_matching_published_coefficient": 20}
+Annual drought fractions are separate from weekly exposure rows; no double weighting.
+County-year hail results: hail_county_year_results.csv; also appended to final_results.csv with row_type=county_year_hail.
+{"calculated": 2, "no_matching_published_coefficient": 20}
+Hail loss/gain are county-year effects on baseline county crop value, not per-MESH-acre losses.
+
+Story County (19169) corrected five-band spatial hail replacement: 135 old rows replaced with 505 corrected rows across five event dates. Final CSV: 1101 rows.
+Exposed crop values recomputed using unchanged crop/year benchmarks. All 574 non-hail rows and 22 county-year hail rows preserved.
+Original 709-row valuation statement above describes upstream input, not the updated final CSV. Existing upstream validation remains INCOMPLETE.
+Replacement checks: PASS; see story_hail_replacement_validation.json. Original CSV, handoff and summary saved as *.before_story_hail_5bands.*.

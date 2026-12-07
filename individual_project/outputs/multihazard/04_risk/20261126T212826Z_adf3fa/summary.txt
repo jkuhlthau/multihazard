@@ -1,0 +1,3 @@
+SIMULATED - SYNTHETIC CURVES - NOT FOR INSURANCE RECOMMENDATIONS
+Calculated rows: 1
+Unknown inputs retain null losses. No combined or annual expected loss.

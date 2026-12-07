@@ -1,0 +1,3 @@
+row_type,hazard,event_or_scenario,intensity_band_or_threshold,vulnerability_type,exposed_acres,valued_acres,unvalued_acres,exposed_crop_value_usd,valuation_status
+total_separate_file,FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,hazard_exposure,358.444322709197,206.078001012221,152.36632169697603,137402.50717489835,partial_total
+total_separate_file,flood_depth,"DraftBLE watershed 07080105, 1% annual-chance flood",Depth >0 m,hazard_exposure,220.01510615308285,119.73185262793022,100.28325352515263,79831.21273967248,partial_total

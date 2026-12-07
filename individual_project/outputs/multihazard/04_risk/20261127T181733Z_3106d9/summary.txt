@@ -1,0 +1,11 @@
+Exposed crop value — valuation year 2025
+
+Main report rows: 288; upstream rows retained in audit: 4160
+Rows with valued acreage: 72
+Valuation source: offline Quick Stats CSV exports (4 files); the valuation script uses local evidence.
+
+Dollars are exposed crop value, not economic loss.
+Totals are independent per hazard/event/threshold. Do not sum nested thresholds or repeated dates.
+See hazard_value_summary.csv for independent totals; geographic_valuations.csv contains supporting detail and must not be added to the main rows.
+
+Crop product confirmation needed for: Sunflower (ID 6), Clover/Wildflowers (ID 58), Switchgrass (ID 60). Ask which USDA products represent these crops.

@@ -1,0 +1,4 @@
+{
+  "risk_handoff": "../outputs/multihazard/04_risk/20261128T173209Z_5b1164/exposed_crop_value_by_intensity.handoff.json",
+  "vulnerability_reference_file": "vulnerability/vulnerability_reference.csv"
+}

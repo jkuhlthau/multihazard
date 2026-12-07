@@ -1,0 +1,78 @@
+{
+  "retried_at_utc": "2026-11-27T19:24:45.723311+00:00",
+  "source_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261127T190212Z_ae7a45\\handoff.json",
+  "results": [
+    {
+      "event_utc_date": "2025-04-23",
+      "s3_key": "CONUS/MESH_Max_1440min_00.50/20250424/MRMS_MESH_Max_1440min_00.50_20250424-000000.grib2.gz",
+      "url": "https://noaa-mrms-pds.s3.amazonaws.com/CONUS/MESH_Max_1440min_00.50/20250424/MRMS_MESH_Max_1440min_00.50_20250424-000000.grib2.gz",
+      "listing_url": "https://noaa-mrms-pds.s3.amazonaws.com/?list-type=2&prefix=CONUS%2FMESH_Max_1440min_00.50%2F20250424%2FMRMS_MESH_Max_1440min_00.50_20250424-000000.grib2.gz&max-keys=10",
+      "status": "downloaded_and_verified",
+      "path": "individual_project\\outputs\\multihazard\\01_data_prep\\20261127T190212Z_ae7a45\\hail_retry_20261127\\MRMS_MESH_Max_1440min_00.50_20250424-000000.grib2",
+      "bytes": 797218,
+      "sha256": "ef13c2c8ef18b41fd5842fb31a53ee2e8c87a7789f80930e19868b4d4b845779",
+      "tags": {
+        "GRIB_UNIT": "[mm]",
+        "GRIB_COMMENT": "MESH Hail Swath 1440-min [mm]",
+        "GRIB_ELEMENT": "MESHMax1440min",
+        "GRIB_SHORT_NAME": "500-GPML",
+        "GRIB_REF_TIME": "1745452800",
+        "GRIB_VALID_TIME": "1745452800",
+        "GRIB_FORECAST_SECONDS": "0",
+        "GRIB_DISCIPLINE": "209",
+        "GRIB_IDS": "CENTER=161(US-OAR) SUBCENTER=0 MASTER_TABLE=255 LOCAL_TABLE=1 SIGNF_REF_TIME=3(Observation_time) REF_TIME=2025-04-24T00:00:00Z PROD_STATUS=2(Research) TYPE=7(Processed_radar_observations)",
+        "GRIB_PDS_PDTN": "0",
+        "GRIB_PDS_TEMPLATE_NUMBERS": "3 34 8 0 97 0 0 0 0 0 0 0 0 102 0 0 0 1 244 255 1 0 0 0 0",
+        "GRIB_PDS_TEMPLATE_ASSEMBLED_VALUES": "3 34 8 0 97 0 0 0 0 102 0 500 255 1 0"
+      }
+    },
+    {
+      "event_utc_date": "2025-05-19",
+      "s3_key": "CONUS/MESH_Max_1440min_00.50/20250520/MRMS_MESH_Max_1440min_00.50_20250520-000000.grib2.gz",
+      "url": "https://noaa-mrms-pds.s3.amazonaws.com/CONUS/MESH_Max_1440min_00.50/20250520/MRMS_MESH_Max_1440min_00.50_20250520-000000.grib2.gz",
+      "listing_url": "https://noaa-mrms-pds.s3.amazonaws.com/?list-type=2&prefix=CONUS%2FMESH_Max_1440min_00.50%2F20250520%2FMRMS_MESH_Max_1440min_00.50_20250520-000000.grib2.gz&max-keys=10",
+      "status": "downloaded_and_verified",
+      "path": "individual_project\\outputs\\multihazard\\01_data_prep\\20261127T190212Z_ae7a45\\hail_retry_20261127\\MRMS_MESH_Max_1440min_00.50_20250520-000000.grib2",
+      "bytes": 809769,
+      "sha256": "b6ebd9b60edc54beaf5c855b96ec7b25747a094d377bd7b32ac8eb3d0ec39b3e",
+      "tags": {
+        "GRIB_UNIT": "[mm]",
+        "GRIB_COMMENT": "MESH Hail Swath 1440-min [mm]",
+        "GRIB_ELEMENT": "MESHMax1440min",
+        "GRIB_SHORT_NAME": "500-GPML",
+        "GRIB_REF_TIME": "1747699200",
+        "GRIB_VALID_TIME": "1747699200",
+        "GRIB_FORECAST_SECONDS": "0",
+        "GRIB_DISCIPLINE": "209",
+        "GRIB_IDS": "CENTER=161(US-OAR) SUBCENTER=0 MASTER_TABLE=255 LOCAL_TABLE=1 SIGNF_REF_TIME=3(Observation_time) REF_TIME=2025-05-20T00:00:00Z PROD_STATUS=2(Research) TYPE=7(Processed_radar_observations)",
+        "GRIB_PDS_PDTN": "0",
+        "GRIB_PDS_TEMPLATE_NUMBERS": "3 34 8 0 97 0 0 0 0 0 0 0 0 102 0 0 0 1 244 255 1 0 0 0 0",
+        "GRIB_PDS_TEMPLATE_ASSEMBLED_VALUES": "3 34 8 0 97 0 0 0 0 102 0 500 255 1 0"
+      }
+    },
+    {
+      "event_utc_date": "2025-06-20",
+      "s3_key": "CONUS/MESH_Max_1440min_00.50/20250621/MRMS_MESH_Max_1440min_00.50_20250621-000000.grib2.gz",
+      "url": "https://noaa-mrms-pds.s3.amazonaws.com/CONUS/MESH_Max_1440min_00.50/20250621/MRMS_MESH_Max_1440min_00.50_20250621-000000.grib2.gz",
+      "listing_url": "https://noaa-mrms-pds.s3.amazonaws.com/?list-type=2&prefix=CONUS%2FMESH_Max_1440min_00.50%2F20250621%2FMRMS_MESH_Max_1440min_00.50_20250621-000000.grib2.gz&max-keys=10",
+      "status": "downloaded_and_verified",
+      "path": "individual_project\\outputs\\multihazard\\01_data_prep\\20261127T190212Z_ae7a45\\hail_retry_20261127\\MRMS_MESH_Max_1440min_00.50_20250621-000000.grib2",
+      "bytes": 1002056,
+      "sha256": "8097b32289e5a69b1e82e16efa3d8b2faf8cc4ca5bf42c99a8a836c292c1ec25",
+      "tags": {
+        "GRIB_UNIT": "[mm]",
+        "GRIB_COMMENT": "MESH Hail Swath 1440-min [mm]",
+        "GRIB_ELEMENT": "MESHMax1440min",
+        "GRIB_SHORT_NAME": "500-GPML",
+        "GRIB_REF_TIME": "1750464000",
+        "GRIB_VALID_TIME": "1750464000",
+        "GRIB_FORECAST_SECONDS": "0",
+        "GRIB_DISCIPLINE": "209",
+        "GRIB_IDS": "CENTER=161(US-OAR) SUBCENTER=0 MASTER_TABLE=255 LOCAL_TABLE=1 SIGNF_REF_TIME=3(Observation_time) REF_TIME=2025-06-21T00:00:00Z PROD_STATUS=2(Research) TYPE=7(Processed_radar_observations)",
+        "GRIB_PDS_PDTN": "0",
+        "GRIB_PDS_TEMPLATE_NUMBERS": "3 34 8 0 97 0 0 0 0 0 0 0 0 102 0 0 0 1 244 255 1 0 0 0 0",
+        "GRIB_PDS_TEMPLATE_ASSEMBLED_VALUES": "3 34 8 0 97 0 0 0 0 102 0 500 255 1 0"
+      }
+    }
+  ]
+}

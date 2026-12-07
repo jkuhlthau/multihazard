@@ -1,0 +1,113 @@
+{
+  "status": "mapunit_geometry_prepared_properties_unavailable",
+  "mapunit_count": 36,
+  "missing_lookup_values": [],
+  "mapunit_lookup": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261121T202434Z_73a896\\gnatsgo\\mapunit_lookup.csv",
+  "mapunit_polygons": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261121T202434Z_73a896\\gnatsgo\\soil_mapunits.gpkg",
+  "mapunit_area_m2": 60362204.20034007,
+  "aoi_area_m2": 60362204.20034018,
+  "source_release_label": "gnatsgo_rasters_30m_US_2027",
+  "release_date_statement": "10/01/2026",
+  "crop_year": 2025,
+  "temporal_status": "Soil-data release differs from crop year; historical applicability requires review",
+  "soil_property_status": "No accompanying soil-property GeoPackage/database found in downloaded raster package",
+  "required_for_vulnerability": [
+    "Matching-release gNATSGO attribute database keyed by MUKEY",
+    "Documented drainage and hydrologic attributes, with component aggregation method",
+    "Available water storage/capacity with specified depth interval and units",
+    "Hydraulic conductivity and soil texture with depth interval and units, if required by chosen model",
+    "A sourced model describing how soil covariates affect crop response; no arbitrary scores"
+  ],
+  "citations": {
+    "raster": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\gnatsgo_rasters_30m_US_2027\\muraster_30m.tif",
+    "raster_attribute_table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\gnatsgo_rasters_30m_US_2027\\muraster_30m.tif.vat.dbf",
+    "readme": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\gnatsgo_rasters_30m_US_2027\\_ReadMe.txt",
+    "readme_sha256": "1fdfba65909a434a2ae020a01f3ec53943ed3c4462daa50fef412ad57d9a1309",
+    "documentation_url": "https://www.nrcs.usda.gov/resources/data-and-reports/gridded-national-soil-survey-geographic-database-gnatsgo",
+    "retrieval_note": "Local supplied files reused; original download URL/time not supplied. Documentation URL is not a claimed data download."
+  },
+  "limitations": [
+    "Map units can contain multiple soil components; a raster key is not a field measurement.",
+    "Native 30 m soil information is not downscaled to the 10 m CDL grid."
+  ],
+  "survey_source_context": [
+    {
+      "Value": 32529,
+      "Count": 1650719.0,
+      "AREASYMBOL": "IA015",
+      "AREATYPE": "Non-MLRA Soil Survey Area",
+      "SPATIALVER": 13,
+      "source": "SSURGO"
+    }
+  ],
+  "survey_raster_metadata": {
+    "dataset": "gnatsgo_survey",
+    "issues": [],
+    "value_semantics": "categorical_identifier",
+    "raster_sidecar": {
+      "path": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\gnatsgo_rasters_30m_US_2027\\SARASTER_30m_CONUS_2027.tif.xml",
+      "sha256": "39c57bc0607b54954a1407f20c889e706c87f737d3c766ca3c21b20da2b3e1e7",
+      "band_unit_statements": [],
+      "metadata_dates": [
+        "20261001"
+      ],
+      "interpretation": "Sidecar statements retained as evidence; not silently used to convert raw values."
+    },
+    "crs": "EPSG:5070",
+    "crs_axis_units": [
+      "metre",
+      "metre"
+    ],
+    "resolution": [
+      30.0,
+      30.0
+    ],
+    "source_nodata": 0.0,
+    "source_bounds": [
+      -2356125.0,
+      260985.0,
+      2263755.0,
+      3172575.0
+    ],
+    "units": [
+      null
+    ],
+    "band_descriptions": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "source_extent_covers_aoi": true,
+    "band_metadata": [
+      {}
+    ],
+    "bands": [
+      {
+        "band": 1,
+        "aoi_selected_cells": 67607,
+        "source_mask_valid_cells": 67607,
+        "source_missing_or_nonfinite_inside_aoi": 0,
+        "outside_aoi_cells": 3541,
+        "negative_values": 0,
+        "zero_values": 0,
+        "minimum": 32529.0,
+        "maximum": 32529.0
+      }
+    ],
+    "output": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261121T202434Z_73a896\\gnatsgo\\survey_area_ids.tif"
+  },
+  "crop_coverage": {
+    "crop_area_m2": 48978424.303119764,
+    "soil_overlap_m2": 48978424.303119436,
+    "outside_soil_footprints_m2": 3.2782554626464844e-07,
+    "missing_mukey_overlap_m2": 0.0
+  },
+  "crop_reference": {
+    "handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261120T191249Z_511934\\handoff.json",
+    "crop_layer": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\01_data_prep\\20261120T191249Z_511934\\crop_inventory\\crop_areas.gpkg"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "provider": "Iowa DNR / Iowa Geodata",
+  "source_page": "https://geodata.iowa.gov/pages/8789521879b141f284e3c1d4c44a78b3?preview=true",
+  "metadata_api_url": "https://www.arcgis.com/sharing/rest/content/items/8789521879b141f284e3c1d4c44a78b3/data?f=json",
+  "retrieved_at_utc": "2026-11-21T19:35:59.233982+00:00",
+  "description_html": [
+    "<h5><br></h5><p>Depth grid represents flood depth in feet, calculated by subtracting terrain elevation from water surface elevation.&nbsp; This product is primarily used to identify the depth of flooding for a particular area during a specific Annual Exceedance Probability (AEP) modeled event.&nbsp; This data is a draft and is not to be used for regulatory purposes but may be used as best available data.</p><p>This depth grid was produced during the Iowa DNR's 2D Base-Level Engineering (2D BLE) mapping effort.&nbsp; The data was derived from high-resolution LiDAR topographic data and HEC-RAS hydraulic models.&nbsp; For more information on the 2D BLE project visit: www.iowadnr.gov/floodplainmap/</p><p><br></p>"
+  ],
+  "huc07080105_download_links": [
+    {
+      "url": "https://iowageodata2.s3.us-east-2.amazonaws.com/inlandWaters/floodplains/flood_depth2/depth_07080105.zip",
+      "label": "07080105_South_Skunk"
+    }
+  ],
+  "depth_units": "ft",
+  "conversion_to_m": "Multiply physical feet by 0.3048; file encoding/scale must be checked separately."
+}

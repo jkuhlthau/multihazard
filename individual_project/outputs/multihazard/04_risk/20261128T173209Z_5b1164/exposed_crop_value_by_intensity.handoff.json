@@ -1,0 +1,19 @@
+{
+  "agent": "risk",
+  "assessment": "exposed_crop_value_by_intensity",
+  "intensity_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\03_vulnerability\\story_2025_intensity\\handoff.json",
+  "intensity_sha256": "cdac601a452e36a795e30a974342b73ef5bcf479580c090669b66cd7ddd0170b",
+  "benchmark_run_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\04_risk\\20261128T173209Z_5b1164\\handoff.json",
+  "benchmark_sources": {
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\04_risk\\20261128T173209Z_5b1164\\exposed_crop_value.csv": "94b2e225c0481fe87529e893210229ef60d562acff4128880ec0b0d1b599d908",
+    "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\04_risk\\20261128T173209Z_5b1164\\exposed_crop_value_editable.csv": "13c78e4c46b06ac2cdde35b19bd427352aef20f937e65aee238bfc8dbe0dbec9"
+  },
+  "override_crop_codes": [
+    "1",
+    "36",
+    "53",
+    "229"
+  ],
+  "table": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\04_risk\\20261128T173209Z_5b1164\\exposed_crop_value_by_intensity.csv",
+  "table_sha256": "5cd0f8054a7ed4aa0d9e3e479f78618df2ba0408490e7774fd304f8fb018841f"
+}

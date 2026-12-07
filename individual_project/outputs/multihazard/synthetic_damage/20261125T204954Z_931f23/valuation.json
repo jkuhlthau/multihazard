@@ -1,0 +1,20 @@
+{
+  "exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T204954Z_931f23\\02_exposure\\fixture\\handoff.json",
+  "county_boundaries": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_damage\\20261125T204954Z_931f23\\inputs\\counties.gpkg",
+  "crop_year": 2025,
+  "valuation_year": 2025,
+  "valuation_basis": "exposure",
+  "crop_products": {
+    "5": {
+      "crop_label": "Soybeans",
+      "match_evidence": "SYNTHETIC fixture explicitly specifies soybeans",
+      "commodity_desc": "SOYBEANS",
+      "class_desc": "ALL CLASSES",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+      "production_unit": "BU"
+    }
+  },
+  "yield_geography_policy": "county_portions",
+  "price_geography_policy": "state"
+}

@@ -1,0 +1,24 @@
+{
+  "valuation_year": 2025,
+  "crop_year": 2025,
+  "valuation_basis": "vulnerability",
+  "exposure_handoff": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193326Z_8204d0\\exposure.json",
+  "county_boundaries": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193326Z_8204d0\\single.gpkg",
+  "vulnerability_handoffs": {
+    "flood": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193326Z_8204d0\\flood\\handoff.json",
+    "drought": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193326Z_8204d0\\drought\\handoff.json",
+    "heat": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193326Z_8204d0\\heat\\handoff.json",
+    "hail": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261122T193326Z_8204d0\\hail\\handoff.json"
+  },
+  "crop_products": {
+    "5": {
+      "crop_label": "Soybeans",
+      "commodity_desc": "SOYBEANS",
+      "class_desc": "ALL CLASSES",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+      "production_unit": "BU",
+      "match_evidence": "SYNTHETIC EXAMPLE mapping"
+    }
+  }
+}

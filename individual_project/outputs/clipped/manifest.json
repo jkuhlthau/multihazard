@@ -1,0 +1,26 @@
+{
+  "sources": {
+    "aoi": "Data/AreaofInterest/area_of_interest.shp",
+    "drought": "NCLIMGRID_DAILY-speih-90d.tif",
+    "heat": "tmax.2025.nc",
+    "flood": "Data/IAFloodLayer/NFHL_19_20260927.gdb",
+    "crops": "Data/2025_10m_cdls/2025_10m_cdls.tif"
+  },
+  "aoi_bounds_epsg4326": [
+    -93.785,
+    41.976,
+    -93.704,
+    42.057
+  ],
+  "python": "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\.venv-agentic-geoai\\Scripts\\python.exe",
+  "versions": {
+    "geopandas": "1.1.4",
+    "rasterio": "1.5.1",
+    "xarray": "2026.9.0",
+    "rioxarray": "0.23.0"
+  },
+  "crop_crs_override": "EPSG:5070; confirmed in source ISO XML metadata",
+  "temperature_selection": "Native cells intersecting AOI; all_touched=True; full year 2025; degC",
+  "drought_date": "Not identified in filename; verify before temporal comparison",
+  "flood_layer": "S_FLD_HAZ_AR; all zone categories retained"
+}

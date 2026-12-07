@@ -1,0 +1,34 @@
+Numerical vulnerability preparation: INCOMPLETE
+709 original valuation rows preserved.
+{"missing_parameters": 684, "available": 25}
+{"damage_fraction_unavailable": 684, "calculated": 25}
+Blank loss means unavailable, never zero. No combined loss total.
+Original results and production latest pointers preserved.
+County-year drought results: drought_county_year_results.csv
+{"incomplete_drought_inputs": 2, "no_matching_published_coefficient": 20}
+Annual drought fractions are separate from weekly exposure rows; no double weighting.
+County-year hail results: hail_county_year_results.csv; also appended to final_results.csv with row_type=county_year_hail.
+{"calculated": 2, "no_matching_published_coefficient": 20}
+Hail loss/gain are county-year effects on baseline county crop value, not per-MESH-acre losses.
+
+Story County (19169) corrected five-band spatial hail replacement: 135 old rows replaced with 505 corrected rows across five event dates. Final CSV: 1101 rows.
+Exposed crop values recomputed using unchanged crop/year benchmarks. All 574 non-hail rows and 22 county-year hail rows preserved.
+Original 709-row valuation statement above describes upstream input, not the updated final CSV. Existing upstream validation remains INCOMPLETE.
+Replacement checks: PASS; see story_hail_replacement_validation.json. Original CSV, handoff and summary saved as *.before_story_hail_5bands.*.
+
+Drought D0/D1 category parameters added to Corn and Soybeans rows in drought_yield_loss_fraction_per_weighted_week. User values verified as 1-exp(beta), rounded to six decimals, against saved Kuwayama coefficients.
+These are one-weighted-week response parameters, not county-year fractions. Full-season loss and dollar loss remain unavailable because required weeks/coverage are incomplete. Unsupported crop fractions remain blank. See drought_category_fractions_validation.json.
+
+Consolidated 10 missing county_year_hail_size rows (five categories each for Corn and Soybeans) from existing Story run 20261205T005646Z_numerical_17863c. Fractions and dollar values copied exactly. All 1101 existing rows unchanged; final count 1111.
+Size-only model estimates are nonadditive diagnostics; do not sum with combined county-year hail loss or apply to MESH acreage. Consolidation source and validation retained in handoff.json.
+
+Added county_period_drought summaries for Corn and Soybeans in final_results.csv: verified Jan 7-Apr 15, 2025 only; 15 weeks; W_D0=13, W_D1=2, W_D2-D4=0. Status partial_crop_year.
+Corn: modeled D0/D1 drought loss fraction=0.024514516386533614; USD=3298861.587590003948171492728.
+Soybeans: modeled D0/D1 drought loss fraction=0.03532112013341512; USD=2500771.258303393658399230929.
+Count each county-period result once per crop. Weekly exposure rows unchanged; missing/unknown weeks not assumed zero; full-season sidecar remains unavailable. Sources, calculations and validation retained in handoff.json.
+
+User-requested hail fraction repetition: copied matching county-year size-only model fractions onto 25 Corn and 25 Soybeans spatial hail rows, matched by county, crop, year and exact diameter category.
+Repeated fraction scope is reference only; no per-date dollars calculated. Use county-year summaries for modeled dollar loss. Repeated rows marked do not sum or value per event. All other hazards, exposure acreages, summary fractions and dollar values unchanged. Details and validation retained in handoff.json.
+
+Heat source values consolidated in existing central vulnerability_reference.csv: Corn 0.0377, Soybeans 0.0346, Alfalfa 0.4041; Orchardgrass approximate 0.40 and 0.47 retained as separate cutting-height treatments without a project crop mapping.
+Crop-matched values shown in vulnerability_factor on existing heat rows with full citations and conditions. These are study-specific references; Tmax exposure does not establish the study temperature-duration conditions, and biomass endpoints are not automatically whole-crop value loss. Heat damage fractions/dollars remain unavailable. No new results file created.

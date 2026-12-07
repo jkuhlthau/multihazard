@@ -1,0 +1,28 @@
+{
+  "crops_2025.tif": {
+    "valid_values": 605230,
+    "mask_values_grid_units": "identical to native source AOI window"
+  },
+  "drought_speih_90d.tif": {
+    "valid_values": 9,
+    "mask_values_grid_units": "identical to native source AOI window"
+  },
+  "temperature": {
+    "days": 365,
+    "units": "degC",
+    "native_values": "verified",
+    "valid_values": 730
+  },
+  "all_records_csv_json": "all fields agree",
+  "spatial": "valid clips, county partitions, no double counting; saved areas reconcile",
+  "coverage": {
+    "aoi_m2": 60362204.20034018,
+    "valid_crop_footprint_m2": 60362204.20034018,
+    "crop_uncovered_m2": 0.0,
+    "flood_mapped_m2": 60359542.12819331,
+    "flood_unmapped_m2": 2662.072146870196
+  },
+  "regression_tests": "python -m unittest discover -s individual_project/hazard_layers -p test_workflow.py: passed",
+  "lanid": "native raw values, source/AOI masks, grid and exact area partitions verified; zero unresolved",
+  "map_visual_review": "Requires visual inspection of generated PNG"
+}

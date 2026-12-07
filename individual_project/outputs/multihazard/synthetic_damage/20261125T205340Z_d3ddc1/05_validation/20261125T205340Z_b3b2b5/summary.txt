@@ -1,0 +1,188 @@
+SIMULATED - NOT SCIENTIFICALLY VALIDATED - NO INSURANCE RECOMMENDATIONS
+Validation: INCOMPLETE
+PASS | risk_to_vulnerability_hash | C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_damage\20261125T205340Z_d3ddc1\03_vulnerability\20261125T205340Z_818974\handoff.json
+PASS | risk_to_value_hash | C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_damage\20261125T205340Z_d3ddc1\04_risk\20261125T205340Z_40cf29\handoff.json
+PASS | risk_to_exposure_hash | C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_damage\20261125T205340Z_d3ddc1\02_exposure\fixture\handoff.json
+PASS | simulated_loss_csv_hash | C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_damage\20261125T205340Z_d3ddc1\04_risk\20261125T205340Z_3927d1\simulated_loss.csv
+PASS | loss_csv_matches_handoff | 
+PASS | agent_contracts | 
+PASS | shared_exposure_lineage | 
+PASS | exposure_aoi | 
+PASS | vulnerability_aoi | 
+PASS | valuation_aoi | 
+PASS | risk_aoi | 
+NOT CHECKED | exposure_to_preparation | Fixture has no Agent 1 lineage; not a complete real source-data audit.
+PASS | curve_library_hash | C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\Multihazard\vulnerability\curve_library.json
+PASS | library_snapshot | 
+PASS | synthetic_thresholds_and_sources | 
+PASS | intensity_input_hash | C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_damage\20261125T205340Z_d3ddc1\inputs\intensity.json
+PASS | all_input_strata_have_exposure | 
+PASS | assessments_hash | C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_damage\20261125T205340Z_d3ddc1\03_vulnerability\20261125T205340Z_818974\intensity_assessments.json
+PASS | stratum_count | 
+PASS | stratum_0_original_measurement | 
+PASS | stratum_0_curve_provenance | 
+PASS | stratum_0_metric_units | Exact metric/unit match
+PASS | stratum_0_severity_and_square | 
+PASS | stratum_0_status | 
+PASS | stratum_1_original_measurement | 
+PASS | stratum_1_curve_provenance | 
+PASS | stratum_1_metric_units | Exact metric/unit match
+PASS | stratum_1_severity_and_square | 
+PASS | stratum_1_status | 
+PASS | stratum_2_original_measurement | 
+PASS | stratum_2_curve_provenance | 
+PASS | stratum_2_metric_units | Exact metric/unit match
+PASS | stratum_2_severity_and_square | 
+PASS | stratum_2_status | 
+PASS | stratum_3_original_measurement | 
+PASS | stratum_3_curve_provenance | 
+PASS | stratum_3_metric_units | Exact metric/unit match
+PASS | stratum_3_severity_and_square | 
+PASS | stratum_3_status | 
+PASS | stratum_4_original_measurement | 
+PASS | stratum_4_curve_provenance | 
+PASS | stratum_4_metric_units | Exact metric/unit match
+PASS | stratum_4_severity_and_square | 
+PASS | stratum_4_status | 
+PASS | stratum_5_original_measurement | 
+PASS | stratum_5_curve_provenance | 
+PASS | stratum_5_metric_units | Exact metric/unit match
+PASS | stratum_5_severity_and_square | 
+PASS | stratum_5_status | 
+PASS | stratum_6_original_measurement | 
+PASS | stratum_6_curve_provenance | 
+NOT CHECKED | stratum_6_metric_units | Incompatible input correctly left unavailable; provide matching physical units.
+PASS | stratum_6_severity_and_square | 
+PASS | stratum_6_status | 
+PASS | stratum_7_original_measurement | 
+PASS | stratum_7_curve_provenance | 
+PASS | stratum_7_metric_units | Exact metric/unit match
+PASS | stratum_7_severity_and_square | 
+PASS | stratum_7_status | 
+PASS | valuation_csv_hash | C:\Users\jenku\Documents\GMU\GGS 662 - Agentic GeoAI\Github\Agentic-GeoAI\individual_project\outputs\multihazard\synthetic_damage\20261125T205340Z_d3ddc1\04_risk\20261125T205340Z_40cf29\exposed_crop_value_audit.csv
+PASS | exposure_unique_rows | 
+PASS | vulnerability_unique_rows | 
+PASS | risk_unique_rows | 
+PASS | valuation_unique_rows | 
+PASS | row_coverage | 
+PASS | strata_exposure_keys | 
+PASS | 5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_crop_and_exposure_preserved | 
+PASS | 5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_acre_units | 
+PASS | 5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_positive_stratum_area | 
+PASS | 5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_area_coverage | 
+PASS | 5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_damage_weighting | 
+PASS | 5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_valuation_units | 
+PASS | 5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_benchmark_arithmetic | 
+PASS | 5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_value_and_coverage | 
+PASS | 5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_loss | 
+PASS | 5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_risk_intensity_handoff | 
+PASS | 5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_curve_metadata | 
+PASS | 5|2025|flood|SYNTHETIC event|SYNTHETIC intensity stratum_hazard_coverage_bounds | 
+PASS | 5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_crop_and_exposure_preserved | 
+PASS | 5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_acre_units | 
+PASS | 5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_positive_stratum_area | 
+PASS | 5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_area_coverage | 
+PASS | 5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_damage_weighting | 
+PASS | 5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_valuation_units | 
+PASS | 5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_benchmark_arithmetic | 
+PASS | 5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_value_and_coverage | 
+PASS | 5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_loss | 
+PASS | 5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_risk_intensity_handoff | 
+PASS | 5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_curve_metadata | 
+PASS | 5|2025|heat|SYNTHETIC event|SYNTHETIC intensity stratum_hazard_coverage_bounds | 
+PASS | 5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_crop_and_exposure_preserved | 
+PASS | 5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_acre_units | 
+PASS | 5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_positive_stratum_area | 
+PASS | 5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_area_coverage | 
+PASS | 5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_damage_weighting | 
+PASS | 5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_valuation_units | 
+PASS | 5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_benchmark_arithmetic | 
+PASS | 5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_value_and_coverage | 
+PASS | 5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_loss | 
+PASS | 5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_risk_intensity_handoff | 
+PASS | 5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_curve_metadata | 
+PASS | 5|2025|drought|SYNTHETIC event|SYNTHETIC intensity stratum_hazard_coverage_bounds | 
+PASS | 5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_crop_and_exposure_preserved | 
+PASS | 5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_acre_units | 
+PASS | 5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_positive_stratum_area | 
+PASS | 5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_area_coverage | 
+PASS | 5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_damage_weighting | 
+PASS | 5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_valuation_units | 
+PASS | 5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_benchmark_arithmetic | 
+PASS | 5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_value_and_coverage | 
+PASS | 5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_loss | 
+PASS | 5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_risk_intensity_handoff | 
+PASS | 5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_curve_metadata | 
+PASS | 5|2025|hail|SYNTHETIC event|SYNTHETIC intensity stratum_hazard_coverage_bounds | 
+PASS | 5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_crop_and_exposure_preserved | 
+PASS | 5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_acre_units | 
+PASS | 5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_positive_stratum_area | 
+PASS | 5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_area_coverage | 
+PASS | 5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_damage_weighting | 
+PASS | 5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_valuation_units | 
+PASS | 5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_benchmark_arithmetic | 
+PASS | 5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_value_and_coverage | 
+PASS | 5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_loss | 
+PASS | 5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_risk_intensity_handoff | 
+PASS | 5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_curve_metadata | 
+PASS | 5|2025|hurricane|SYNTHETIC event|SYNTHETIC intensity stratum_hazard_coverage_bounds | 
+PASS | 5|2025|hail|missing|SYNTHETIC intensity stratum_crop_and_exposure_preserved | 
+PASS | 5|2025|hail|missing|SYNTHETIC intensity stratum_acre_units | 
+PASS | 5|2025|hail|missing|SYNTHETIC intensity stratum_positive_stratum_area | 
+PASS | 5|2025|hail|missing|SYNTHETIC intensity stratum_area_coverage | 
+PASS | 5|2025|hail|missing|SYNTHETIC intensity stratum_damage_weighting | 
+PASS | 5|2025|hail|missing|SYNTHETIC intensity stratum_valuation_units | 
+PASS | 5|2025|hail|missing|SYNTHETIC intensity stratum_benchmark_arithmetic | 
+PASS | 5|2025|hail|missing|SYNTHETIC intensity stratum_value_and_coverage | 
+PASS | 5|2025|hail|missing|SYNTHETIC intensity stratum_loss | 
+PASS | 5|2025|hail|missing|SYNTHETIC intensity stratum_risk_intensity_handoff | 
+PASS | 5|2025|hail|missing|SYNTHETIC intensity stratum_curve_metadata | 
+PASS | 5|2025|hail|missing|SYNTHETIC intensity stratum_hazard_coverage_bounds | 
+PASS | 5|2025|hail|wrong_units|SYNTHETIC intensity stratum_crop_and_exposure_preserved | 
+PASS | 5|2025|hail|wrong_units|SYNTHETIC intensity stratum_acre_units | 
+PASS | 5|2025|hail|wrong_units|SYNTHETIC intensity stratum_positive_stratum_area | 
+PASS | 5|2025|hail|wrong_units|SYNTHETIC intensity stratum_area_coverage | 
+PASS | 5|2025|hail|wrong_units|SYNTHETIC intensity stratum_damage_weighting | 
+PASS | 5|2025|hail|wrong_units|SYNTHETIC intensity stratum_valuation_units | 
+PASS | 5|2025|hail|wrong_units|SYNTHETIC intensity stratum_benchmark_arithmetic | 
+PASS | 5|2025|hail|wrong_units|SYNTHETIC intensity stratum_value_and_coverage | 
+PASS | 5|2025|hail|wrong_units|SYNTHETIC intensity stratum_loss | 
+PASS | 5|2025|hail|wrong_units|SYNTHETIC intensity stratum_risk_intensity_handoff | 
+PASS | 5|2025|hail|wrong_units|SYNTHETIC intensity stratum_curve_metadata | 
+PASS | 5|2025|hail|wrong_units|SYNTHETIC intensity stratum_hazard_coverage_bounds | 
+PASS | 5|2025|hail|partial|SYNTHETIC intensity stratum_crop_and_exposure_preserved | 
+PASS | 5|2025|hail|partial|SYNTHETIC intensity stratum_acre_units | 
+PASS | 5|2025|hail|partial|SYNTHETIC intensity stratum_positive_stratum_area | 
+PASS | 5|2025|hail|partial|SYNTHETIC intensity stratum_area_coverage | 
+PASS | 5|2025|hail|partial|SYNTHETIC intensity stratum_damage_weighting | 
+PASS | 5|2025|hail|partial|SYNTHETIC intensity stratum_valuation_units | 
+PASS | 5|2025|hail|partial|SYNTHETIC intensity stratum_benchmark_arithmetic | 
+PASS | 5|2025|hail|partial|SYNTHETIC intensity stratum_value_and_coverage | 
+PASS | 5|2025|hail|partial|SYNTHETIC intensity stratum_loss | 
+PASS | 5|2025|hail|partial|SYNTHETIC intensity stratum_risk_intensity_handoff | 
+PASS | 5|2025|hail|partial|SYNTHETIC intensity stratum_curve_metadata | 
+PASS | 5|2025|hail|partial|SYNTHETIC intensity stratum_hazard_coverage_bounds | 
+PASS | 5|2025|hail|zero|SYNTHETIC intensity stratum_crop_and_exposure_preserved | 
+PASS | 5|2025|hail|zero|SYNTHETIC intensity stratum_acre_units | 
+PASS | 5|2025|hail|zero|SYNTHETIC intensity stratum_area_coverage | 
+PASS | 5|2025|hail|zero|SYNTHETIC intensity stratum_damage_weighting | 
+PASS | 5|2025|hail|zero|SYNTHETIC intensity stratum_valuation_units | 
+PASS | 5|2025|hail|zero|SYNTHETIC intensity stratum_benchmark_arithmetic | 
+PASS | 5|2025|hail|zero|SYNTHETIC intensity stratum_value_and_coverage | 
+PASS | 5|2025|hail|zero|SYNTHETIC intensity stratum_loss | 
+PASS | 5|2025|hail|zero|SYNTHETIC intensity stratum_risk_intensity_handoff | 
+PASS | 5|2025|hail|zero|SYNTHETIC intensity stratum_curve_metadata | 
+PASS | 5|2025|hail|zero|SYNTHETIC intensity stratum_hazard_coverage_bounds | 
+PASS | 5|2025|hail|unavailable|SYNTHETIC intensity stratum_crop_and_exposure_preserved | 
+PASS | 5|2025|hail|unavailable|SYNTHETIC intensity stratum_acre_units | 
+PASS | 5|2025|hail|unavailable|SYNTHETIC intensity stratum_area_coverage | 
+PASS | 5|2025|hail|unavailable|SYNTHETIC intensity stratum_damage_weighting | 
+PASS | 5|2025|hail|unavailable|SYNTHETIC intensity stratum_value_and_coverage | 
+PASS | 5|2025|hail|unavailable|SYNTHETIC intensity stratum_loss | 
+PASS | 5|2025|hail|unavailable|SYNTHETIC intensity stratum_risk_intensity_handoff | 
+PASS | 5|2025|hail|unavailable|SYNTHETIC intensity stratum_curve_metadata | 
+PASS | 5|2025|hail|unavailable|SYNTHETIC intensity stratum_hazard_coverage_bounds | 
+PASS | simulation_labels_and_no_insurance_use | 
+PASS | no_combined_loss | 
+NOT CHECKED | scientific_curve_validation | Synthetic assumptions cannot validate crop science or support insurance recommendations.
+NOT CHECKED | independent_GIS_and_source_coverage | Internal handoff/arithmetic audit only; retain Agent 1/2 coverage limitations and obtain independent spatial verification.

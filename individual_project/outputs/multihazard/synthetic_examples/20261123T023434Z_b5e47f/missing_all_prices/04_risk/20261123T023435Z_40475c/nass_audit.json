@@ -1,0 +1,169 @@
+{
+  "d47005402a9236b16db7b7e3250d6c10e22a4a18385c9fe8f82ae8b179f8d83a": {
+    "source_type": "local_official_quickstats_csv",
+    "query": {
+      "year": "2025",
+      "source_desc": "SURVEY",
+      "sector_desc": "CROPS",
+      "commodity_desc": "SOYBEANS",
+      "class_desc": "ALL CLASSES",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+      "domain_desc": "TOTAL",
+      "domaincat_desc": "NOT SPECIFIED",
+      "freq_desc": "ANNUAL",
+      "state_ansi": "19",
+      "agg_level_desc": "COUNTY",
+      "county_ansi": "001",
+      "statisticcat_desc": "YIELD",
+      "unit_desc": "BU / ACRE",
+      "reference_period_desc": "YEAR"
+    },
+    "data": [
+      {
+        "year": "2025",
+        "source_desc": "SURVEY",
+        "sector_desc": "CROPS",
+        "commodity_desc": "SOYBEANS",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+        "domain_desc": "TOTAL",
+        "domaincat_desc": "NOT SPECIFIED",
+        "freq_desc": "ANNUAL",
+        "state_ansi": "19",
+        "agg_level_desc": "COUNTY",
+        "statisticcat_desc": "YIELD",
+        "unit_desc": "BU / ACRE",
+        "reference_period_desc": "YEAR",
+        "county_ansi": "001",
+        "short_desc": "SOYBEANS - YIELD, MEASURED IN BU / ACRE",
+        "Value": "50",
+        "_ui_export": false,
+        "_source_csv_files": [
+          "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261123T023434Z_b5e47f\\missing_all_prices\\csv_exports\\SYNTHETIC_EXAMPLE_ONLY.csv"
+        ],
+        "_source_csv_rows": [
+          6
+        ],
+        "_source_sha256": [
+          "ddf657d34b394d03d06f80e502997e2d274e9d7bc274d23655e31c0486ab8321"
+        ]
+      }
+    ],
+    "error": null,
+    "retrieved_at_utc": null,
+    "loaded_at_utc": "2026-11-23T02:34:35.386917+00:00"
+  },
+  "073c1e1dcbe7e237d4a66372486736230857d14fff64f30f4bc85cae5e930b5f": {
+    "source_type": "local_official_quickstats_csv",
+    "query": {
+      "year": "2025",
+      "source_desc": "SURVEY",
+      "sector_desc": "CROPS",
+      "commodity_desc": "SOYBEANS",
+      "class_desc": "ALL CLASSES",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+      "domain_desc": "TOTAL",
+      "domaincat_desc": "NOT SPECIFIED",
+      "freq_desc": "ANNUAL",
+      "state_ansi": "19",
+      "statisticcat_desc": "PRICE RECEIVED",
+      "unit_desc": "$ / BU",
+      "reference_period_desc": "MARKETING YEAR",
+      "agg_level_desc": "COUNTY",
+      "county_ansi": "001"
+    },
+    "data": [
+      {
+        "year": "2025",
+        "source_desc": "SURVEY",
+        "sector_desc": "CROPS",
+        "commodity_desc": "SOYBEANS",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+        "domain_desc": "TOTAL",
+        "domaincat_desc": "NOT SPECIFIED",
+        "freq_desc": "ANNUAL",
+        "state_ansi": "19",
+        "agg_level_desc": "COUNTY",
+        "statisticcat_desc": "PRICE RECEIVED",
+        "unit_desc": "$ / BU",
+        "reference_period_desc": "MARKETING YEAR",
+        "county_ansi": "001",
+        "short_desc": "SOYBEANS - PRICE RECEIVED, MEASURED IN $ / BU",
+        "Value": "(D)",
+        "_ui_export": false,
+        "_source_csv_files": [
+          "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261123T023434Z_b5e47f\\missing_all_prices\\csv_exports\\SYNTHETIC_EXAMPLE_ONLY.csv"
+        ],
+        "_source_csv_rows": [
+          7
+        ],
+        "_source_sha256": [
+          "ddf657d34b394d03d06f80e502997e2d274e9d7bc274d23655e31c0486ab8321"
+        ]
+      }
+    ],
+    "error": null,
+    "retrieved_at_utc": null,
+    "loaded_at_utc": "2026-11-23T02:34:35.386917+00:00"
+  },
+  "d7cac1f7255caf86554c118e28cb7e8c1fe5b66ce2a09180e3ba401b7a3ec913": {
+    "source_type": "local_official_quickstats_csv",
+    "query": {
+      "year": "2025",
+      "source_desc": "SURVEY",
+      "sector_desc": "CROPS",
+      "commodity_desc": "SOYBEANS",
+      "class_desc": "ALL CLASSES",
+      "util_practice_desc": "ALL UTILIZATION PRACTICES",
+      "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+      "domain_desc": "TOTAL",
+      "domaincat_desc": "NOT SPECIFIED",
+      "freq_desc": "ANNUAL",
+      "state_ansi": "19",
+      "statisticcat_desc": "PRICE RECEIVED",
+      "unit_desc": "$ / BU",
+      "reference_period_desc": "MARKETING YEAR",
+      "agg_level_desc": "STATE"
+    },
+    "data": [
+      {
+        "year": "2025",
+        "source_desc": "SURVEY",
+        "sector_desc": "CROPS",
+        "commodity_desc": "SOYBEANS",
+        "class_desc": "ALL CLASSES",
+        "util_practice_desc": "ALL UTILIZATION PRACTICES",
+        "prodn_practice_desc": "ALL PRODUCTION PRACTICES",
+        "domain_desc": "TOTAL",
+        "domaincat_desc": "NOT SPECIFIED",
+        "freq_desc": "ANNUAL",
+        "state_ansi": "19",
+        "agg_level_desc": "STATE",
+        "statisticcat_desc": "PRICE RECEIVED",
+        "unit_desc": "$ / BU",
+        "reference_period_desc": "MARKETING YEAR",
+        "county_ansi": "",
+        "short_desc": "SOYBEANS - PRICE RECEIVED, MEASURED IN $ / BU",
+        "Value": "(D)",
+        "_ui_export": false,
+        "_source_csv_files": [
+          "C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\outputs\\multihazard\\synthetic_examples\\20261123T023434Z_b5e47f\\missing_all_prices\\csv_exports\\SYNTHETIC_EXAMPLE_ONLY.csv"
+        ],
+        "_source_csv_rows": [
+          3
+        ],
+        "_source_sha256": [
+          "ddf657d34b394d03d06f80e502997e2d274e9d7bc274d23655e31c0486ab8321"
+        ]
+      }
+    ],
+    "error": null,
+    "retrieved_at_utc": null,
+    "loaded_at_utc": "2026-11-23T02:34:35.386917+00:00"
+  }
+}

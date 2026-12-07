@@ -1,0 +1,11 @@
+{
+  "data_prep_config": "../data_prep/config.json",
+  "risk_config": null,
+  "risk_handoff": null,
+  "risk_run_id": null,
+  "soil_handoff": null,
+  "independent_gis_result": null,
+  "acre_tolerance": 0.01,
+  "example_only": false,
+  "vulnerability_handoffs": {}
+}

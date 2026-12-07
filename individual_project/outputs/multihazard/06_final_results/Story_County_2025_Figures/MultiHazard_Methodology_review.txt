@@ -1,0 +1,208 @@
+MULTIHAZARD SCIENTIFIC METHODOLOGY REVIEW
+Review date: 2026-12-06
+Scope: existing implementation and selected Story County 2025 saved branches.
+No analytical code/configuration, source data, handoffs, final tables or notebook cells were modified.
+No assessment workflow was rerun; no new crop vulnerability data were retrieved.
+
+EDITABLE SOURCE AND REPRODUCTION
+Edit MultiHazard_Methodology.py (COLORS, COL_X, stage/box text and geometry). The SVG also retains editable text.
+From the repository root: .\.venv-agentic-geoai\Scripts\python.exe individual_project/outputs/multihazard/06_final_results/Story_County_2025_Figures/MultiHazard_Methodology.py
+Default export is 600 DPI PNG plus vector SVG/PDF and this report. --output-dir selects another destination. Only these diagram deliverables are written.
+
+VISUAL INSPIRATION
+https://www.nature.com/articles/s41467-026-76197-w/figures/7
+Figure 7 image and article method organization were inspected. This is an original crop-specific diagram.
+No third-party figure elements or telecommunications response values are copied.
+
+FIGURE CAPTION
+Scientific methodology for the Story County multi-hazard agricultural assessment. Five analyst-directed agent roles use deterministic Python tools and saved run-bound handoffs. Native hazard layers are intersected with mapped crop footprints; detailed flood/hail intensity bands and soil susceptibility indicators are produced by Agent 3 helpers. Reviewed crop-depth lookups support flood scenario losses, whereas county drought and hail models estimate yield responses at their original aggregation scale. The saved drought contribution covers only January 7-April 15, 2025. Dashed arrows denote the separate conditional 24-hour heat reporting transfer; daily maximum temperature does not establish its required duration. Internal validation preserves missingness and reports incomplete scientific/independent GIS validation. The diagram is original; organizational inspiration is Oughton et al. (2026), Fig. 7, doi:10.1038/s41467-026-76197-w. No telecommunications datasets, damage curves or equations from that study are used in the agricultural assessment.
+
+SYMBOLS
+A: area; c: crop; b: intensity band; k: category; t: week; d: matched flood damage fraction; f: relative yield-loss fraction; Y: baseline yield per acre; P: compatible price per unit; v: value per acre; V: crop value; L: potential dollar loss; N: unique county-reported hail count; S: full county area in square miles; F: reported events per 100 square miles; W: county agricultural-acreage-weighted weeks. Sigma denotes summation. Denominators and populations differ across models.
+
+INPUT DATA AND SOURCES
+Study area:
+  Story County, Iowa, GEOID 19169; selected US_County_Boundaries.geojson geometry; boundary vintage not verified.
+Crops:
+  USDA NASS 2025 Cropland Data Layer, local 2025_10m_cdls.tif, 10 m; 22 mapped crop classes; not surveyed fields or proof of crop presence on every event date.
+Soils:
+  USDA NRCS gNATSGO local 2026-10-01 package, 30 m map-unit raster plus property tables; drainage and aws0100wta (upper-100-cm available water storage). Not measured 2025 soil moisture.
+Flood depth:
+  Iowa DNR / Iowa Geodata 07080105_DraftBLE_Depth_01pct.jp2; 1% annual-chance modeled scenario. Positive stored values *0.01 yield feet; raw zero masked as unknown background. Not observed 2025 inundation.
+FEMA:
+  FEMA NFHL S_FLD_HAZ_AR, local snapshot filename 2026-09-27; SFHA_TF=T applied to 2025 crop footprints; separate exposure, not a depth-damage estimate.
+Heat:
+  NOAA NCEI nClimGrid-Daily, ncdd-202506/07/08-grd-scaled.nc; NetCDF institution/title metadata checked; daily Tmax in degrees Celsius, native 1/24-degree grid; 92 June-August 2025 days. No downscaling or hourly exposure reconstruction.
+Drought:
+  Weekly USDM national drought-area polygon shapefiles in Data/2025_USDM. Agent 2 uses D0+ to D4+ cumulative thresholds; county-yield model converts to exclusive categories. 2025 source releases do not supply the complete Oct 2024-Sep 2025 model window.
+Mapped hail:
+  NOAA MRMS MESH_Max_1440min_00.50 GRIB2 rasters, mm; verified report-driven UTC event windows. Corrected Story County branch has five saved event dates and five diameter bands.
+Reported hail:
+  NOAA NCEI Storm Events 2025 details CSV, local version c20261119; county-assigned unique EVENT_ID, reported diameter in inches; eight April-September Story County reports in the saved county-year model.
+Valuation:
+  USDA NASS Quick Stats / saved source-cited USDA records. Existing Corn baseline: county yield 204 BU/acre, state price $4.10/BU; Soybeans: same-year state yield fallback 63.5 BU/acre, state price $10.50/BU. Crop/year/product/units and fallback geography retained.
+
+EXISTING RESPONSE / DESCRIPTIVE SOURCES (NO NEW RESPONSE VALUES ACQUIRED)
+Flood: NRDF (January 2000), Attachment 12, supplied Nebraska PDF p.54: https://govdocs.nebraska.gov/epubs/N1000/H008-2000.pdf#page=54 ; exact review and mappings in vulnerability/nrdf2000_flood_source_review.json and vulnerability_reference.csv.
+Drought: Kuwayama et al. (2019), DOI 10.1093/ajae/aay037, Tables 3 and 4, national dryland Drought monitor only model, column (1); coefficients already supplied in drought_yield_model.json. Source has not been newly retrieved or independently scientifically validated in this task.
+Hail: Massetti and Mendelsohn (2015), How do heat waves, cold waves, droughts, hail and tornadoes affect US agriculture?, CMCC RP0271, Figure 3, p.21: https://www.cmcc.it/wp-content/uploads/2016/06/rp0271-ecip-12-2015.pdf#page=21 ; existing coefficients/model definitions retained.
+Heat: Hogan and Schlenker (2024), DOI 10.1038/s41467-024-48388-w, Table 1 PRISM column, existing 36 C response points and 24-hour comparison. Bula (1972) alfalfa leaf dry-weight and Jones et al. (2017), DOI 10.3389/fpls.2017.00805 orchardgrass treatments remain separate reference/proxy entries; no automatic cross-crop transfer is implied.
+Soil storage classes: existing NRCS Wisconsin Statewide Aggregated Soil Attributes documentation, pp.6-7 and aws0100wta classification; Wisconsin descriptive storage classes applied in Iowa are not a calibrated crop yield-loss curve: https://efotg.sc.egov.usda.gov/references/Delete/2017-2-4/Statewide_Aggregated_Soil_Attributes_for_Wisconsin.pdf
+
+SAVED HANDOFF IDENTITIES / DATA FLOW
+H1: individual_project/outputs/multihazard/01_data_prep/20261128T034627Z_3ffed3/handoff.json
+H2: individual_project/outputs/multihazard/02_exposure/20261128T040219Z_6d35aa/handoff.json
+H3 flood: individual_project/outputs/multihazard/03_vulnerability/20261128T035716Z_e04f70/handoff.json
+H3 corrected hail: individual_project/outputs/multihazard/03_vulnerability/20261205T011653Z_d343dc/handoff.json
+H3 intensity packaging: individual_project/outputs/multihazard/03_vulnerability/story_2025_intensity/handoff.json
+H3 numerical and county models: individual_project/outputs/multihazard/03_vulnerability/20261205T004813Z_numerical_64e381/
+H4 saved value/intensity basis: individual_project/outputs/multihazard/04_risk/20261128T173209Z_5b1164/exposed_crop_value_by_intensity.handoff.json
+H4 numerical county losses: individual_project/outputs/multihazard/04_risk/20261205T004813Z_numerical_64e381/
+H5 numerical audit: individual_project/outputs/multihazard/05_validation/20261205T004813Z_numerical_64e381/handoff.json
+H5 county audits: drought_yield_validation.json and hail_yield_validation.json in the same folder.
+Final stage: individual_project/outputs/multihazard/06_final_results/20261205T004813Z_numerical_64e381/handoff.json
+Derived clean presentation table: individual_project/outputs/multihazard/06_final_results/Story_County_2025_Risk.csv
+These are explicit related branches, including corrected hail and later reporting derivatives; not a guessed latest run.
+Source paths, run IDs, source hashes, AOI geometry and year are retained in these handoffs.
+
+IMPLEMENTATION / INSTRUCTION / OUTPUT DISCREPANCIES AND LIMITATIONS
+
+D01 - Stale factual instruction: heat overlap
+Finding: vulnerability/agent.md:254-259 states no >95 F overlap in June-August 2025. The selected exposure uses strict Tmax >35 C and the clean Story CSV has positive heat exposure for 14 crop rows on 2025-06-22 (Corn 8,056.48 acres; Soybeans 6,105.08 acres).
+Diagram treatment: Diagram shows the implemented threshold and actual saved footprint; does not repeat the stale no-heat statement. Evidence: exposure/run.py:240-265; individual_project/outputs/multihazard/06_final_results/Story_County_2025_Risk.csv
+
+D02 - Granularity and entry-point gap
+Finding: Agent 2 generates positive flood-depth and positive MESH footprints, not the five detailed depth/size bands. Agent 3 flood_indicator.py and hail_indicator.py create those bands; intensity_exposure.py packages them. Default vulnerability/run.py:35-39 chooses the reference backend and does not automatically run all descriptive/banding helpers.
+Diagram treatment: Detailed intensity refinement is placed in Agent 3. The diagram describes the implemented methods plus reviewed saved branches, not an automatically complete one-command fresh run. Evidence: exposure/run.py:268-296; vulnerability/agent.md:450-460; numerical_workflow.py:250-285.
+
+D03 - Superseded Agent 4 policy text
+Finding: risk/agent.md:77-79 still says Exposed Crop Value only / stop before Agent 5. Its newer numerical section at lines 62-73 explicitly supersedes that stop for deterministic numerical postprocessing. risk/exposed_value.py:501-506 invokes numerical_workflow.automatic(), which performs enrichment, risk arithmetic and audits.
+Diagram treatment: Show valuation, supported loss and internal validation. Do not claim all five stages are autonomous LLM agents or run spatial stages automatically.
+
+D04 - Reference configuration and inactive curves
+Finding: vulnerability/config.json retains a blanket limitation that curves/intensity data have not been supplied. The current reference contains 30 active constant flood damage-fraction entries (six crop codes x five bands). Its empty legacy curves list remains accurate; a continuous crop-response curve has not been fitted.
+Diagram treatment: Show stepwise crop/depth lookups. Generic constant/linear-curve/equation support is implemented but unpopulated curve/equation branches are labelled inactive. A factor is not a damage fraction.
+
+D05 - Heat reference versus conditional reporting
+Finding: The central reference stores heat entries as disabled vulnerability_factor records with applicability_reviewed=false. The automatic crop-value damage evaluator does not monetize them. The clean CSV and RQ3 notebook instead contain explicitly requested conditional heat transfers; Corn/Soybeans assume 24 h at 36 C replacing 24 h at 10 C. Daily Tmax does not establish that duration.
+Diagram treatment: Use a dashed conditional/postprocessing path. Do not label these as verified event losses or an active automatic heat damage curve. Alfalfa leaf-to-whole-crop and orchardgrass treatment responses also require distinct proxy/endpoint caveats.
+
+D06 - Drought annual availability versus partial-period estimate
+Finding: The saved annual drought_yield_loss.csv has incomplete_drought_inputs for Corn/Soybeans: 15 complete, 14 missing, 24 unknown-coverage weeks in a 53-week Oct-Sep target. Full-year fractions are correctly withheld. Later completed-run postprocessing reports only the verified 2025-01-07 to 2025-04-15 D0/D1 contribution (W_D0=13, W_D1=2).
+Diagram treatment: Distinguish the full-window implementation from the partial saved contribution. Do not depict a validated annual 2025 drought loss or allocate county mean damage across individual acres. Dryland applicability is adopted, not irrigation-screened.
+
+D07 - Two hail economic populations in final deliverables
+Finding: The county-year implementation uses April-September NCEI report frequency and full county crop value. Story_County_2025_Risk.csv excludes the 32 combined/size-only county-year hail rows and labels event-band dollars illustrative_hail_fraction_transfer_scenario. Those are transfers of size-only county-model responses to MESH acres, not validated event losses. RQ3 correctly reads the separate combined hail_county_year_results.csv.
+Diagram treatment: Diagram's implemented hail risk follows the county-year sidecar. Event-band dollar transfers are explicitly excluded from verified hail loss; size-only diagnostic fractions/dollars are nonadditive. Evidence: final handoff derived_deliverables and postprocessing_updates; RQ3 notebook source.
+
+D08 - Temporal and physical applicability limitations
+Finding: FEMA 2026 mapping and the gNATSGO 2026 package are used with 2025 CDL. March hail and winter drought can overlap annual crop footprints without proving standing crop presence or phenological exposure. nClimGrid native cells do not provide field-scale or hourly temperature.
+Diagram treatment: Retain source vintages and model/event periods. No invented crop-calendar adjustment, temperature downscaling, irrigation model, field injury measurement or growth-stage model is shown.
+
+D09 - Validation status and derivative scope
+Finding: The three selected numerical, drought and hail validation JSON files are INCOMPLETE. Internal arithmetic and hash checks are not independent GIS or scientific transfer validation. Later corrected/conditional final CSV records have postprocessing checks; the original upstream audit is not a full independent validation of every later derivative.
+Diagram treatment: Agent 5 shows saved INCOMPLETE status and explicitly notes unassessed scientific/independent GIS validity. The diagram does not claim new validation was run or that results are certified.
+
+D10 - Configuration is not a fully wired future run
+Finding: Default exposure_handoff/risk_handoff and some AOI/config inputs are null or historical. completed_run_numerical.json intentionally pins a saved value handoff. Five agent instruction roles and deterministic entry points exist; the Python runner does not launch five autonomous LLM agents.
+Diagram treatment: Use H1-H5 as explicit saved artifact flows and keep source/run identities. No analytical/configuration edits or production reruns were made for this diagram.
+
+D11 - Other available inputs are not active model branches
+Finding: A local NCLIMGRID_DAILY-speih-90d.tif is prepared with unresolved date/definition review. Agent 2 does not use it in the active USDM exposure path. Synthetic square curves and optional legacy curve tools are separate opt-in testing infrastructure.
+Diagram treatment: Exclude SPEI and synthetic engineering relationships from the implemented crop-damage flow. No planned relationship is silently presented as active.
+
+D12 - Flood economic transfer and aggregation
+Finding: The adopted NRDF 2000 crop/depth fractions are applied to gross exposed crop value in this project; source economic bases are not replicated exactly. County-yield effects and flood crop-value fractions have different endpoints. No annual expected-loss or probability integration is implemented; overlapping hazards/dates cannot be summed as a unique loss.
+Diagram treatment: Label flood scenario and value basis, retain county model scopes, and keep conditional dollars separate. Do not introduce a generic hazard x exposure x vulnerability score or cross-hazard total.
+
+LAYOUT VERIFICATION
+{
+  "dataset_process_boxes": 23,
+  "stage_boundaries": 7,
+  "label_containment": "PASS",
+  "box_collisions": "NONE",
+  "arrow_box_collisions": "NONE"
+}
+The final PNG and native-rendered PDF must also be visually inspected.
+
+READ-ONLY EVIDENCE MANIFEST (SHA-256)
+cc9dd75b4d58a32cf21a08b0a5859f8a2ae4a733985eb1c9991ce432af2c2941  individual_project/Multihazard/AGENTS.md
+d1688c3bf23210509abe3a71f3c0cb0b8a0d1500d364f92187a3e926cb707bfe  individual_project/Multihazard/RUNBOOK.md
+01adbd5b3d34c230cedc81cf70010fadcca0bf7829b509223da0d87c11497bf7  individual_project/Multihazard/numerical_workflow.py
+38a3e97d31539a5ca6adeda27131a5422b5a4a2bad82815db25e2926022a07ee  individual_project/Multihazard/completed_run_numerical.json
+a050505ffd334b7c8fab41cb352c6484165621776f41f0174c504a93969b4ad0  individual_project/Multihazard/data_prep/agent.md
+17b41ba8b5d83cade6435ef9f5d7601a45941d8416f8d7d220b86c0706817684  individual_project/Multihazard/data_prep/AGENTS.md
+30064727f1e0228c5cad37c1ec7da4a46e857d4dbf89f08088b673f3fb210886  individual_project/Multihazard/data_prep/config.json
+482ff30930ddc1ab0e309f6f779691633f1da5b10b09280a2338284888271fbd  individual_project/Multihazard/data_prep/run.py
+3af39544bb3c3ce69d66cfaddd8059bbcbc930a21effef3903677da7111cd2df  individual_project/Multihazard/exposure/agent.md
+e529a1f93a3b1763fc010b6e9a541bbe01c9d2bebc234b5826bf7380490e0164  individual_project/Multihazard/exposure/AGENTS.md
+8691b8793afb20c61c95e90bd0790094235471e4551194af488ab9aee09985f6  individual_project/Multihazard/exposure/config.json
+715e13b6578c0b7de46236dd191e6225c1f8395e09861940d9f6a89ae96cc7bc  individual_project/Multihazard/exposure/run.py
+62016351cf530db7cb5bad0225d00bbddb1b201bedc4cd8281d9daa0cafcf4ce  individual_project/Multihazard/vulnerability/agent.md
+89ebfcbe0ea61dfdea31ed97e15a3b903cb28fda6e2c5b6f430be7e5a68afd39  individual_project/Multihazard/vulnerability/AGENTS.md
+59a530f2201299bc1013b4668c000cd58e0a2137de2093ad4f86109c352f7017  individual_project/Multihazard/vulnerability/config.json
+423b20a4bb5fd5c560a5e8ba7ba0f0415eaf2ad8d1d645405fd89f60a4c9b6e6  individual_project/Multihazard/vulnerability/run.py
+70e77a21a64d7b9e7a9846536fb141c1dbe658097d52b1574f0fb5d578ad9acf  individual_project/Multihazard/risk/agent.md
+9f50be5ecc34250323ddcc3546f6269af36c07f6d29b3c3588d8d695d95257e2  individual_project/Multihazard/risk/AGENTS.md
+10209d05e950ef3b965b95cf203f89cbe4207adfd572aec9e659ac391eba519d  individual_project/Multihazard/risk/config.json
+bf49142748ba31dd384bdd7442ef0c053ca73ccedb6bba80760498d9d32e4e73  individual_project/Multihazard/risk/run.py
+6e24915068bc61295b89a91ef84df85407dfcd6165f31325d67513e518d4520f  individual_project/Multihazard/validation/agent.md
+0b529691e3860204d5a58197352809dc484e0c02d948d2eb6dc6ce532a5471ea  individual_project/Multihazard/validation/AGENTS.md
+5610a9c469d8dfb66b946118b3c400cf1b8ecdfbc48a9adddd9810dfca512f23  individual_project/Multihazard/validation/config.json
+8ebadc881d3c906876cfe3779133939ce080f2721a32e2d0400c4f4357c7d36b  individual_project/Multihazard/validation/run.py
+b827e700f0ef7b01b0493902743ef4871f64322ae2a079606c0bf7a07f5e7959  individual_project/Multihazard/data_prep/readiness.py
+6ad87af33e3019590392e71f88db434c1043f293c188ce59579e0542104b8843  individual_project/Multihazard/data_prep/prepare.py
+f5fbd94934b08aebc0da579596cb81daf481de10c6f6dad4e011164c417e9eb9  individual_project/Multihazard/data_prep/hail.py
+71a39679537b5111dcf7028f370d13b9ff3b7ae11562271ecc956701cd54705d  individual_project/Multihazard/data_prep/hail_frequency.py
+cf6939880991067c1502cb85bb461af7d642d412a03df32f65d274e97bd1fba2  individual_project/Multihazard/data_prep/crops.py
+bcf7d20e2cedb431943ded426fad03bc932091a92bfde4572b310287668998d5  individual_project/Multihazard/data_prep/soil_attributes.py
+32f849f3e678f5d4b99a1f644252ad567fa414e88beb09f1dc4872e4d0a1ff18  individual_project/Multihazard/data_prep/iowa_draftble_07080105_01pct_encoding.json
+dd2e30c93d541a3f4808742b33ca7d927764d1861c8415f662ed11f3570f7141  individual_project/Multihazard/vulnerability/reference.py
+c7443afb05d219f0839bb223a70c3335469f100806ae58dce0bd3e25fa8825d6  individual_project/Multihazard/vulnerability/vulnerability_reference.csv
+6997e765b4fe526b133ebfada4bebf16bab1ec19c62ab97ac9340ae6057596f6  individual_project/Multihazard/vulnerability/flood_indicator.py
+731982752303f48eac51ac0ae9f2b24e62eb7b7358e6b2e1b49d94f3e2310004  individual_project/Multihazard/vulnerability/drought_indicator.py
+c3beef9f5406aae0f7552341def812430c09ae35290a4708f1e4abd361221980  individual_project/Multihazard/vulnerability/heat_indicator.py
+b183d76f5fb6870be14d1c680970aa26c03c1e105951b138f704bfef65f4832f  individual_project/Multihazard/vulnerability/hail_indicator.py
+c514dfc125ff2d0fd63d46a377573cd52eef046bd040cb9e7d37409a92bfe84c  individual_project/Multihazard/vulnerability/intensity_exposure.py
+9f80b47809680681e773c47d1d98392f2875cb00d9000da9c7b94bf6b48d4ee9  individual_project/Multihazard/vulnerability/drought_yield_loss.py
+6abda808d66d16473250abe823962fe0c9b28db06b663e3b349880ed960be6c6  individual_project/Multihazard/vulnerability/hail_yield_loss.py
+2190304e38c1ae8684f6421ef9874b6020d97ae5d6c9f7988d1f5beb1a929b6e  individual_project/Multihazard/vulnerability/drought_yield_model.json
+3973ed24ca686e97a1bb17ea958318b7869b7977b1d4c80215acdb9acb0b04b9  individual_project/Multihazard/vulnerability/hail_massetti_2015_model.json
+5505fcdab732387a1cd5771fb3dc4d223befaa5dee47af0aec31872ead8d15fa  individual_project/Multihazard/vulnerability/nrdf2000_flood_source_review.json
+b6b3c7812af60b02fe5b3265d5df9fdc6100d3633a5f2a8c4895d96fc8bf1773  individual_project/Multihazard/vulnerability/story_county_2025_hail_5bands.json
+69c02ae307b674200216b1e133aa3033d81f700fa7feb3818ceb26bc7543a1ad  individual_project/Multihazard/risk/exposed_value.py
+c7d39b56cad9bc775191fa09052c40824a88824a932dc22a112c248275452fc0  individual_project/Multihazard/risk/intensity_value.py
+d6185e0a3e691826d6f4a211bbac987c33bfc66fe5d297cce482902b61ebe1a8  individual_project/Multihazard/risk/numerical_loss.py
+c0de2266201729a895620fbf496d5472cbefc94398bc090c0a8c7541a6eba1e0  individual_project/Multihazard/risk/drought_loss.py
+05a851eaef007db4d43b26c0e1f49fececff3b6e0b97b32741487aa20f880184  individual_project/Multihazard/risk/hail_loss.py
+37f480eadb6c0408335d352b3e9fe7c2617dcf35176c9f37522112a9ffbde353  individual_project/Multihazard/risk/update_drought_costs.py
+b7b333050885c3df63b79830c09f870016d7cf76c075e92a4684a38ed028733b  individual_project/Multihazard/validation/numerical.py
+17ead1a1dfbae37baa5fb36bf3bfe9f1bc6a7fad3ee821aaed55ad493025dc9c  individual_project/Multihazard/validation/drought_yield.py
+1a2aaca5527f4c4e31077f04435e2f4e0fcb994796740d7f5e1ae7e9b1470ed6  individual_project/Multihazard/validation/hail_yield.py
+fff59c15d267a07ad566766ec430d5cadd5edb8ea6a74602bd826d47e2a83ba3  individual_project/outputs/multihazard/01_data_prep/20261128T034627Z_3ffed3/handoff.json
+bdd1509d55aecc791ec2cf939aba766449abf8ac51bc5a5b03bb79ec7673e3d9  individual_project/outputs/multihazard/02_exposure/20261128T040219Z_6d35aa/handoff.json
+d04fd01f3bea598b109d7ac891b27a6ff023f0e653fc3fa5f750ed9afe3f1091  individual_project/outputs/multihazard/03_vulnerability/20261128T035716Z_e04f70/handoff.json
+580f7b91c9a55b4b6ec8243ec11a639941b7436796cb56e96ec9b2ce68a8a582  individual_project/outputs/multihazard/03_vulnerability/20261205T011653Z_d343dc/handoff.json
+cdac601a452e36a795e30a974342b73ef5bcf479580c090669b66cd7ddd0170b  individual_project/outputs/multihazard/03_vulnerability/story_2025_intensity/handoff.json
+1bb5b306a49895b2a8dd9588643fa2fbf9b0ae00dddc5acf17a17251c732f558  individual_project/outputs/multihazard/04_risk/20261128T173209Z_5b1164/exposed_crop_value_by_intensity.handoff.json
+5cd0f8054a7ed4aa0d9e3e479f78618df2ba0408490e7774fd304f8fb018841f  individual_project/outputs/multihazard/04_risk/20261128T173209Z_5b1164/exposed_crop_value_by_intensity.csv
+f5a9af38dba5641e0b908c314d7ccd263e011b7b38172b5ca45b2d79aa60160e  individual_project/outputs/multihazard/04_risk/20261128T173209Z_5b1164/handoff.json
+547ca6b1fb3c7c5bc274eeb5afa53da299e2cd53e6ec00e8e59b4c835459b088  individual_project/outputs/multihazard/03_vulnerability/20261205T004813Z_numerical_64e381/handoff.json
+b497b717a09817790051b531e80216766a3cff5fcf69a300dbeff7c06ae57274  individual_project/outputs/multihazard/03_vulnerability/20261205T004813Z_numerical_64e381/vulnerability_reference.csv
+af92fc7b93a433d02ecbf4954c860bcfcba7945e86f057a9fb7cde7fb5d65734  individual_project/outputs/multihazard/03_vulnerability/20261205T004813Z_numerical_64e381/drought_yield_loss.csv
+84eec2bf9f3b4bb5b30c21b443b9a0463163e86826aa34d38ffd43f0eefb5d74  individual_project/outputs/multihazard/03_vulnerability/20261205T004813Z_numerical_64e381/drought_yield_loss.handoff.json
+caa5ff8ab8c7d1f2fdde475df18e425ee294ec8241a50194119df15e942ad0f3  individual_project/outputs/multihazard/03_vulnerability/20261205T004813Z_numerical_64e381/drought_weekly_agricultural_shares.csv
+4e1bfba3cf154dd1851503b31b0b6ab7e3bc9e0fa262ba74642b146ca799d315  individual_project/outputs/multihazard/03_vulnerability/20261205T004813Z_numerical_64e381/hail_county_year_vulnerability.csv
+95e406b464c6656b86c8ae57eb4e841b27c663a9a6ea03e55710acb6af5d650d  individual_project/outputs/multihazard/03_vulnerability/20261205T004813Z_numerical_64e381/hail_county_event_audit.json
+50ce492166509da607be2397477d96b046baea2b125b94492cb0de12d147d5f8  individual_project/outputs/multihazard/05_validation/20261205T004813Z_numerical_64e381/handoff.json
+1ebd5db07414c36396fa6a43422328db42eb853bc333c5e190b0bc19f7455c4a  individual_project/outputs/multihazard/05_validation/20261205T004813Z_numerical_64e381/drought_yield_validation.json
+55d764503fb03d9f7e63928326f1d1291270fdabfb5e37a46c4cb727db69ec44  individual_project/outputs/multihazard/05_validation/20261205T004813Z_numerical_64e381/hail_yield_validation.json
+6f7fa1bfcdd3e710eab6e29c48f4a564ff830e0bd90d0c10868db29edab3dd74  individual_project/outputs/multihazard/06_final_results/20261205T004813Z_numerical_64e381/handoff.json
+607bfbc6d8d96c384275e8e1fbe2a409e448c6dd8be271d9cbdbc4fe37455f59  individual_project/outputs/multihazard/06_final_results/20261205T004813Z_numerical_64e381/final_results.csv
+b91bc87ac127a6f720b177700cd120e3acf30a31b73f7f60df9d157e32453ecd  individual_project/outputs/multihazard/06_final_results/20261205T004813Z_numerical_64e381/hail_county_year_results.csv
+c2b0be0001c0dcec2f4981dd29b7899ca3d1c2aeb5e935c6b2d7cd8f627eebe2  individual_project/outputs/multihazard/06_final_results/20261205T004813Z_numerical_64e381/drought_county_year_results.csv
+8fa89cca95c835fa8c9002670729c74309fe630587d0af0eac61ed116339c838  individual_project/outputs/multihazard/06_final_results/Story_County_2025_Risk.csv
+41c09b2136a9f0d41cce995b4bfdfdad1e01641438003daa39c0decd68fefb6e  individual_project/outputs/multihazard/06_final_results/Story_County_2025_Figures.ipynb
+1423de8dce089228dc8e9823b025adbb40c307e02f4f4700eea4ab77810d3a70  individual_project/outputs/multihazard/06_final_results/Story_County_2025_Figures/Figure_3_Potential_Economic_Loss_plot_data.csv
+
+Final export QA: PNG and native-rendered one-page PDF visually reviewed; label containment, box separation and arrow routing passed. PNG verified at 600 DPI; SVG retains editable text; Python source parses. All 78 reviewed analytical/source files, including the notebook and saved results, remain byte-identical.

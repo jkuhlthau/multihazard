@@ -1,0 +1,6 @@
+hazard,period,threshold,total_crop_acres,exposed_acres,pct_total_crop_area_exposed,mapped_coverage_acres,unmapped_acres,status,source_reference
+FEMA_SFHA,2026 mapping / 2025 crops,SFHA_TF=T,208.4476396735255,0.0,0.0,208.4476396735312553499303509,0E+7,mapped_overlap_only,"[""C:\\Users\\jenku\\Documents\\GMU\\GGS 662 - Agentic GeoAI\\Github\\Agentic-GeoAI\\individual_project\\Data\\IAFloodLayer\\NFHL_19_20260927.gdb""]"
+drought,,,208.4476396735255,,,,,blocked_or_incomplete,No weekly USDM inputs in handoff
+heat,,,208.4476396735255,,,,,blocked_or_incomplete,Prepared temperature inputs missing
+flood_depth,,,208.4476396735255,,,,,blocked,Agent 1 has not approved units/encoding/event readiness
+hail,,,208.4476396735255,,,,,blocked,Agent 1 hail event readiness required
